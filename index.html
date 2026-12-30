@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archivio Lezioni A4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#archive-output">Vai subito all'archivio delle lezioni</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" id="brand-badge">2P</span>
+        <div>
+          <div class="brand-title" id="brand-title">DuePagine</div>
+          <div class="brand-sub" id="brand-sub">Lezioni essenziali in 10 capitoli • Formato A4</div>
+        </div>
+      </a>
+      <div class="toolbar">
+        <button type="button" class="btn primary" onclick="openGuide()">Guida: Ascolta e Traduci</button>
+        <button type="button" class="btn" id="btn-expand-all" onclick="toggleAllNodes(true)">Apri tutto</button>
+        <button type="button" class="btn" id="btn-collapse-all" onclick="toggleAllNodes(false)">Chiudi tutto</button>
+        <button type="button" class="btn" id="btn-dark" onclick="toggleDark()" aria-pressed="false">Scuro</button>
+        <button type="button" class="btn" id="btn-contrast" onclick="toggleContrast()" aria-pressed="false">Alto contrasto</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls-panel" aria-label="Ricerca e navigazione">
+      <div class="search-row">
+        <input type="search" id="search-input" class="search-input" placeholder="Cerca materia, argomento, autore o parola chiave..." oninput="render()">
+        <select id="subject-select" class="select-box" onchange="onSelectSubject()" aria-label="Scegli una materia">
+          <option value="__ALL__">Tutte le materie</option>
+        </select>
+        <select id="type-select" class="select-box" onchange="onSelectType()" aria-label="Scegli tipologia">
+          <option value="__ALL__">Tutte le tipologie</option>
+        </select>
+        <div class="pills-row" role="group" aria-label="Modalità vista">
+          <button type="button" class="pill active" id="mode-tree" onclick="setMode('tree')">Menù e Sottomenù</button>
+          <button type="button" class="pill" id="mode-recent" onclick="setMode('recent')">Ultime uscite</button>
+          <button type="button" class="pill" id="mode-az" onclick="setMode('az')">Alfabetico A–Z</button>
+        </div>
+      </div>
+
+      <div id="area-pills" class="pills-row" aria-label="Aree disciplinari"></div>
+      <div id="alpha-bar" class="alpha-bar" style="display:none;" aria-label="Filtra materie per iniziale"></div>
+
+      <div class="stats-line">
+        <span id="stats-text">Caricamento archivio...</span>
+        <button type="button" class="btn" id="btn-reset" style="display:none; padding:4px 10px; font-size:0.76rem;" onclick="resetAll()">Azzera filtri</button>
+      </div>
+    </section>
+
+    <div id="archive-output"></div>
+  </main>
+
+  
+  <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-title" onclick="if(event.target===this) closeGuide()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="guide-title">Come ascoltare e tradurre le lezioni</h2>
+        <button type="button" class="btn" onclick="closeGuide()" aria-label="Chiudi guida">Chiudi ×</button>
+      </div>
+
+      <div class="guide-sec">
+        <h3>1. Ascoltare le lezioni ad alta voce (gratis sul tuo dispositivo)</h3>
+        <p style="margin:0 0 6px; font-size:0.88rem; color:var(--text-sec);">Tutti i PDF di DuePagine.it sono in formato accessibile (PDF/UA): puoi ascoltarli con la voce del tuo cellulare o computer in modo fluido e naturale.</p>
+        <ul>
+          <li><strong>Cellulare Android:</strong> scarica il PDF e aprilo con <strong>Microsoft Edge</strong> (gratuito su Play Store, con voci italiane molto naturali) toccando i tre puntini → <em>Leggi ad alta voce</em>; oppure usa <em>Seleziona per ascoltare</em> nelle impostazioni di Accessibilità Android.</li>
+          <li><strong>iPhone e iPad:</strong> attiva una sola volta <em>Impostazioni → Accessibilità → Contenuto letto ad alta voce → Leggi schermata</em>. Apri il PDF e scorri con due dita dall'alto verso il basso per avviare la lettura.</li>
+          <li><strong>PC Windows, Mac e Linux:</strong> apri il PDF con <strong>Microsoft Edge</strong> e clicca sull'icona <strong>A (Leggi ad alta voce)</strong> in alto a destra.</li>
+          <li><strong>Lettori di schermo (non vedenti):</strong> i file includono la struttura dei titoli e la lingua italiana, consentendo a TalkBack, VoiceOver e NVDA di saltare direttamente da un capitolo all'altro.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>2. Tradurre una lezione in qualsiasi lingua (oltre 130 lingue)</h3>
+        <ul>
+          <li><strong>Google Traduttore (consigliato, gratis da telefono o PC):</strong> clicca <em>Scarica A4</em> sulla lezione, poi vai su <strong>translate.google.it</strong> → tocca la scheda <strong>Documenti</strong> → scegli la lingua → carica il PDF → tocca <strong>Traduci</strong> e scarica il file tradotto mantenendo le 2 pagine A4.</li>
+          <li><strong>DeepL (molto curato per le lingue europee):</strong> vai su <strong>deepl.com/translator</strong> → scheda <strong>Traduci file</strong> → carica il PDF e scarica la traduzione.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="config.js"></script>
+  <script src="palette.js"></script>
+  <script src="catalogo.js"></script>
+  <script>
+    const CFG = window.ARCHIVIO_CONFIG || {};
+    const RAW_CATALOG = window.ARCHIVIO_CATALOGO || [];
+    let currentMode = "tree";
+    let activeArea = "__ALL__";
+    let activeSubject = "__ALL__";
+    let activeType = "__ALL__";
+    let activeLetter = "__ALL__";
+    let forceOpenAll = null;
+
+    function initHeader() {
+      document.title = CFG.nome + " — " + (CFG.sottotitolo || "Archivio A4");
+      document.getElementById("brand-badge").textContent = CFG.sigla || "A4";
+      document.getElementById("brand-title").textContent = CFG.nome || "Archivio";
+      document.getElementById("brand-sub").textContent = CFG.sottotitolo || "";
+      document.getElementById("site-footer").textContent = (CFG.nome || "") + " • " + (CFG.footer || "");
+      try {
+        if (localStorage.getItem("arch_dark") === "1") {
+          document.body.classList.add("dark-mode");
+          document.getElementById("btn-dark").setAttribute("aria-pressed", "true");
+        }
+        if (localStorage.getItem("arch_hc") === "1") {
+          document.body.classList.add("high-contrast");
+          document.getElementById("btn-contrast").setAttribute("aria-pressed", "true");
+        }
+      } catch(e) {}
+    }
+
+    function toggleDark() {
+      const on = document.body.classList.toggle("dark-mode");
+      document.getElementById("btn-dark").setAttribute("aria-pressed", on ? "true" : "false");
+      try { localStorage.setItem("arch_dark", on ? "1" : "0"); } catch(e) {}
+    }
+    function toggleContrast() {
+      const on = document.body.classList.toggle("high-contrast");
+      document.getElementById("btn-contrast").setAttribute("aria-pressed", on ? "true" : "false");
+      try { localStorage.setItem("arch_hc", on ? "1" : "0"); } catch(e) {}
+    }
+
+    function getPublished() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("anteprima") === "1") return RAW_CATALOG;
+      const today = new Date().toISOString().slice(0, 10);
+      return RAW_CATALOG.filter(item => !item.dataPubblicazione || item.dataPubblicazione <= today);
+    }
+
+    function pdfUrl(file) {
+      if (/^https?:\/\//i.test(file)) return file;
+      return (CFG.pdfBaseUrl || "pdf/") + file;
+    }
+
+    function buildFilters(items) {
+      const areas = [...new Set(items.flatMap(i => (i.percorsi || []).map(p => p.area || "Generale")))].sort((a,b) => a.localeCompare(b, "it"));
+      const areaWrap = document.getElementById("area-pills");
+      if (areas.length > 1) {
+        areaWrap.style.display = "flex";
+        areaWrap.innerHTML = ["__ALL__", ...areas].map(a => {
+          const lbl = a === "__ALL__" ? "Tutte le aree (" + areas.length + ")" : a;
+          const act = a === activeArea ? "active" : "";
+          return `<button type="button" class="pill ${act}" onclick="setArea('${a.replace(/'/g, "\'")}')">${lbl}</button>`;
+        }).join("");
+      } else {
+        areaWrap.style.display = "none";
+      }
+
+      const subjects = [...new Set(items.flatMap(i => (i.percorsi || [])
+        .filter(p => activeArea === "__ALL__" || p.area === activeArea)
+        .map(p => p.materia)))].sort((a,b) => a.localeCompare(b, "it"));
+
+      const types = [...new Set(items.map(i => i.tipo || "Lezione"))].sort((a,b) => a.localeCompare(b, "it"));
+      const tSel = document.getElementById("type-select");
+      tSel.innerHTML = `<option value="__ALL__">Tutte le tipologie (${types.length})</option>` + types.map(tp => `<option value="${tp}" ${tp === activeType ? "selected" : ""}>${tp}</option>`).join("");
+
+      const sel = document.getElementById("subject-select");
+      sel.innerHTML = `<option value="__ALL__">Tutte le materie (${subjects.length})</option>` +
+        subjects.map(s => `<option value="${s}" ${s === activeSubject ? "selected" : ""}>${s}</option>`).join("");
+
+      // Barra alfabetica A-Z per le materie: appare in automatico quando le materie superano 12 (pronta per 1.000 materie!)
+      const alphaWrap = document.getElementById("alpha-bar");
+      if (subjects.length > 12 && currentMode === "tree") {
+        const initials = new Set(subjects.map(s => s.charAt(0).toUpperCase()));
+        alphaWrap.style.display = "flex";
+        alphaWrap.innerHTML = `<button type="button" class="alpha-btn ${activeLetter==='__ALL__'?'active':''}" style="width:auto;padding:0 8px;" onclick="setLetter('__ALL__')">Tutte</button>` +
+          "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(L =>
+            `<button type="button" class="alpha-btn ${activeLetter===L?'active':''}" ${initials.has(L)?'':'disabled'} onclick="setLetter('${L}')">${L}</button>`
+          ).join("");
+      } else {
+        alphaWrap.style.display = "none";
+      }
+    }
+
+    function setArea(a) { activeArea = a; activeSubject = "__ALL__"; activeLetter = "__ALL__"; render(); }
+    function onSelectSubject() { activeSubject = document.getElementById("subject-select").value; render(); }
+    function onSelectType() { activeType = document.getElementById("type-select").value; render(); }
+    function setLetter(L) { activeLetter = L; render(); }
+    function setMode(m) {
+      currentMode = m;
+      ["tree", "recent", "az"].forEach(x => document.getElementById("mode-"+x).classList.toggle("active", x === m));
+      render();
+    }
+    function toggleAllNodes(open) {
+      forceOpenAll = open;
+      document.querySelectorAll(".subject-card, .sub-group").forEach(el => el.classList.toggle("open", open));
+    }
+    function resetAll() {
+      document.getElementById("search-input").value = "";
+      activeArea = "__ALL__"; activeSubject = "__ALL__"; activeType = "__ALL__"; activeLetter = "__ALL__"; forceOpenAll = null;
+      render();
+    }
+
+    function renderLessonRow(item, orderLabel) {
+      const href = pdfUrl(item.file);
+      const badge = orderLabel ? `<span class="order-tag">${orderLabel}</span>` : "";
+      const typeBadge = item.tipo ? `<span class="count-badge" style="margin-left:6px;font-weight:600;">${item.tipo}</span>` : "";
+      return `<li class="lesson-row">
+        <div class="lesson-info">
+          <div class="lesson-title">${badge}${item.titolo}${typeBadge}</div>
+          <div class="lesson-meta">${item.sottotitolo || ""}</div>
+        </div>
+        <div class="lesson-actions">
+          <a class="btn primary" href="${href}" target="_blank" rel="noopener">Apri PDF</a>
+          <a class="btn" href="${href}" download>Scarica A4</a>
+        </div>
+      </li>`;
+    }
+
+    function render() {
+      const published = getPublished();
+      // Se oggi è prima del lancio (nessuna uscita pubblicata), mostriamo comunque l'archivio in anteprima automatica
+      const items = published.length ? published : RAW_CATALOG;
+      buildFilters(items);
+
+      const q = (document.getElementById("search-input").value || "").toLowerCase().trim();
+      const filtered = items.filter(item => {
+        if (activeType !== "__ALL__" && (item.tipo || "Lezione") !== activeType) return false;
+        if (!q) return true;
+        const hay = [
+          item.titolo, item.sottotitolo, ...(item.tag || []),
+          ...(item.percorsi || []).map(p => `${p.area} ${p.materia} ${p.sottocategoria}`)
+        ].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+
+      const allSubjects = new Set(items.flatMap(i => (i.percorsi || []).map(p => p.materia)));
+      document.getElementById("stats-text").textContent =
+        `${filtered.length} lezioni trovate • ${allSubjects.size} materie in archivio`;
+      const hasFilter = q || activeArea !== "__ALL__" || activeSubject !== "__ALL__" || activeType !== "__ALL__" || activeLetter !== "__ALL__";
+      document.getElementById("btn-reset").style.display = hasFilter ? "inline-flex" : "none";
+
+      const out = document.getElementById("archive-output");
+      if (!filtered.length) {
+        out.innerHTML = `<p style="color:var(--text-muted); padding:20px 0;">Nessuna lezione corrisponde alla ricerca.</p>`;
+        return;
+      }
+
+      if (currentMode === "recent") {
+        const sorted = [...filtered].sort((a,b) => (b.dataPubblicazione || "").localeCompare(a.dataPubblicazione || ""));
+        out.innerHTML = `<div class="subject-card open"><ul class="lesson-list">` +
+          sorted.map(i => renderLessonRow(i, i.dataPubblicazione || "")).join("") + `</ul></div>`;
+        return;
+      }
+
+      if (currentMode === "az") {
+        const clean = s => (s || "").replace(/^(L'|La |Il |Lo |I |Gli |Le )/i, "").trim();
+        const sorted = [...filtered].sort((a,b) => clean(a.titolo).localeCompare(clean(b.titolo), "it"));
+        out.innerHTML = `<div class="subject-card open"><ul class="lesson-list">` +
+          sorted.map(i => renderLessonRow(i, (i.percorsi && i.percorsi[0]) ? i.percorsi[0].materia : "")).join("") + `</ul></div>`;
+        return;
+      }
+
+      // MODALITÀ ALBERO: AREA -> MATERIA -> SOTTOMENÙ -> LEZIONI (ordinate per anno o sequenza logica)
+      const tree = {};
+      filtered.forEach(item => {
+        (item.percorsi || []).forEach(p => {
+          const area = p.area || "Archivio";
+          const mat = p.materia || "Generale";
+          const sub = p.sottocategoria || "Lezioni";
+          if (activeArea !== "__ALL__" && area !== activeArea) return;
+          if (activeSubject !== "__ALL__" && mat !== activeSubject) return;
+          if (activeLetter !== "__ALL__" && mat.charAt(0).toUpperCase() !== activeLetter) return;
+          tree[area] = tree[area] || {};
+          tree[area][mat] = tree[area][mat] || {};
+          tree[area][mat][sub] = tree[area][mat][sub] || [];
+          tree[area][mat][sub].push({ item, ordine: p.ordine ?? 999999, etichetta: p.etichettaOrdine || "" });
+        });
+      });
+
+      const areaKeys = Object.keys(tree).sort((a,b) => a.localeCompare(b, "it"));
+      if (!areaKeys.length) {
+        out.innerHTML = `<p style="color:var(--text-muted); padding:20px 0;">Nessuna lezione in questa selezione.</p>`;
+        return;
+      }
+
+      // Se ci sono poche materie (<= 5) o una ricerca attiva, apriamo di default i menù; con tante materie li teniamo chiusi per pulizia
+      const totalVisibleSubjects = areaKeys.reduce((acc, a) => acc + Object.keys(tree[a]).length, 0);
+      const defaultOpen = forceOpenAll !== null ? forceOpenAll : (Boolean(q) || totalVisibleSubjects <= 4);
+
+      out.innerHTML = areaKeys.map(area => {
+        const mats = Object.keys(tree[area]).sort((a,b) => a.localeCompare(b, "it"));
+        const matsHtml = mats.map(mat => {
+          const subs = Object.keys(tree[area][mat]).sort((a,b) => {
+            const minA = Math.min(...tree[area][mat][a].map(x => x.ordine));
+            const minB = Math.min(...tree[area][mat][b].map(x => x.ordine));
+            return (minA - minB) || a.localeCompare(b, "it");
+          });
+          const uniqueLessons = new Set(subs.flatMap(s => tree[area][mat][s].map(x => x.item.id))).size;
+          const subsHtml = subs.map(sub => {
+            const entries = tree[area][mat][sub].sort((a,b) => (a.ordine - b.ordine) || a.item.titolo.localeCompare(b.item.titolo, "it"));
+            return `<div class="sub-group ${defaultOpen ? 'open' : ''}">
+              <button type="button" class="sub-toggle" onclick="this.parentElement.classList.toggle('open')">
+                <span>${sub} <span class="count-badge" style="margin-left:6px;">${entries.length}</span></span>
+                <span class="chevron">▸</span>
+              </button>
+              <div class="sub-body">
+                <ul class="lesson-list">${entries.map(e => renderLessonRow(e.item, e.etichetta)).join("")}</ul>
+              </div>
+            </div>`;
+          }).join("");
+
+          const col = (window.ARCHIVIO_PALETTE && window.ARCHIVIO_PALETTE.getColor(mat)) || "#1d4ed8";
+          return `<div class="subject-card ${defaultOpen ? 'open' : ''}" style="border-left: 5px solid ${col};">
+            <button type="button" class="subject-toggle" onclick="this.parentElement.classList.toggle('open')">
+              <span class="subject-left"><span class="subject-name">${mat}</span><span class="count-badge">${uniqueLessons} ${uniqueLessons===1?'lezione':'lezioni'}</span></span>
+              <span class="chevron">▸</span>
+            </button>
+            <div class="subject-body">${subsHtml}</div>
+          </div>`;
+        }).join("");
+
+        return `<section class="tree-area">
+          <h2 class="area-heading">${area}</h2>
+          ${matsHtml}
+        </section>`;
+      }).join("");
+    }
+
+    function openGuide(){ document.getElementById("guide-modal").classList.add("open"); }
+    function closeGuide(){ document.getElementById("guide-modal").classList.remove("open"); }
+    document.addEventListener("keydown", e => { if(e.key==="Escape") closeGuide(); });
+    document.addEventListener("DOMContentLoaded", () => { initHeader(); render(); });
+  </script>
+</body>
+</html>
