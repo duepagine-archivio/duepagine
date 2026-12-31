@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Approfondimento esterno — DuePagine.it</title>
+  <link rel="icon" type="image/svg+xml" href="../logo.svg">
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #FDFDFC; color: #1F2421; display: flex; min-height: 100vh; align-items: center; justify-content: center; padding: 24px; }
+    .card { max-width: 520px; width: 100%; background: #FFFFFF; border: 1px solid #E5E7E3; border-top: 4px solid #EEC65B; border-radius: 14px; padding: 28px; box-shadow: 0 4px 20px rgba(31, 36, 33, 0.06); text-align: center; }
+    h1 { margin: 0 0 10px; font-size: 1.35rem; color: #1F2421; }
+    p { margin: 0 0 18px; color: #4A524E; font-size: 0.95rem; line-height: 1.5; }
+    .btn { display: inline-block; padding: 10px 20px; border-radius: 999px; background: #3E7A65; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .btn:hover { background: #326553; }
+    .sub { margin-top: 14px; font-size: 0.8rem; color: #66706B; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="status-title">Reindirizzamento in corso…</h1>
+    <p id="status-msg">DuePagine.it ti sta accompagnando alla risorsa pubblica di approfondimento.</p>
+    <a id="fallback-btn" class="btn" href="../index.html">Torna a DuePagine.it</a>
+    <div class="sub">Servizio Link Ponte Permanente • DuePagine.it</div>
+  </div>
+  <script src="../link.js"></script>
+  <script>
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const key = (params.get("k") || "").toLowerCase().trim();
+      const map = window.DUEPAGINE_LINK || {};
+      const entry = map[key];
+      if (entry && entry.url) {
+        document.getElementById("status-title").textContent = entry.titolo || "Apertura risorsa…";
+        document.getElementById("status-msg").textContent = "Ti stiamo reindirizzando alla fonte pubblica ufficiale. Se non parte automaticamente, tocca il pulsante qui sotto.";
+        const btn = document.getElementById("fallback-btn");
+        btn.href = entry.url;
+        btn.textContent = "Apri la fonte adesso ↗";
+        window.location.replace(entry.url);
+      } else {
+        document.getElementById("status-title").textContent = "Risorsa in aggiornamento";
+        document.getElementById("status-msg").textContent = "Questo collegamento di approfondimento non è ancora attivo oppure è in corso di aggiornamento nella rubrica di DuePagine.it.";
+      }
+    })();
+  </script>
+</body>
+</html>

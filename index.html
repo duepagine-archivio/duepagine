@@ -5,10 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DuePagine.it — Archivio Lezioni A4</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#archive-output">Vai subito all'archivio delle lezioni</a>
@@ -22,7 +19,8 @@
         </div>
       </a>
       <div class="toolbar">
-        <button type="button" class="btn primary" onclick="openGuide()">Guida: Ascolta e Traduci</button>
+        <button type="button" class="btn" onclick="openProject()">Il Progetto</button>
+        <button type="button" class="btn primary" onclick="openGuide()">Guida: Accessibilità e Ascolto</button>
         <button type="button" class="btn" id="btn-expand-all" onclick="toggleAllNodes(true)">Apri tutto</button>
         <button type="button" class="btn" id="btn-collapse-all" onclick="toggleAllNodes(false)">Chiudi tutto</button>
         <button type="button" class="btn" id="btn-dark" onclick="toggleDark()" aria-pressed="false">Scuro</button>
@@ -60,39 +58,156 @@
     <div id="archive-output"></div>
   </main>
 
-  <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-title" onclick="if(event.target===this) closeGuide()">
+  <!-- MODALE 1: IL PROGETTO (COS'È DUEPAGINE.IT E LE SUE FUNZIONI) -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="project-title" onclick="if(event.target===this) closeProject()">
     <div class="modal-box">
       <div class="modal-head">
-        <h2 id="guide-title">Come ascoltare e tradurre le lezioni</h2>
-        <button type="button" class="btn" onclick="closeGuide()" aria-label="Chiudi guida">Chiudi ×</button>
+        <h2 id="project-title">Cos'è DuePagine.it: l'idea, il metodo e le funzioni</h2>
+        <button type="button" class="btn" onclick="closeProject()" aria-label="Chiudi presentazione">Chiudi ×</button>
       </div>
 
       <div class="guide-sec">
-        <h3>1. Ascoltare le lezioni ad alta voce (gratis sul tuo dispositivo)</h3>
-        <p style="margin:0 0 6px; font-size:0.88rem; color:var(--text-sec);">Tutti i PDF di DuePagine.it sono in formato accessibile (PDF/UA): puoi ascoltarli con la voce del tuo cellulare o computer in modo fluido e naturale.</p>
+        <h3>1. L'idea di fondo: il rigore del sapere in un solo foglio A4</h3>
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
+          <strong>DuePagine.it</strong> nasce dalla convinzione che la chiarezza e la sintesi non siano nemiche della profondità, ma la sua forma più esigente. Ogni argomento di Storia, Filosofia — e progressivamente delle discipline ad esse collegate — è condensato in una scheda autonoma di <strong>esattamente due pagine A4 fronte-retro</strong>, articolata in <strong>dieci capitoli calibrati</strong>.
+        </p>
+        <p style="margin:0; font-size:0.9rem; color:var(--text-sec);">
+          Non si tratta di riassunti semplificati, ma di architetture concettuali ad alta densità scientifica: coordinate cronologiche e teoriche, nodi argomentativi, opere e fonti primarie, stato del dibattito critico e raccordi interdisciplinari, in un formato pronto da leggere sullo schermo, stampare, annotare e portare in aula o in conferenza.
+        </p>
+      </div>
+
+      <div class="guide-sec">
+        <h3>2. A chi si rivolge: uno strumento aperto a tutti</h3>
+        <p style="margin:0 0 6px; font-size:0.9rem; color:var(--text-sec);">
+          Il progetto affonda le proprie radici nei programmi del triennio liceale, ma è pensato per offrire valore concreto a chiunque si interessi di Storia e Filosofia:
+        </p>
         <ul>
-          <li><strong>Cellulare Android:</strong> scarica il PDF e aprilo con <strong>Microsoft Edge</strong> (gratuito su Play Store, con voci italiane molto naturali) toccando i tre puntini → <em>Leggi ad alta voce</em>; oppure usa <em>Seleziona per ascoltare</em> nelle impostazioni di Accessibilità Android.</li>
-          <li><strong>iPhone e iPad:</strong> attiva una sola volta <em>Impostazioni → Accessibilità → Contenuto letto ad alta voce → Leggi schermata</em>. Apri il PDF e scorri con due dita dall'alto verso il basso per avviare la lettura.</li>
-          <li><strong>PC Windows, Mac e Linux:</strong> apri il PDF con <strong>Microsoft Edge</strong> e clicca sull'icona <strong>A (Leggi ad alta voce)</strong> in alto a destra.</li>
-          <li><strong>Lettori di schermo (non vedenti):</strong> i file includono la struttura dei titoli e la lingua italiana, consentendo a TalkBack, VoiceOver e NVDA di saltare direttamente da un capitolo all'altro.</li>
+          <li><strong>Docenti di scuola secondaria:</strong> un supporto rigoroso per preparare le lezioni, impostare percorsi pluri- e interdisciplinari, gestire compresenze e aggiornare i riferimenti critici e storiografici.</li>
+          <li><strong>Studenti delle scuole superiori e universitari:</strong> una mappa chiara per fissare la struttura profonda di un autore, di un'epoca o di un problema e prepararsi con metodo a verifiche ed esami.</li>
+          <li><strong>Studiosi, docenti universitari e conferenzieri:</strong> un prontuario agile e curato per verificare una scansione logica, impostare una relazione pubblica o costruire una traccia seminariale.</li>
+          <li><strong>Cultori della materia e lettori curiosi:</strong> una biblioteca gratuita e in crescita continua, capace di offrire in pochi minuti di lettura un orientamento serio e privo di banalizzazioni, anche al di fuori di ogni percorso scolastico.</li>
         </ul>
       </div>
 
       <div class="guide-sec">
-        <h3>2. Tradurre una lezione in qualsiasi lingua (oltre 130 lingue)</h3>
+        <h3>3. Come usare l'archivio: le funzioni principali</h3>
         <ul>
-          <li><strong>Google Traduttore (consigliato, gratis da telefono o PC):</strong> clicca <em>Scarica A4</em> sulla lezione, poi vai su <strong>translate.google.it</strong> → tocca la scheda <strong>Documenti</strong> → scegli la lingua → carica il PDF → tocca <strong>Traduci</strong> e scarica il file tradotto mantenendo le 2 pagine A4.</li>
+          <li><strong>Ricerca istantanea trasversale:</strong> filtra in tempo reale per materia, autore, concetto, periodo storico, opera o parola chiave.</li>
+          <li><strong>Filtri combinabili per Area, Materia e Tipologia:</strong> isolano singole discipline o distinguono tra lezioni base, approfondimenti, fonti storiche, letture d'opera e percorsi pluridisciplinari.</li>
+          <li><strong>Tre modalità di vista:</strong> <em>Menù e Sottomenù</em> (indice ad albero ordinato cronologicamente), <em>Ultime uscite</em> (aggiornamenti più recenti) e <em>Alfabetico A–Z</em>.</li>
+          <li><strong>Apri PDF e Scarica A4:</strong> ogni scheda può essere letta subito nel browser oppure salvata sul dispositivo, pronta per la stampa fronte-retro, la lettura offline, l'ascolto vocale o la traduzione automatica.</li>
+          <li><strong>Gratuito e senza barriere:</strong> nessuna pubblicità, nessuna registrazione obbligatoria e aggiornamento continuo con nuove lezioni e percorsi di approfondimento.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE 2: GUIDA COMPLETA ALL'ACCESSIBILITÀ, ASCOLTO E TRADUZIONE -->
+  <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-title" onclick="if(event.target===this) closeGuide()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="guide-title">Guida Completa all'Accessibilità, all'Ascolto e alla Traduzione</h2>
+        <button type="button" class="btn" onclick="closeGuide()" aria-label="Chiudi guida">Chiudi ×</button>
+      </div>
+
+      <div class="guide-sec">
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
+          Sia il sito web sia ogni scheda PDF di <strong>DuePagine.it</strong> sono progettati per garantire la fruizione autonoma a persone non vedenti, ipovedenti, con Disturbi Specifici dell'Apprendimento (DSA), con difficoltà motorie o con esigenze linguistiche specifiche, utilizzando esclusivamente strumenti gratuiti già disponibili sui comuni dispositivi.
+        </p>
+      </div>
+
+      <div class="guide-sec">
+        <h3>1. Persone non vedenti: lettori di schermo (Screen Reader) e Braille</h3>
+        <ul>
+          <li><strong>Windows (NVDA gratuito e JAWS):</strong> apri il PDF in <strong>Adobe Acrobat Reader</strong> o in <strong>Microsoft Edge</strong>. Usa il tasto <strong>H</strong> per saltare tra i capitoli, le frecce per scorrere riga per riga e <em>Insert + Freccia giù</em> per la lettura continua.</li>
+          <li><strong>macOS (VoiceOver integrato):</strong> attiva con <strong>Cmd + F5</strong> e usa il Rotore (<em>VO + U</em>) su «Intestazioni» per muoverti tra i capitoli della scheda.</li>
+          <li><strong>iPhone e iPad (VoiceOver):</strong> attiva in <em>Impostazioni → Accessibilità → VoiceOver</em> e imposta il rotore su «Intestazioni» per scorrere i capitoli con un solo dito.</li>
+          <li><strong>Android (TalkBack):</strong> apri il PDF scaricato con Google Drive o Microsoft Edge e usa i gesti di navigazione per «Intestazioni».</li>
+          <li><strong>Display Braille:</strong> il testo dei PDF è pulito e privo di spezzature artificiali, pienamente compatibile con le barre Braille collegate a NVDA, JAWS, VoiceOver e TalkBack.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>2. Persone ipovedenti: contrasto, zoom e riadattamento del testo</h3>
+        <ul>
+          <li><strong>Tema Alto contrasto e Scuro:</strong> attiva in alto a destra <strong>Alto contrasto</strong> (sfondo nero puro, testo bianco e accenti giallo oro) oppure <strong>Scuro</strong>. La preferenza resta salvata automaticamente sul dispositivo.</li>
+          <li><strong>Ingrandimento fino al 400%:</strong> sia il sito sia i PDF sono interamente vettoriali; puoi ingrandire con <strong>Ctrl + «+»</strong> (Windows/Linux) o <strong>Cmd + «+»</strong> (Mac) senza perdere nitidezza.</li>
+          <li><strong>Modalità Riadatta (Reflow) sui PDF:</strong> in Adobe Acrobat Reader attiva <em>Vista → Zoom → Riadatta</em> (<strong>Ctrl + 4</strong>) per adattare automaticamente il testo alla larghezza dello schermo a qualsiasi dimensione.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>3. Utenti con DSA (dislessia, affaticamento visivo) e ascolto ad alta voce</h3>
+        <p style="margin:0 0 6px; font-size:0.88rem; color:var(--text-sec);">
+          La struttura fissa in 10 capitoli brevi e omogenei riduce il carico cognitivo. Per ascoltare le lezioni con voci italiane naturali ed evidenziazione sincrona della parola letta:
+        </p>
+        <ul>
+          <li><strong>PC Windows, Mac e Linux (Microsoft Edge gratuito):</strong> apri il PDF in Edge e premi <strong>Ctrl + Maiusc + U</strong> (oppure clicca su <em>Leggi ad alta voce</em> in alto). Puoi scegliere voci naturali (es. Elsa o Diego) e regolare la velocità.</li>
+          <li><strong>Smartphone e Tablet Android:</strong> apri il PDF con <strong>Microsoft Edge</strong> → tre puntini → <em>Leggi ad alta voce</em>; oppure attiva <em>Seleziona per ascoltare</em> in <em>Impostazioni → Accessibilità</em>.</li>
+          <li><strong>iPhone e iPad:</strong> attiva una sola volta <em>Impostazioni → Accessibilità → Contenuto letto ad alta voce → Leggi schermata</em> (e <em>Evidenzia contenuto</em>). Aprendo il PDF, scorri con due dita dall'alto verso il basso per avviare la lettura.</li>
+          <li><strong>Stampa ad alta leggibilità:</strong> i PDF sono privi di sfondi pesanti e risultano nitidi anche stampati su carta opaca o avorio per ridurre il riverbero.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>4. Difficoltà motorie: navigazione senza mouse e controllo vocale</h3>
+        <ul>
+          <li><strong>Solo tastiera:</strong> tutti i filtri, i menu e i pulsanti sono raggiungibili con <strong>Tab / Shift + Tab</strong>, attivabili con <strong>Invio</strong> o <strong>Spazio</strong> e chiudibili con <strong>Esc</strong>. In cima alla pagina è presente un collegamento rapido per saltare subito all'archivio.</li>
+          <li><strong>Controllo vocale:</strong> ogni pulsante ha un'etichetta chiara riconosciuta dai sistemi vocali integrati (Accesso Vocale su Windows 11, Controllo Vocale su macOS/iOS, Voice Access su Android).</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>5. Traduzione integrale in oltre 130 lingue</h3>
+        <ul>
+          <li><strong>Google Traduttore (gratuito, oltre 130 lingue):</strong> clicca <em>Scarica A4</em> → vai su <strong>translate.google.it</strong> → scheda <strong>Documenti</strong> → scegli la lingua → carica il PDF → clicca <strong>Traduci</strong> e scarica il file tradotto mantenendo le due pagine A4.</li>
           <li><strong>DeepL (molto curato per le lingue europee):</strong> vai su <strong>deepl.com/translator</strong> → scheda <strong>Traduci file</strong> → carica il PDF e scarica la traduzione.</li>
         </ul>
       </div>
     </div>
   </div>
 
-  <footer class="site-footer" id="site-footer"></footer>
+  
+  <!-- MODALE PRIVACY E COOKIE (ZERO TRACKING / ZERO BANNER) -->
+  <div id="privacy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacy-title" onclick="if(event.target===this) closePrivacy()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="privacy-title">Informativa Privacy e Cookie</h2>
+        <button type="button" class="btn" onclick="closePrivacy()" aria-label="Chiudi informativa privacy">Chiudi ×</button>
+      </div>
+      <div class="guide-sec">
+        <h3>1. Nessun cookie di profilazione e nessuna raccolta di dati personali</h3>
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
+          <strong>DuePagine.it</strong> è un archivio culturale gratuito e privo di pubblicità. Il sito non richiede registrazione, non raccoglie nomi, indirizzi email o altri dati personali, non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario o social.
+        </p>
+      </div>
+      <div class="guide-sec">
+        <h3>2. Preferenze di accessibilità salvate solo sul tuo dispositivo</h3>
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
+          Le impostazioni visive scelte dal lettore (modalità <em>Scuro</em>, <em>Alto contrasto</em> e dimensione del carattere) vengono salvate esclusivamente nella memoria locale del browser (<em>localStorage</em>) per migliorare la fruizione. Questi dati tecnici non lasciano mai il tuo dispositivo e non sono trasmessi ad alcun server.
+        </p>
+      </div>
+      <div class="guide-sec">
+        <h3>3. Statistiche di accesso anonime e senza cookie</h3>
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
+          Il sito può avvalersi di <strong>Cloudflare Web Analytics</strong> per rilevare statistiche aggregate sulle visite (numero di accessi, pagine più consultate, tipologia di dispositivo) in modo completamente anonimo, senza installare cookie e senza tracciare i singoli visitatori. Anche i caratteri tipografici sono locali al dispositivo, senza collegamenti a server esterni.
+        </p>
+      </div>
+      <div class="guide-sec">
+        <h3>4. Collegamenti a fonti pubbliche esterne</h3>
+        <p style="margin:0; font-size:0.9rem; color:var(--text-sec);">
+          Le lezioni possono includere collegamenti ipertestuali verso fonti culturali pubbliche e gratuite (come Enciclopedia Treccani, Wikisource, Normattiva o Stanford Encyclopedia of Philosophy). Aprendo tali collegamenti si accede a siti terzi, disciplinati dalle rispettive informative sulla privacy.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer"><span id="site-footer"></span> • <button type="button" onclick="openPrivacy()" style="background:none;border:none;padding:0;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;">Privacy e Cookie</button></footer>
 
   <script src="config.js"></script>
   <script src="palette.js"></script>
   <script src="catalogo.js"></script>
+  <script src="link.js"></script>
   <script>
     const CFG = window.ARCHIVIO_CONFIG || {};
     const RAW_CATALOG = window.ARCHIVIO_CATALOGO || [];
@@ -216,16 +331,25 @@
 
     function renderLessonRow(item, orderLabel) {
       const href = pdfUrl(item.file);
+      const readHref = `leggi.html?id=${encodeURIComponent(item.id)}`;
       const badge = orderLabel ? `<span class="order-tag">${orderLabel}</span>` : "";
       const typeBadge = item.tipo ? `<span class="count-badge lesson-type-badge">${item.tipo}</span>` : "";
+      const linksMap = window.DUEPAGINE_LINK || {};
+      const refs = (item.approfondimenti || []).map(k => {
+        const info = linksMap[k] || {};
+        return `<a class="pill" style="padding:3px 10px;font-size:0.75rem;text-decoration:none;" href="v/index.html?k=${encodeURIComponent(k)}" target="_blank" rel="noopener">${info.etichetta || k} ↗</a>`;
+      }).join("");
+      const refsRow = refs ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">${refs}</div>` : "";
       return `<li class="lesson-row">
         <div class="lesson-info">
           <div class="lesson-title">${badge}<span>${item.titolo}</span>${typeBadge}</div>
           <div class="lesson-meta">${item.sottotitolo || ""}</div>
+          ${refsRow}
         </div>
         <div class="lesson-actions">
-          <a class="btn primary" href="${href}" target="_blank" rel="noopener">Apri PDF</a>
-          <a class="btn btn-download" href="${href}" download>Scarica A4</a>
+          <a class="btn primary" href="${readHref}">Leggi</a>
+          <a class="btn btn-download" href="${href}" target="_blank" rel="noopener">PDF A4</a>
+          <a class="btn btn-download" href="${href}" download>Scarica</a>
         </div>
       </li>`;
     }
@@ -343,7 +467,11 @@
 
     function openGuide(){ document.getElementById("guide-modal").classList.add("open"); }
     function closeGuide(){ document.getElementById("guide-modal").classList.remove("open"); }
-    document.addEventListener("keydown", e => { if(e.key==="Escape") closeGuide(); });
+    function openProject(){ document.getElementById("project-modal").classList.add("open"); }
+    function closeProject(){ document.getElementById("project-modal").classList.remove("open"); }
+    function openPrivacy(){ document.getElementById("privacy-modal").classList.add("open"); }
+    function closePrivacy(){ document.getElementById("privacy-modal").classList.remove("open"); }
+    document.addEventListener("keydown", e => { if(e.key==="Escape") { closeGuide(); closeProject(); closePrivacy(); } });
     document.addEventListener("DOMContentLoaded", () => { initHeader(); render(); });
   </script>
 </body>
