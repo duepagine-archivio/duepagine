@@ -169,6 +169,93 @@
       font-weight: 600;
       margin-left: 6px;
     }
+    .chapter-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter-card .chapter-head-row h2 {
+      margin: 0;
+      padding: 0;
+      border: none;
+    }
+    .btn-ch-tts {
+      flex-shrink: 0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-sec);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-ch-tts:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .chapter-card.reading-now {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow);
+    }
+    .audio-bar {
+      position: sticky;
+      top: 6px;
+      z-index: 40;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 8px 12px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .audio-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .audio-btn {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .audio-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .audio-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .audio-btn.primary:hover {
+      opacity: 0.9;
+      color: #FFFFFF;
+    }
+    .audio-info {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    @media print {
+      .audio-bar, .btn-ch-tts { display: none !important; }
+    }
     @media (max-width: 640px) {
       .reader-wrap { padding: 14px 12px 56px; }
       .lesson-hero { padding: 16px; }
@@ -254,69 +341,226 @@
     const CATALOG = window.ARCHIVIO_CATALOGO || [];
     const LINKS = window.DUEPAGINE_LINK || {};
     let currentSize = 1.08;
-    let currentLessonText = "";
+    let currentLessonData = null;
+    let currentLessonItem = null;
     let isSpeaking = false;
+    let ttsQueue = [];
+    let ttsIndex = 0;
+    let currentChapterIdx = 0;
+    let activeUtterance = null; // Prevent Chrome/Edge garbage collection bug
+    let ttsSessionId = 0;
+    let preferredVoice = null;
 
-    function applyPrefs() {
+    function loadItalianVoice() {
+      if (!("speechSynthesis" in window)) return;
+      const voices = window.speechSynthesis.getVoices() || [];
+      if (!voices.length) return;
+      const itVoices = voices.filter(v => (v.lang || "").toLowerCase().startsWith("it"));
+      if (!itVoices.length) return;
+      // Prefer natural / Google / Microsoft Italian voices
+      preferredVoice =
+        itVoices.find(v => /natural|elsa|diego|google italiano/i.test(v.name)) ||
+        itVoices.find(v => v.localService) ||
+        itVoices[0];
+    }
+    if ("speechSynthesis" in window) {
+      loadItalianVoice();
+      if (typeof window.speechSynthesis.onvoiceschanged !== "undefined") {
+        window.speechSynthesis.onvoiceschanged = loadItalianVoice;
+      }
+    }
+
+    function splitIntoChunks(text, maxLen) {
+      const clean = String(text || "").replace(/\s+/g, " ").trim();
+      if (!clean) return [];
+      // Split by sentence boundaries first
+      const sentences = clean.match(/[^.!?;:]+[.!?;:]*/g) || [clean];
+      const chunks = [];
+      let buf = "";
+      for (const s of sentences) {
+        const part = s.trim();
+        if (!part) continue;
+        if ((buf + " " + part).trim().length <= maxLen) {
+          buf = (buf + " " + part).trim();
+        } else {
+          if (buf) chunks.push(buf);
+          if (part.length <= maxLen) {
+            buf = part;
+          } else {
+            // Hard wrap long clauses on spaces
+            const words = part.split(" ");
+            let line = "";
+            for (const w of words) {
+              if ((line + " " + w).trim().length <= maxLen) {
+                line = (line + " " + w).trim();
+              } else {
+                if (line) chunks.push(line);
+                line = w;
+              }
+            }
+            buf = line;
+          }
+        }
+      }
+      if (buf) chunks.push(buf);
+      return chunks;
+    }
+
+    function clearReadingHighlight() {
+      document.querySelectorAll(".chapter-card.reading-now").forEach(el => el.classList.remove("reading-now"));
+    }
+
+    function stopTTS() {
+      ttsSessionId++;
+      isSpeaking = false;
+      ttsQueue = [];
+      ttsIndex = 0;
+      activeUtterance = null;
+      if ("speechSynthesis" in window) {
+        try { window.speechSynthesis.cancel(); } catch(e) {}
+      }
+      clearReadingHighlight();
+      const btn = document.getElementById("btn-tts");
+      if (btn) btn.textContent = "🔊 Ascolta";
+      const btnBar = document.getElementById("btn-tts-bar");
+      if (btnBar) btnBar.textContent = "▶ Ascolta";
+      updateAudioStatus();
+    }
+
+    function updateAudioStatus() {
+      const el = document.getElementById("audio-status");
+      if (!el || !currentLessonData) return;
+      const total = (currentLessonData.capitoli || []).length;
+      if (isSpeaking) {
+        el.textContent = `In lettura: Cap. ${currentChapterIdx + 1} di ${total}`;
+      } else {
+        el.textContent = `Lettura vocale (${total} capitoli)`;
+      }
+    }
+
+    function speakNextChunk(sessionId) {
+      if (!isSpeaking || sessionId !== ttsSessionId) return;
+      if (ttsIndex >= ttsQueue.length) {
+        stopTTS();
+        return;
+      }
+      const item = ttsQueue[ttsIndex];
+      clearReadingHighlight();
+      if (item.chapterNum) {
+        currentChapterIdx = item.chapterNum - 1;
+        updateAudioStatus();
+        const card = document.getElementById("cap-" + item.chapterNum);
+        if (card) {
+          card.classList.add("reading-now");
+          if (item.isFirstOfChapter) {
+            card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+      }
+
+      const utt = new SpeechSynthesisUtterance(item.text);
+      utt.lang = "it-IT";
+      utt.rate = 0.98;
+      utt.pitch = 1.0;
+      if (!preferredVoice) loadItalianVoice();
+      if (preferredVoice) utt.voice = preferredVoice;
+
+      activeUtterance = utt;
+      utt.onend = () => {
+        if (sessionId !== ttsSessionId) return;
+        ttsIndex++;
+        speakNextChunk(sessionId);
+      };
+      utt.onerror = (ev) => {
+        if (sessionId !== ttsSessionId) return;
+        // Skip interrupted/canceled cleanly, otherwise try next chunk
+        if (ev && (ev.error === "canceled" || ev.error === "interrupted")) return;
+        ttsIndex++;
+        speakNextChunk(sessionId);
+      };
+
       try {
-        if (localStorage.getItem("arch_dark") === "1") {
-          document.body.classList.add("dark-mode");
-          document.getElementById("btn-dark").setAttribute("aria-pressed", "true");
-        }
-        if (localStorage.getItem("arch_hc") === "1") {
-          document.body.classList.add("high-contrast");
-          document.getElementById("btn-contrast").setAttribute("aria-pressed", "true");
-        }
-        const savedSize = parseFloat(localStorage.getItem("arch_font_rem"));
-        if (!isNaN(savedSize) && savedSize >= 0.85 && savedSize <= 1.65) {
-          currentSize = savedSize;
-          document.documentElement.style.setProperty("--reader-size", currentSize + "rem");
-        }
-      } catch(e) {}
+        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+        window.speechSynthesis.speak(utt);
+      } catch(e) {
+        stopTTS();
+      }
     }
 
-    function changeFont(delta) {
-      currentSize = Math.max(0.88, Math.min(1.6, +(currentSize + delta).toFixed(2)));
-      document.documentElement.style.setProperty("--reader-size", currentSize + "rem");
-      try { localStorage.setItem("arch_font_rem", String(currentSize)); } catch(e) {}
-    }
-
-    function toggleDark() {
-      const on = document.body.classList.toggle("dark-mode");
-      document.getElementById("btn-dark").setAttribute("aria-pressed", on ? "true" : "false");
-      try { localStorage.setItem("arch_dark", on ? "1" : "0"); } catch(e) {}
-    }
-
-    function toggleContrast() {
-      const on = document.body.classList.toggle("high-contrast");
-      document.getElementById("btn-contrast").setAttribute("aria-pressed", on ? "true" : "false");
-      try { localStorage.setItem("arch_hc", on ? "1" : "0"); } catch(e) {}
-    }
-
-    function toggleTTS() {
+    function startReadingFrom(startChapterIdx) {
       if (!("speechSynthesis" in window)) {
         alert("La sintesi vocale integrata non è supportata su questo browser. Puoi usare la funzione Leggi ad alta voce di Microsoft Edge o scaricare il PDF accessibile.");
         return;
       }
-      const btn = document.getElementById("btn-tts");
-      if (isSpeaking) {
-        window.speechSynthesis.cancel();
-        isSpeaking = false;
-        btn.textContent = "🔊 Ascolta";
-        return;
+      if (!currentLessonData || !currentLessonItem) return;
+
+      stopTTS();
+      const sessionId = ++ttsSessionId;
+      const queue = [];
+
+      if (startChapterIdx === 0) {
+        const intro = `${currentLessonItem.titolo}. ${currentLessonItem.sottotitolo || ""}`.trim();
+        splitIntoChunks(intro, 180).forEach(ch => queue.push({ text: ch, chapterNum: null, isFirstOfChapter: false }));
       }
-      if (!currentLessonText) return;
-      window.speechSynthesis.cancel();
-      const utt = new SpeechSynthesisUtterance(currentLessonText);
-      utt.lang = "it-IT";
-      utt.rate = 0.98;
-      utt.onend = () => { isSpeaking = false; btn.textContent = "🔊 Ascolta"; };
-      utt.onerror = () => { isSpeaking = false; btn.textContent = "🔊 Ascolta"; };
+
+      const caps = currentLessonData.capitoli || [];
+      for (let i = startChapterIdx; i < caps.length; i++) {
+        const c = caps[i];
+        const capNum = i + 1;
+        const titleChunks = splitIntoChunks(c.titolo + ".", 180);
+        const bodyChunks = splitIntoChunks(c.testo, 180);
+        const all = [...titleChunks, ...bodyChunks];
+        all.forEach((txt, idx) => {
+          queue.push({ text: txt, chapterNum: capNum, isFirstOfChapter: idx === 0 });
+        });
+      }
+
+      if (!queue.length) return;
+      ttsQueue = queue;
+      ttsIndex = 0;
       isSpeaking = true;
-      btn.textContent = "⏹ Ferma audio";
-      window.speechSynthesis.speak(utt);
+      currentChapterIdx = Math.max(0, startChapterIdx);
+      const btn = document.getElementById("btn-tts");
+      if (btn) btn.textContent = "⏹ Ferma audio";
+      const btnBar = document.getElementById("btn-tts-bar");
+      if (btnBar) btnBar.textContent = "⏹ Ferma";
+      updateAudioStatus();
+
+      // Small delay after cancel() avoids silent drop on Edge/Safari/Android
+      setTimeout(() => speakNextChunk(sessionId), 60);
     }
-    window.addEventListener("beforeunload", () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); });
+
+    function toggleTTS() {
+      if (isSpeaking) {
+        stopTTS();
+      } else {
+        startReadingFrom(currentChapterIdx || 0);
+      }
+    }
+
+    function readFirstChapter() {
+      startReadingFrom(0);
+    }
+
+    function readPrevChapter() {
+      const target = Math.max(0, currentChapterIdx - 1);
+      startReadingFrom(target);
+    }
+
+    function readNextChapter() {
+      if (!currentLessonData) return;
+      const maxIdx = (currentLessonData.capitoli || []).length - 1;
+      const target = Math.min(maxIdx, currentChapterIdx + 1);
+      startReadingFrom(target);
+    }
+
+    function readLastChapter() {
+      if (!currentLessonData) return;
+      const maxIdx = (currentLessonData.capitoli || []).length - 1;
+      startReadingFrom(Math.max(0, maxIdx));
+    }
+
+    window.addEventListener("beforeunload", stopTTS);
 
     function escapeHtml(s) {
       return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -371,15 +615,17 @@
           </ul>
         </nav>`;
 
+      currentLessonItem = item;
+      currentLessonData = data;
+
       const chaptersHtml = data.capitoli.map((c, i) => `
         <article class="chapter-card" id="cap-${i+1}">
-          <h2>${escapeHtml(c.titolo)}</h2>
+          <div class="chapter-head-row">
+            <h2>${escapeHtml(c.titolo)}</h2>
+            <button type="button" class="btn-ch-tts" onclick="startReadingFrom(${i})" aria-label="Ascolta dal capitolo ${i+1}">🔊 Leggi da qui</button>
+          </div>
           <p>${decorateInlineLinks(c.testo, data.linkInline)}</p>
         </article>`).join("");
-
-      // Prepare plain text for native read-aloud
-      currentLessonText = `${item.titolo}. ${item.sottotitolo || ""}. ` +
-        data.capitoli.map(c => `${c.titolo}. ${c.testo}`).join(" ");
 
       document.getElementById("reader-content").innerHTML = `
         <section class="lesson-hero">
@@ -393,6 +639,16 @@
           </div>
           ${pillsHtml}
         </section>
+        <div class="audio-bar" role="region" aria-label="Controlli lettura vocale">
+          <div class="audio-controls">
+            <button type="button" class="audio-btn" onclick="readFirstChapter()" title="Vai al primo capitolo" aria-label="Primo capitolo">⏮ Primo</button>
+            <button type="button" class="audio-btn" onclick="readPrevChapter()" title="Capitolo precedente" aria-label="Capitolo precedente">◀ Prec.</button>
+            <button type="button" class="audio-btn primary" id="btn-tts-bar" onclick="toggleTTS()" aria-label="Avvia o ferma lettura">▶ Ascolta</button>
+            <button type="button" class="audio-btn" onclick="readNextChapter()" title="Capitolo successivo" aria-label="Capitolo successivo">Succ. ▶</button>
+            <button type="button" class="audio-btn" onclick="readLastChapter()" title="Vai all'ultimo capitolo" aria-label="Ultimo capitolo">Ultimo ⏭</button>
+          </div>
+          <div class="audio-info" id="audio-status">Lettura vocale (${data.capitoli.length} capitoli)</div>
+        </div>
         ${tocHtml}
         ${chaptersHtml}
         <div style="text-align:center; margin-top:26px;">
