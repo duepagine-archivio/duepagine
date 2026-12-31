@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Archivio Lezioni A4</title>
+  <title>DuePagine.it — Archivio Lezioni A4</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,9 +15,9 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <span class="brand-badge" id="brand-badge">2P</span>
+        <img class="brand-logo" src="logo.svg" alt="Logo DuePagine.it" width="50" height="50">
         <div>
-          <div class="brand-title" id="brand-title">DuePagine</div>
+          <div class="brand-title" id="brand-title">DuePagine<span class="brand-tld">.it</span></div>
           <div class="brand-sub" id="brand-sub">Lezioni essenziali in 10 capitoli • Formato A4</div>
         </div>
       </a>
@@ -56,7 +60,6 @@
     <div id="archive-output"></div>
   </main>
 
-  
   <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-title" onclick="if(event.target===this) closeGuide()">
     <div class="modal-box">
       <div class="modal-head">
@@ -101,11 +104,23 @@
     let forceOpenAll = null;
 
     function initHeader() {
-      document.title = CFG.nome + " — " + (CFG.sottotitolo || "Archivio A4");
-      document.getElementById("brand-badge").textContent = CFG.sigla || "A4";
-      document.getElementById("brand-title").textContent = CFG.nome || "Archivio";
+      const siteName = CFG.nome || "DuePagine.it";
+      document.title = siteName + " — " + (CFG.sottotitolo || "Archivio A4");
+
+      const titleEl = document.getElementById("brand-title");
+      titleEl.textContent = "";
+      if (siteName.endsWith(".it")) {
+        titleEl.appendChild(document.createTextNode(siteName.slice(0, -3)));
+        const tld = document.createElement("span");
+        tld.className = "brand-tld";
+        tld.textContent = ".it";
+        titleEl.appendChild(tld);
+      } else {
+        titleEl.textContent = siteName;
+      }
+
       document.getElementById("brand-sub").textContent = CFG.sottotitolo || "";
-      document.getElementById("site-footer").textContent = (CFG.nome || "") + " • " + (CFG.footer || "");
+      document.getElementById("site-footer").textContent = siteName + " • " + (CFG.footer || "");
       try {
         if (localStorage.getItem("arch_dark") === "1") {
           document.body.classList.add("dark-mode");
@@ -149,7 +164,7 @@
         areaWrap.innerHTML = ["__ALL__", ...areas].map(a => {
           const lbl = a === "__ALL__" ? "Tutte le aree (" + areas.length + ")" : a;
           const act = a === activeArea ? "active" : "";
-          return `<button type="button" class="pill ${act}" onclick="setArea('${a.replace(/'/g, "\'")}')">${lbl}</button>`;
+          return `<button type="button" class="pill ${act}" onclick="setArea('${a.replace(/'/g, "\\'")}')">${lbl}</button>`;
         }).join("");
       } else {
         areaWrap.style.display = "none";
@@ -167,7 +182,6 @@
       sel.innerHTML = `<option value="__ALL__">Tutte le materie (${subjects.length})</option>` +
         subjects.map(s => `<option value="${s}" ${s === activeSubject ? "selected" : ""}>${s}</option>`).join("");
 
-      // Barra alfabetica A-Z per le materie: appare in automatico quando le materie superano 12 (pronta per 1.000 materie!)
       const alphaWrap = document.getElementById("alpha-bar");
       if (subjects.length > 12 && currentMode === "tree") {
         const initials = new Set(subjects.map(s => s.charAt(0).toUpperCase()));
@@ -203,22 +217,21 @@
     function renderLessonRow(item, orderLabel) {
       const href = pdfUrl(item.file);
       const badge = orderLabel ? `<span class="order-tag">${orderLabel}</span>` : "";
-      const typeBadge = item.tipo ? `<span class="count-badge" style="margin-left:6px;font-weight:600;">${item.tipo}</span>` : "";
+      const typeBadge = item.tipo ? `<span class="count-badge lesson-type-badge">${item.tipo}</span>` : "";
       return `<li class="lesson-row">
         <div class="lesson-info">
-          <div class="lesson-title">${badge}${item.titolo}${typeBadge}</div>
+          <div class="lesson-title">${badge}<span>${item.titolo}</span>${typeBadge}</div>
           <div class="lesson-meta">${item.sottotitolo || ""}</div>
         </div>
         <div class="lesson-actions">
           <a class="btn primary" href="${href}" target="_blank" rel="noopener">Apri PDF</a>
-          <a class="btn" href="${href}" download>Scarica A4</a>
+          <a class="btn btn-download" href="${href}" download>Scarica A4</a>
         </div>
       </li>`;
     }
 
     function render() {
       const published = getPublished();
-      // Se oggi è prima del lancio (nessuna uscita pubblicata), mostriamo comunque l'archivio in anteprima automatica
       const items = published.length ? published : RAW_CATALOG;
       buildFilters(items);
 
@@ -260,7 +273,6 @@
         return;
       }
 
-      // MODALITÀ ALBERO: AREA -> MATERIA -> SOTTOMENÙ -> LEZIONI (ordinate per anno o sequenza logica)
       const tree = {};
       filtered.forEach(item => {
         (item.percorsi || []).forEach(p => {
@@ -283,7 +295,6 @@
         return;
       }
 
-      // Se ci sono poche materie (<= 5) o una ricerca attiva, apriamo di default i menù; con tante materie li teniamo chiusi per pulizia
       const totalVisibleSubjects = areaKeys.reduce((acc, a) => acc + Object.keys(tree[a]).length, 0);
       const defaultOpen = forceOpenAll !== null ? forceOpenAll : (Boolean(q) || totalVisibleSubjects <= 4);
 
@@ -309,8 +320,12 @@
             </div>`;
           }).join("");
 
-          const col = (window.ARCHIVIO_PALETTE && window.ARCHIVIO_PALETTE.getColor(mat)) || "#1d4ed8";
-          return `<div class="subject-card ${defaultOpen ? 'open' : ''}" style="border-left: 5px solid ${col};">
+          const col = (window.ARCHIVIO_PALETTE && window.ARCHIVIO_PALETTE.getColor(mat)) || "#3E7A65";
+          const isLight = window.ARCHIVIO_PALETTE && window.ARCHIVIO_PALETTE.isLightColor(col);
+          const ink = isLight ? "#1F2421" : "#FFFFFF";
+          const outlineText = isLight ? "var(--text)" : col;
+
+          return `<div class="subject-card ${defaultOpen ? 'open' : ''}" style="--card-color: ${col}; --card-ink: ${ink}; --card-outline-text: ${outlineText};">
             <button type="button" class="subject-toggle" onclick="this.parentElement.classList.toggle('open')">
               <span class="subject-left"><span class="subject-name">${mat}</span><span class="count-badge">${uniqueLessons} ${uniqueLessons===1?'lezione':'lezioni'}</span></span>
               <span class="chevron">▸</span>
