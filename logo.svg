@@ -6,5 +6,5 @@
   <path d="M32 17 C38 12 46 11 53 12 V45 C46 44 38 45 32 50 Z"
         fill="#FFFFFF" stroke="#3E7A65" stroke-width="3.5" stroke-linejoin="round"/>
   <path d="M30 16 L32 18.5 L34 16 V52 H30 Z" fill="#1F2421"/>
-  <path d="M42 11.5 H48 V29 L45 26 L42 29 Z" fill="#E5B84B"/>
+  <path d="M42 11.5 H48 V29 L45 26 L42 29 Z" fill="#EEC65B"/>
 </svg>
