@@ -1,7 +1,7 @@
 // MOTORE CROMATICO UNIVERSALE (pronto per centinaia di materie e tipologie)
 window.ARCHIVIO_PALETTE = (function() {
   const PRESET = {
-    "storia": "#E5B84B",
+    "storia": "#EEC65B",
     "storia romana": "#D9A438",
     "storia greca": "#C9962C",
     "filosofia": "#3E7A65",
