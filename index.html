@@ -6,6 +6,28 @@
   <title>DuePagine.it — Archivio Lezioni A4</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="stylesheet" href="style.css">
+  <style>
+    .btn-listen {
+      background: #EEC65B;
+      border-color: #D8AD3B;
+      color: #1F2421 !important;
+      font-weight: 700;
+    }
+    .btn-listen:hover {
+      background: #E5B943;
+      border-color: #C79B2A;
+    }
+    body.dark-mode .btn-listen {
+      background: #D9AE42;
+      border-color: #EEC65B;
+      color: #141715 !important;
+    }
+    body.high-contrast .btn-listen {
+      background: #FFD166;
+      border-color: #FFFFFF;
+      color: #000000 !important;
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#archive-output">Vai subito all'archivio delle lezioni</a>
@@ -72,7 +94,7 @@
           <strong>DuePagine.it</strong> nasce dalla convinzione che la chiarezza e la sintesi non siano nemiche della profondità, ma la sua forma più esigente. Ogni argomento di Storia, Filosofia — e progressivamente delle discipline ad esse collegate — è condensato in una scheda autonoma di <strong>esattamente due pagine A4 fronte-retro</strong>, articolata in <strong>dieci capitoli calibrati</strong>.
         </p>
         <p style="margin:0; font-size:0.9rem; color:var(--text-sec);">
-          Non si tratta di riassunti semplificati, ma di architetture concettuali ad alta densità scientifica: coordinate cronologiche e teoriche, nodi argomentativi, opere e fonti primarie, stato del dibattito critico e raccordi interdisciplinari, in un formato pronto da leggere sullo schermo, stampare, annotare e portare in aula o in conferenza.
+          Non si tratta di riassunti semplificati, ma di architetture concettuali ad alta densità scientifica: coordinate cronologiche e teoriche, nodi argomentativi, opere e fonti primarie, stato del dibattito critico e raccordi interdisciplinari, fruibili sia su schermo (smartphone, tablet e PC) sia su carta stampata.
         </p>
       </div>
 
@@ -90,13 +112,13 @@
       </div>
 
       <div class="guide-sec">
-        <h3>3. Come usare l'archivio: le funzioni principali</h3>
+        <h3>3. Le funzioni principali del sito</h3>
         <ul>
-          <li><strong>Ricerca istantanea trasversale:</strong> filtra in tempo reale per materia, autore, concetto, periodo storico, opera o parola chiave.</li>
-          <li><strong>Filtri combinabili per Area, Materia e Tipologia:</strong> isolano singole discipline o distinguono tra lezioni base, approfondimenti, fonti storiche, letture d'opera e percorsi pluridisciplinari.</li>
-          <li><strong>Tre modalità di vista:</strong> <em>Menù e Sottomenù</em> (indice ad albero ordinato cronologicamente), <em>Ultime uscite</em> (aggiornamenti più recenti) e <em>Alfabetico A–Z</em>.</li>
-          <li><strong>Apri PDF e Scarica A4:</strong> ogni scheda può essere letta subito nel browser oppure salvata sul dispositivo, pronta per la stampa fronte-retro, la lettura offline, l'ascolto vocale o la traduzione automatica.</li>
-          <li><strong>Gratuito e senza barriere:</strong> nessuna pubblicità, nessuna registrazione obbligatoria e aggiornamento continuo con nuove lezioni e percorsi di approfondimento.</li>
+          <li><strong>Doppia fruizione universale (Leggi + PDF A4):</strong> ogni lezione può essere letta in <strong>modalità fluida</strong> (pulsante <em>Leggi</em>, adattata automaticamente a smartphone, tablet e PC senza bisogno di fare zoom, con regolazione del carattere <strong>A− / A+</strong> e indice cliccabile dei 10 capitoli) oppure aperta e scaricata come <strong>scheda PDF A4</strong> fronte-retro pronta per la stampa e l'archiviazione.</li>
+          <li><strong>Lettura vocale integrata con controllo per capitolo:</strong> già nell'elenco principale accanto a <em>Leggi</em> trovi il pulsante giallo <strong>🔊 Ascolta</strong>; all'interno della pagina una barra audio fissa permette di ascoltare la lezione direttamente dal browser (su PC Windows, Mac, Linux, smartphone e tablet) mentre si segue il testo evidenziato, con comandi per avviare/fermare, saltare al capitolo <strong>Primo</strong>, <strong>Precedente</strong>, <strong>Successivo</strong>, <strong>Ultimo</strong> oppure iniziare da qualsiasi capitolo con il pulsante <strong>🔊 Leggi da qui</strong>.</li>
+          <li><strong>Approfondimenti interattivi permanenti:</strong> ogni lezione collega i concetti e gli autori chiave a fonti culturali pubbliche e autorevoli (come l'Enciclopedia Treccani), cliccabili direttamente dall'archivio, dentro la pagina <em>Leggi</em> e dentro i PDF A4 (voci evidenziate in verde), aprendosi in una nuova scheda per non perdere mai il segno.</li>
+          <li><strong>Ricerca istantanea e tre modalità di navigazione:</strong> filtro in tempo reale per materia, autore, concetto o parola chiave; filtri combinabili per Area, Materia e Tipologia; viste <em>Menù e Sottomenù</em> (ordine cronologico), <em>Ultime uscite</em> e <em>Alfabetico A–Z</em>.</li>
+          <li><strong>Gratuito, accessibile e rispettoso della privacy:</strong> nessuna pubblicità, nessuna registrazione, nessun cookie di profilazione e temi <em>Scuro</em> e <em>Alto contrasto</em> salvati solo sul dispositivo del lettore.</li>
         </ul>
       </div>
     </div>
@@ -112,62 +134,60 @@
 
       <div class="guide-sec">
         <p style="margin:0 0 8px; font-size:0.9rem; color:var(--text-sec);">
-          Sia il sito web sia ogni scheda PDF di <strong>DuePagine.it</strong> sono progettati per garantire la fruizione autonoma a persone non vedenti, ipovedenti, con Disturbi Specifici dell'Apprendimento (DSA), con difficoltà motorie o con esigenze linguistiche specifiche, utilizzando esclusivamente strumenti gratuiti già disponibili sui comuni dispositivi.
+          Sia l'archivio principale, sia la pagina di lettura fluida (<strong>Leggi</strong>), sia ogni scheda <strong>PDF A4</strong> di <strong>DuePagine.it</strong> sono progettati per garantire la fruizione autonoma a persone non vedenti, ipovedenti, con Disturbi Specifici dell'Apprendimento (DSA), con difficoltà motorie o con esigenze linguistiche specifiche, utilizzando esclusivamente strumenti gratuiti già presenti sui comuni dispositivi.
         </p>
       </div>
 
       <div class="guide-sec">
-        <h3>1. Persone non vedenti: lettori di schermo (Screen Reader) e Braille</h3>
-        <ul>
-          <li><strong>Windows (NVDA gratuito e JAWS):</strong> apri il PDF in <strong>Adobe Acrobat Reader</strong> o in <strong>Microsoft Edge</strong>. Usa il tasto <strong>H</strong> per saltare tra i capitoli, le frecce per scorrere riga per riga e <em>Insert + Freccia giù</em> per la lettura continua.</li>
-          <li><strong>macOS (VoiceOver integrato):</strong> attiva con <strong>Cmd + F5</strong> e usa il Rotore (<em>VO + U</em>) su «Intestazioni» per muoverti tra i capitoli della scheda.</li>
-          <li><strong>iPhone e iPad (VoiceOver):</strong> attiva in <em>Impostazioni → Accessibilità → VoiceOver</em> e imposta il rotore su «Intestazioni» per scorrere i capitoli con un solo dito.</li>
-          <li><strong>Android (TalkBack):</strong> apri il PDF scaricato con Google Drive o Microsoft Edge e usa i gesti di navigazione per «Intestazioni».</li>
-          <li><strong>Display Braille:</strong> il testo dei PDF è pulito e privo di spezzature artificiali, pienamente compatibile con le barre Braille collegate a NVDA, JAWS, VoiceOver e TalkBack.</li>
-        </ul>
-      </div>
-
-      <div class="guide-sec">
-        <h3>2. Persone ipovedenti: contrasto, zoom e riadattamento del testo</h3>
-        <ul>
-          <li><strong>Tema Alto contrasto e Scuro:</strong> attiva in alto a destra <strong>Alto contrasto</strong> (sfondo nero puro, testo bianco e accenti giallo oro) oppure <strong>Scuro</strong>. La preferenza resta salvata automaticamente sul dispositivo.</li>
-          <li><strong>Ingrandimento fino al 400%:</strong> sia il sito sia i PDF sono interamente vettoriali; puoi ingrandire con <strong>Ctrl + «+»</strong> (Windows/Linux) o <strong>Cmd + «+»</strong> (Mac) senza perdere nitidezza.</li>
-          <li><strong>Modalità Riadatta (Reflow) sui PDF:</strong> in Adobe Acrobat Reader attiva <em>Vista → Zoom → Riadatta</em> (<strong>Ctrl + 4</strong>) per adattare automaticamente il testo alla larghezza dello schermo a qualsiasi dimensione.</li>
-        </ul>
-      </div>
-
-      <div class="guide-sec">
-        <h3>3. Utenti con DSA (dislessia, affaticamento visivo) e ascolto ad alta voce</h3>
+        <h3>1. Lettura vocale integrata nel sito (per DSA, ipovedenti e ascolto su ogni dispositivo)</h3>
         <p style="margin:0 0 6px; font-size:0.88rem; color:var(--text-sec);">
-          La struttura fissa in 10 capitoli brevi e omogenei riduce il carico cognitivo. Per ascoltare le lezioni con voci italiane naturali ed evidenziazione sincrona della parola letta:
+          Cliccando il pulsante giallo <strong>🔊 Ascolta</strong> accanto a <strong>Leggi</strong> nell'archivio principale (oppure aprendo la lezione con <strong>Leggi</strong>) non occorre installare alcuna app aggiuntiva: la lettura vocale è già pronta nella pagina e funziona su <strong>PC Windows, Mac, Linux, smartphone Android, iPhone e iPad</strong>, anche mentre si legge il testo sullo schermo:
         </p>
         <ul>
-          <li><strong>PC Windows, Mac e Linux (Microsoft Edge gratuito):</strong> apri il PDF in Edge e premi <strong>Ctrl + Maiusc + U</strong> (oppure clicca su <em>Leggi ad alta voce</em> in alto). Puoi scegliere voci naturali (es. Elsa o Diego) e regolare la velocità.</li>
-          <li><strong>Smartphone e Tablet Android:</strong> apri il PDF con <strong>Microsoft Edge</strong> → tre puntini → <em>Leggi ad alta voce</em>; oppure attiva <em>Seleziona per ascoltare</em> in <em>Impostazioni → Accessibilità</em>.</li>
-          <li><strong>iPhone e iPad:</strong> attiva una sola volta <em>Impostazioni → Accessibilità → Contenuto letto ad alta voce → Leggi schermata</em> (e <em>Evidenzia contenuto</em>). Aprendo il PDF, scorri con due dita dall'alto verso il basso per avviare la lettura.</li>
-          <li><strong>Stampa ad alta leggibilità:</strong> i PDF sono privi di sfondi pesanti e risultano nitidi anche stampati su carta opaca o avorio per ridurre il riverbero.</li>
+          <li><strong>Barra audio fissa in alto:</strong> ti segue mentre scorri la lezione e offre i pulsanti <strong>▶ Ascolta / ⏹ Ferma</strong>, <strong>⏮ Primo</strong>, <strong>◀ Prec.</strong>, <strong>Succ. ▶</strong> e <strong>Ultimo ⏭</strong> per muoverti istantaneamente tra i 10 capitoli.</li>
+          <li><strong>Pulsante «🔊 Leggi da qui» su ogni capitolo:</strong> permette di far partire la voce esattamente dal capitolo desiderato; il capitolo in lettura si evidenzia automaticamente con un bordo colorato e scorre sullo schermo.</li>
+          <li><strong>Ascolto sui PDF A4:</strong> se preferisci ascoltare il file PDF impaginato con evidenziazione parola per parola, aprilo con <strong>Microsoft Edge</strong> (gratuito su Windows, Mac, Linux e Android) e premi <strong>Ctrl + Maiusc + U</strong> (Mac: <strong>Cmd + Maiusc + U</strong>); su iPhone/iPad scorri con due dita dall'alto verso il basso dopo aver attivato <em>Leggi schermata</em> in <em>Impostazioni → Accessibilità</em>.</li>
         </ul>
       </div>
 
       <div class="guide-sec">
-        <h3>4. Difficoltà motorie: navigazione senza mouse e controllo vocale</h3>
+        <h3>2. Persone non vedenti: lettori di schermo (Screen Reader) e Braille</h3>
         <ul>
-          <li><strong>Solo tastiera:</strong> tutti i filtri, i menu e i pulsanti sono raggiungibili con <strong>Tab / Shift + Tab</strong>, attivabili con <strong>Invio</strong> o <strong>Spazio</strong> e chiudibili con <strong>Esc</strong>. In cima alla pagina è presente un collegamento rapido per saltare subito all'archivio.</li>
-          <li><strong>Controllo vocale:</strong> ogni pulsante ha un'etichetta chiara riconosciuta dai sistemi vocali integrati (Accesso Vocale su Windows 11, Controllo Vocale su macOS/iOS, Voice Access su Android).</li>
+          <li><strong>Lettura su pagina web «Leggi»:</strong> i 10 capitoli sono strutturati con intestazioni semantiche ordinate, indice navigabile e pulsanti etichettati (<em>aria-label</em>) pienamente compatibili con <strong>NVDA</strong>, <strong>JAWS</strong>, <strong>VoiceOver</strong> e <strong>TalkBack</strong>.</li>
+          <li><strong>Windows (NVDA gratuito e JAWS) sui PDF:</strong> apri il PDF in <strong>Adobe Acrobat Reader</strong> o in <strong>Microsoft Edge</strong>. Usa il tasto <strong>H</strong> per saltare tra i capitoli, le frecce per scorrere riga per riga e <em>Insert + Freccia giù</em> per la lettura continua.</li>
+          <li><strong>macOS, iPhone e iPad (VoiceOver integrato):</strong> attiva VoiceOver (<strong>Cmd + F5</strong> su Mac; <em>Impostazioni → Accessibilità</em> su iOS) e imposta il Rotore su «Intestazioni» per muoverti tra i capitoli.</li>
+          <li><strong>Android (TalkBack):</strong> apri la pagina <em>Leggi</em> nel browser oppure il PDF in Google Drive / Microsoft Edge e usa i gesti di navigazione per «Intestazioni».</li>
+          <li><strong>Display Braille:</strong> il testo è pulito e privo di spezzature artificiali, pienamente compatibile con le barre Braille collegate agli screen reader.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>3. Persone ipovedenti: carattere regolabile, contrasto e riadattamento</h3>
+        <ul>
+          <li><strong>Ingrandimento immediato (A+ / A−):</strong> nella barra superiore della pagina <em>Leggi</em> i pulsanti <strong>A+</strong> e <strong>A−</strong> ingrandiscono o riducono il testo senza dover fare zoom orizzontale; la misura scelta resta salvata sul dispositivo.</li>
+          <li><strong>Tema Alto contrasto e Scuro:</strong> attiva in alto a destra <strong>Alto contrasto</strong> (sfondo nero puro, testo bianco e accenti giallo oro) oppure <strong>Scuro</strong>. La preferenza si sincronizza automaticamente tra l'archivio e la pagina <em>Leggi</em>.</li>
+          <li><strong>Zoom fino al 400% e modalità Riadatta (Reflow) sui PDF:</strong> puoi ingrandire il browser con <strong>Ctrl/Cmd + «+»</strong> senza perdita di nitidezza; su Adobe Acrobat Reader attiva <em>Vista → Zoom → Riadatta</em> (<strong>Ctrl + 4</strong>) per adattare il PDF allo schermo.</li>
+        </ul>
+      </div>
+
+      <div class="guide-sec">
+        <h3>4. Difficoltà motorie: navigazione solo tastiera e controllo vocale</h3>
+        <ul>
+          <li><strong>Solo tastiera:</strong> tutti i filtri, i capitoli, i controlli audio (<em>Primo, Prec., Ascolta, Succ., Ultimo</em>) e i pulsanti sono raggiungibili con <strong>Tab / Shift + Tab</strong>, attivabili con <strong>Invio</strong> o <strong>Spazio</strong> e chiudibili con <strong>Esc</strong>. In cima a ogni pagina è presente un collegamento rapido per saltare subito al contenuto.</li>
+          <li><strong>Controllo vocale:</strong> ogni pulsante dispone di un'etichetta chiara riconosciuta da <em>Accesso Vocale</em> (Windows 11), <em>Controllo Vocale</em> (macOS/iOS) e <em>Voice Access</em> (Android).</li>
         </ul>
       </div>
 
       <div class="guide-sec">
         <h3>5. Traduzione integrale in oltre 130 lingue</h3>
         <ul>
-          <li><strong>Google Traduttore (gratuito, oltre 130 lingue):</strong> clicca <em>Scarica A4</em> → vai su <strong>translate.google.it</strong> → scheda <strong>Documenti</strong> → scegli la lingua → carica il PDF → clicca <strong>Traduci</strong> e scarica il file tradotto mantenendo le due pagine A4.</li>
-          <li><strong>DeepL (molto curato per le lingue europee):</strong> vai su <strong>deepl.com/translator</strong> → scheda <strong>Traduci file</strong> → carica il PDF e scarica la traduzione.</li>
+          <li><strong>Traduzione istantanea della pagina «Leggi»:</strong> su Chrome, Edge o Safari è sufficiente cliccare il pulsante di traduzione del browser per leggere subito l'intera lezione nella propria lingua.</li>
+          <li><strong>Traduzione dei PDF A4 (Google Traduttore e DeepL):</strong> clicca <em>Scarica</em> → vai su <strong>translate.google.it</strong> (scheda <em>Documenti</em>, oltre 130 lingue) oppure su <strong>deepl.com/translator</strong> (scheda <em>Traduci file</em>) → carica il PDF per ottenere la traduzione mantenendo le due pagine A4.</li>
         </ul>
       </div>
     </div>
   </div>
 
-  
   <!-- MODALE PRIVACY E COOKIE (ZERO TRACKING / ZERO BANNER) -->
   <div id="privacy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacy-title" onclick="if(event.target===this) closePrivacy()">
     <div class="modal-box">
@@ -348,6 +368,7 @@
         </div>
         <div class="lesson-actions">
           <a class="btn primary" href="${readHref}">Leggi</a>
+          <a class="btn btn-listen" href="${readHref}&ascolta=1" aria-label="Ascolta la lezione ${item.titolo}">🔊 Ascolta</a>
           <a class="btn btn-download" href="${href}" target="_blank" rel="noopener">PDF A4</a>
           <a class="btn btn-download" href="${href}" download>Scarica</a>
         </div>

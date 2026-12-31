@@ -1,4 +1,4 @@
-// TESTI COMPLETI LEZIONI DUEPAGINE.IT — Anno 2027 (Settimana 1 • Link ponte su tutte le 9 lezioni)
+// TESTI COMPLETI LEZIONI DUEPAGINE.IT — Anno 2027 (Settimane 1–2 • 18 lezioni interattive)
 window.DUEPAGINE_TESTI = Object.assign(window.DUEPAGINE_TESTI || {}, {
   "storia-3-scoperte-geografiche": {
     "capitoli": [
@@ -457,6 +457,465 @@ window.DUEPAGINE_TESTI = Object.assign(window.DUEPAGINE_TESTI || {}, {
       "Leggi di Norimberga": "leggi-di-norimberga",
       "Gestapo": "gestapo",
       "Hannah Arendt": "hannah-arendt"
+    }
+  },
+  "storia-3-guerre-d-italia": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Tra il 1494 e il 1559 la penisola italiana diventa il teatro principale dello scontro tra le grandi monarchie europee, soprattutto Francia e Spagna asburgica. Il problema storico centrale delle Guerre d'Italia consiste nel divario tra l'altissimo prestigio culturale ed economico degli Stati italiani e la loro strutturale debolezza politica e militare. In sessantacinque anni l'Italia perde l'indipendenza e viene inserita nell'orbita imperiale spagnola."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: la fine dell'equilibrio",
+        "testo": "Alla morte di Lorenzo il Magnifico (1492) e di papa Innocenzo VIII si spezza il fragile sistema diplomatico inaugurato con la Pace di Lodi. Gli Stati regionali italiani, divisi da rivalità interne e privi di eserciti nazionali permanenti, ricorrono imprudentemente all'aiuto straniero: Ludovico il Moro, signore di Milano, chiama in Italia il re di Francia Carlo VIII per contrastare Napoli, aprendo la porta a sessant'anni di invasioni europee."
+      },
+      {
+        "titolo": "3. Dalla discesa di Carlo VIII allo scontro con Carlo V",
+        "testo": "Nel 1494 Carlo VIII attraversa l'Italia quasi senza resistenza fino a Napoli, provocando la caduta dei Medici a Firenze e la repubblica di Girolamo Savonarola. Dopo le campagne di Luigi XII e la Lega di Cambrai contro Venezia, il conflitto cambia scala nel 1519 quando Carlo V d'Asburgo unisce i domini spagnoli e imperiali, accerchiando la Francia di Francesco I. La battaglia di Pavia (1525) segna la disfatta e la cattura del sovrano francese."
+      },
+      {
+        "titolo": "4. Il Sacco di Roma e il consolidamento imperiale",
+        "testo": "Allarmati dalla potenza asburgica, papa Clemente VII, Francia, Venezia e Firenze formano la Lega di Cognac. La risposta imperiale culmina nel maggio 1527 nel Sacco di Roma, compiuto dai lanzichenecchi luterani senza paga: un trauma simbolico e religioso per l'intera cristianità. Con la pace di Cambrai (1529) e l'incoronazione di Carlo V a Bologna (1530), l'imperatore impone il proprio arbitrio sull'Italia e restaura i Medici a Firenze."
+      },
+      {
+        "titolo": "5. Rivoluzione militare e costi della guerra",
+        "testo": "Le campagne italiane accelerano la «rivoluzione militare» della prima età moderna: le compagnie di ventura tradizionali vengono travolte da fanterie disciplinate (picchieri svizzeri, tercios spagnoli) e dall'artiglieria d'assedio in bronzo, capace di abbattere le vecchie mura medievali. Per resistere nasce la fortificazione «alla moderna» (bastioni bassi e spessi). I costi bellici enormi costringono le monarchie a sviluppare fisco centralizzato e debito pubblico."
+      },
+      {
+        "titolo": "6. Tensioni, devastazioni e crisi della libertà italiana",
+        "testo": "Il passaggio continuo di eserciti mercenari porta saccheggi, carestie, epidemie e un drastico crollo demografico in molte aree padane e centrali. Le repubbliche comunali e rinascimentali — da Firenze (trasformata in ducato mediceo) a Siena — cedono il passo a principati dinastici fedeli alla Spagna. Solo la Repubblica di Venezia conserva piena indipendenza politica, pur dovendo ridimensionare le proprie ambizioni sulla terraferma."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: la Pace di Cateau-Cambrésis",
+        "testo": "Dopo l'abdicazione di Carlo V (1556), il conflitto prosegue tra suo figlio Filippo II di Spagna ed Enrico II di Francia fino alla Pace di Cateau-Cambrésis (1559). La Spagna ottiene il dominio diretto su Milano, Napoli, Sicilia, Sardegna e Stato dei Presidi, e un'egemonia indiretta su quasi tutta la penisola. Inizia un lungo periodo di stabilità politica («pax hispanica») destinato a durare fino alle guerre di successione del Settecento."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "La Storia d'Italia di Francesco Guicciardini (scritta tra il 1537 e il 1540) offre la ricostruzione più lucida e disincantata della tragedia politica italiana dal 1494 al 1534. Le pagine finali de Il Principe di Niccolò Machiavelli (cap. XXVI, «Esortazione a pigliare la Italia e liberarla dalle mani de' barbari») mostrano l'urgenza di milizie proprie. Preziosi anche i dispacci degli ambasciatori veneti per seguire le trattative diplomatiche."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "La storiografia risorgimentale lesse il 1559 come l'inizio di una decadenza morale ed economica assoluta sotto il «giogo spagnolo». La ricerca moderna (Fernand Braudel, Elena Fasano Guarini, Aurelio Musi) ha profondamente corretto questo giudizio: l'Italia spagnola conservò fino al Seicento un ruolo finanziario e manifatturiero vitale, mentre il sistema imperiale si resse sul compromesso continuo con i patriziati locali e le élite urbane."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Le Guerre d'Italia dialogano strettamente con la letteratura (Ariosto, Castiglione, Machiavelli, Guicciardini), con la storia dell'arte (la diaspora degli artisti dopo il Sacco di Roma e la nascita del Manierismo) e con la storia della scienza (ingegneria militare e balistica di Niccolò Tartaglia). La riflessione sulla sovranità, sull'equilibrio tra potenze e sul rapporto tra forza e diritto resta un classico della scienza politica moderna."
+      }
+    ],
+    "linkInline": {
+      "Guerre d'Italia": "guerre-italia",
+      "Carlo V": "carlo-v",
+      "Sacco di Roma": "sacco-di-roma",
+      "Cateau-Cambrésis": "cateau-cambresis",
+      "Francesco Guicciardini": "guicciardini"
+    }
+  },
+  "filosofia-3-epicureismo": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Nato a Samo nel 341 a.C., Epicuro fonda ad Atene intorno al 306 a.C. la scuola del Giardino, aperta significativamente anche a donne e schiavi. Il problema filosofico fondamentale è pratico: liberare l'uomo dalle paure irrazionali (degli dèi, della morte, del dolore) per raggiungere la felicità. La filosofia è definita espressamente come un «farmaco» capace di curare l'anima e restituire serenità interiore in un'epoca di crisi politica."
+      },
+      {
+        "titolo": "2. Canonica: sensazioni, prolessi ed errore",
+        "testo": "La teoria della conoscenza epicurea (detta «canonica» perché fornisce il canone, cioè il criterio della verità) ha una base rigorosamente sensista. Le sensazioni sono sempre vere, poiché prodotte da sottili pellicole di atomi (eidola) che si staccano dai corpi; dal loro ripetersi nascono le anticipazioni o concetti (prolessi). L'errore non risiede mai nei sensi, ma nell'opinione che giudica frettolosamente senza attendere la conferma empirica."
+      },
+      {
+        "titolo": "3. Fisica materialistica: atomismo e clinamen",
+        "testo": "Riprendendo l'atomismo di Democrito, Epicuro sostiene che tutto ciò che esiste è composto di atomi indivisibili e vuoto infinito, senza alcun finalismo provvidenziale: anche l'anima è materiale e si dissolve con il corpo. Per evitare il rigido determinismo meccanico, Epicuro introduce il clinamen, una minima deviazione spontanea degli atomi dalla caduta verticale. Essa rende possibili gli urti creativi e fonda fisicamente la libertà umana."
+      },
+      {
+        "titolo": "4. Etica del piacere: edonismo sobrio e quadrifarmaco",
+        "testo": "L'etica epicurea propone un edonismo razionale e austero, lontanissimo dalla ricerca sfrenata dei piaceri. Il sommo bene coincide con il piacere «catastematico» (stabile), inteso come assenza di dolore fisico (aponia) e di turbamento dell'anima (atarassia). La filosofia offre il «quadrifarmaco»: (1) gli dèi non vanno temuti perché vivono beati negli intermundia; (2) la morte è nulla; (3) il bene è facile da ottenere; (4) il male è breve o sopportabile."
+      },
+      {
+        "titolo": "5. Calcolo dei piaceri, amicizia e «vivi nascosto»",
+        "testo": "Per orientarsi nella vita pratica occorre un calcolo prudente che distingue tre tipi di desideri: naturali e necessari (fame, sete, amicizia — gli unici da soddisfare sempre), naturali ma non necessari (cibi raffinati) e vani (ricchezza, potere, gloria — fonti di ansia). Epicuro sconsiglia la politica attiva («vivi nascosto», lathe biosas) ed esalta invece l'amicizia come il bene più prezioso per la sicurezza e la gioia condivisa nella comunità."
+      },
+      {
+        "titolo": "6. Tensioni, aporie e polemiche antiche",
+        "testo": "L'epicureismo fu la scuola più avversata nell'antichità: gli stoici ne criticarono il materialismo privo di provvidenza e il disimpegno civile, mentre avversari interessati ne caricaturarono il piacere come volgare dissolutezza. Sul piano teorico, il clinamen apparve a molti (come Cicerone) un espediente arbitrario privo di causa; inoltre, l'ideale del «vivi nascosto» presuppone comunque leggi giuste garantite da chi accetta di governare."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: da Roma alla modernità",
+        "testo": "Nel I secolo a.C. l'epicureismo conosce grande fortuna a Roma (Filodemo di Gadara, Virgilio, Orazio), ma viene poi osteggiato dal cristianesimo medievale per la negazione della provvidenza e dell'immortalità dell'anima. La riscoperta del manoscritto di Lucrezio da parte di Poggio Bracciolini nel 1417 riaccende l'atomismo moderno: Gassendi, Hobbes, l'Illuminismo e il giovane Marx (che dedica la tesi di laurea a Democrito ed Epicuro) ne riprendono l'eredità."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Degli oltre trecento scritti di Epicuro ci restano soprattutto tre lettere conservate da Diogene Laerzio — tra cui la celebre Lettera a Meneceo sulla felicità, la morte e i desideri — e le Massime capitali. Monumentale esposizione poetica latina della fisica e dell'etica epicurea è il De rerum natura di Lucrezio (I sec. a.C.), opera fondamentale per lavorare in classe sul rapporto tra scienza della natura, paura religiosa e liberazione umana."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "La storiografia filosofica contemporanea ha definitivamente sfatato il mito dell'epicureismo come filosofia del godimento egoistico, mettendone in luce il rigore ascetico e terapeutico (Pierre Hadot, Martha Nussbaum). Il ritrovamento e la decifrazione progressiva dei papiri carbonizzati di Ercolano (Villa dei Papiri) stanno tuttora restituendo frammenti preziosi della biblioteca epicurea di Filodemo, arricchendo la nostra conoscenza della scuola."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "L'epicureismo dialoga direttamente con la letteratura latina (Lucrezio, Orazio), con la fisica moderna (teoria atomica e indeterminazione quantistica, spesso accostata per analogia al clinamen) e con l'ecologia contemporanea (sobrietà dei consumi e distinzione tra bisogni reali e desideri indotti). L'argomento epicureo sulla simmetria rispetto alla morte resta un riferimento vivo nella bioetica e nella filosofia esistenziale."
+      }
+    ],
+    "linkInline": {
+      "Epicuro": "epicuro",
+      "atomismo": "atomismo",
+      "clinamen": "clinamen",
+      "edonismo": "edonismo",
+      "Lucrezio": "lucrezio"
+    }
+  },
+  "storia-4-idee-politiche-ottocento": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Nella prima metà dell'Ottocento, tra la Restaurazione e la rivoluzione industriale, si definiscono le grandi culture politiche della modernità: liberalismo, democrazia, nazionalismo e socialismo. Il problema storico centrale consiste nel rispondere alla duplice eredità del 1789 e della fabbrica: come garantire la libertà individuale contro l'assolutismo, estendere la partecipazione politica e affrontare la nuova «questione sociale» del proletariato."
+      },
+      {
+        "titolo": "2. Il pensiero liberale: Costituzione, diritti e limiti del potere",
+        "testo": "Erede di Locke e Montesquieu, il liberalismo ottocentesco (Benjamin Constant, François Guizot) difende le libertà civili — stampa, opinione, associazione, proprietà privata — e la divisione dei poteri garantita da una Costituzione scritta e da un Parlamento. Sul piano economico sposa il liberismo di mercato. Tuttavia i liberali moderati temono gli eccessi della sovranità popolare e sostengono il suffragio censitario, riservato a chi possiede reddito e istruzione."
+      },
+      {
+        "titolo": "3. Democrazia politica, suffragio universale e libertà",
+        "testo": "I democratici (Giuseppe Mazzini, Alexandre Ledru-Rollin) vanno oltre il liberalismo moderato: rivendicano la sovranità popolare, la repubblica, l'istruzione pubblica e il suffragio universale maschile come condizione di reale uguaglianza politica. Pensatori liberal-democratici come Alexis de Tocqueville e John Stuart Mill analizzano con lucidità il nuovo rischio della «tirannide della maggioranza», cercando un equilibrio tra democrazia e tutela delle minoranze."
+      },
+      {
+        "titolo": "4. Il socialismo utopistico e la questione operaia",
+        "testo": "Di fronte allo sfruttamento nelle fabbriche, agli orari massacranti e al lavoro minorile, nasce il primo socialismo, poi definito «utopistico» da Marx. Autori come Henri de Saint-Simon, Charles Fourier, Robert Owen e Pierre-Joseph Proudhon criticano la proprietà privata illimitata e la concorrenza sfrenata, proponendo cooperative, comunità egualitarie (falansteri) o riforme del credito basate sull'armonia tra classi piuttosto che sullo scontro violento."
+      },
+      {
+        "titolo": "5. Il socialismo scientifico di Marx ed Engels",
+        "testo": "Con il Manifesto del Partito Comunista (1848), Karl Marx e Friedrich Engels imprimono una svolta radicale: la storia è mossa dalla lotta di classe tra borghesia proprietaria dei mezzi di produzione e proletariato salariato. Rifiutando l'utopia filantropica, il marxismo analizza scientificamente le contraddizioni interne del capitalismo e indica nella rivoluzione proletaria e nell'abolizione della proprietà privata borghese il passaggio a una società senza classi."
+      },
+      {
+        "titolo": "6. Cattolicesimo sociale, pensiero reazionario e nazionalismo",
+        "testo": "Accanto alle tre grandi correnti laiche operano il pensiero controrivoluzionario (Joseph de Maistre), che difende l'alleanza tra trono e altare, e il cattolicesimo liberale e sociale (Lamennais, poi la Rerum Novarum del 1891), che cerca una terza via tra liberismo e collettivismo. Trasversale a tutte le correnti è l'idea romantica di nazione, declinata in senso democratico e fraterno da Mazzini oppure in chiave statuale ed escludente nella seconda metà del secolo."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: partiti di massa e Prima Internazionale",
+        "testo": "Le idee della prima metà dell'Ottocento si traducono progressivamente in organizzazioni stabili: sindacati (Trade Unions), associazioni operaie e, nel 1864 a Londra, la Prima Internazionale, dove si confrontano marxisti, mazziniani e anarchici (Michail Bakunin). Nel secondo Ottocento l'allargamento del suffragio costringe anche liberali e cattolici a confrontarsi con la politica di massa e con le prime leggi di tutela sociale."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Il discorso di Benjamin Constant La libertà degli antichi paragonata a quella dei moderni (1819) chiarisce in modo magistrale il cuore del liberalismo moderno. La democrazia in America di Tocqueville (1835–1840) e Saggio sulla libertà di Mill (1859) restano classici per discutere il rapporto tra uguaglianza e libertà. Il Manifesto del Partito Comunista (1848) permette un confronto diretto con il programma di Mazzini (I doveri dell'uomo)."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "La storiografia politica (Norberto Bobbio, Eric Hobsbawm, François Furet) ha indagato il rapporto complesso tra le tre grandi famiglie ideologiche, mostrando come le democrazie costituzionali del Novecento siano nate proprio dalla loro sintesi storica: diritti liberali, suffragio democratico e Stato sociale di ispirazione socialista. A lungo si è discusso anche se il 1848 segni la rottura definitiva tra liberalismo borghese e movimento operaio."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Le ideologie dell'Ottocento dialogano strettamente con la filosofia politica, con l'economia politica classica e critica (Smith, Ricardo, Marx) e con il romanzo sociale europeo (Dickens, Balzac, Hugo, Zola), che rende visibile la condizione operaia. Il confronto tra libertà di mercato, uguaglianza sostanziale, diritti delle minoranze e ruolo dello Stato costituisce ancora oggi l'ossatura del dibattito costituzionale e politico contemporaneo."
+      }
+    ],
+    "linkInline": {
+      "liberalismo": "liberalismo",
+      "socialismo": "socialismo",
+      "Alexis de Tocqueville": "tocqueville",
+      "John Stuart Mill": "john-stuart-mill",
+      "Karl Marx": "karl-marx"
+    }
+  },
+  "filosofia-4-hume-morale-berkeley": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Nel Settecento l'empirismo britannico si spinge oltre la teoria della conoscenza per interrogare l'esistenza del mondo esterno, l'identità personale, la morale e la religione. Il vescovo irlandese George Berkeley (1685–1753) e lo scozzese David Hume (1711–1776) affrontano lo stesso nodo decisivo: se conosciamo soltanto le nostre percezioni, che cosa resta delle nozioni tradizionali di sostanza materiale, di anima e di fondamento razionale dell'etica?"
+      },
+      {
+        "titolo": "2. Berkeley: critica delle idee astratte e immaterialismo",
+        "testo": "Nel Trattato sui principi della conoscenza umana (1710), Berkeley nega l'esistenza di idee astratte e abbatte la distinzione lockiana tra qualità primarie e secondarie: tutte le qualità esistono solo nella mente che le percepisce. Il suo immaterialismo si riassume nel celebre principio esse est percipi («essere è essere percepito»). La materia autonoma non esiste: la stabilità del mondo è garantita dal fatto che Dio percepisce eternamente tutte le cose."
+      },
+      {
+        "titolo": "3. Hume: dissoluzione della sostanza materiale e dell'io",
+        "testo": "Hume applica la critica empirista di Berkeley anche alla sostanza spirituale. Non abbiamo alcuna impressione di una sostanza materiale esterna, né di un «io» semplice e permanente: guardando dentro noi stessi cogliamo solo un flusso incessante di percezioni diverse. La mente è dunque un «fascio di percezioni» (bundle theory), una sorta di teatro privo di palcoscenico fisso, cui la memoria e l'immaginazione conferiscono un'unità apparente."
+      },
+      {
+        "titolo": "4. L'etica di Hume: passioni, sentimento e simpatia",
+        "testo": "Contro il razionalismo morale, Hume afferma che «la ragione è, e deve solo essere, schiava delle passioni»: la ragione calcola i mezzi, ma non può mai indicare i fini né muovere la volontà. Il giudizio morale nasce da un sentimento immediato di approvazione o biasimo, reso possibile dalla simpatia (sympathy), ossia la naturale capacità umana di condividere le gioie e i dolori altrui. Virtuoso è ciò che appare utile o gradevole a sé e agli altri."
+      },
+      {
+        "titolo": "5. La «legge di Hume» e la giustizia come virtù artificiale",
+        "testo": "In una celebre pagina del Trattato, Hume denuncia il salto indebito dalle proposizioni descrittive («è») a quelle prescrittive («deve»): questa separazione tra fatti e valori è nota oggi come legge di Hume o divieto della fallacia naturalistica. Quanto alla società e alla politica, la giustizia e la proprietà non derivano da un contratto originario astratto, ma sono «virtù artificiali» nate storicamente per convenzione e utilità collettiva."
+      },
+      {
+        "titolo": "6. Critica della religione: miracoli, deismo e storia naturale",
+        "testo": "Hume sottopone a critica serrata sia le religioni rivelate (nel saggio Sui miracoli, osservando che è sempre più probabile l'errore umano della violazione di una legge di natura) sia il deismo razionalista. Nei Dialoghi sulla religione naturale (1779) smonta la prova fisico-teologica dell'ordine del mondo e il problema del male. Nella Storia naturale della religione (1757) spiega la nascita del sentimento religioso non con la ragione, ma con paura e speranza."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni nell'etica e nella filosofia moderna",
+        "testo": "L'etica humiana del sentimento e dell'utilità apre la strada all'utilitarismo di Jeremy Bentham e John Stuart Mill, oltre che all'economia morale di Adam Smith (suo grande amico). La critica della sostanza spirituale anticipa le moderne filosofie della mente, mentre la legge di Hume diventa nel Novecento uno dei capisaldi della metaetica analitica (G.E. Moore, R.M. Hare) nel dibattito sul fondamento oggettivo dei giudizi di valore."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Di Berkeley sono efficaci i Tre dialoghi tra Hylas e Philonous (1713), che mettono in scena in modo vivace la confutazione del materialismo. Di Hume si prestano al lavoro d'aula la Ricerca sui principi della morale (1751) sul ruolo della simpatia e dell'utilità, il celebre passo del Trattato (Libro III, parte I, sez. I) sul passaggio dall'«è» al «deve», e i Dialoghi sulla religione naturale per il confronto serrato tra scetticismo e fede."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "Berkeley fu spesso accusato di solipsismo, ma la critica moderna ha chiarito che egli intendeva difendere il senso comune e la religione contro il materialismo ateo. Su Hume moralista, gli interpreti hanno discusso il peso rispettivo dell'emotivismo e del realismo sociale: oggi si valorizza la sua etica delle virtù e la sua visione laica della convivenza civile, fondata su convenzioni condivise più che su rigidi comandi metafisici."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "L'immaterialismo di Berkeley dialoga sorprendentemente con la fisica contemporanea (ruolo dell'osservatore) e con le simulazioni digitali (realtà virtuale), mentre la teoria humiana dell'io come fascio di percezioni risuona nelle neuroscienze cognitive. La legge di Hume resta uno strumento critico indispensabile in bioetica, diritto e dibattito pubblico per distinguere sempre i dati scientifici dalle scelte morali e politiche."
+      }
+    ],
+    "linkInline": {
+      "George Berkeley": "berkeley",
+      "immaterialismo": "immaterialismo",
+      "simpatia": "simpatia",
+      "legge di Hume": "legge-di-hume",
+      "deismo": "deismo"
+    }
+  },
+  "storia-5-fascismo-anni-trenta": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Negli anni Trenta il regime fascista raggiunge il culmine del consenso interno e compie la svolta imperialista e razzista che lo lega indissolubilmente alla Germania nazista. Il problema storico centrale del fascismo maturo riguarda la sua natura di «totalitarismo imperfetto»: da un lato la pretesa di plasmare un «uomo nuovo» controllando ogni sfera della vita, dall'altro la convivenza con poteri tradizionali autonomi come la Monarchia e la Chiesa cattolica."
+      },
+      {
+        "titolo": "2. Fabbrica del consenso: scuola, gioventù, dopolavoro e media",
+        "testo": "Dopo i Patti Lateranensi (1929), il regime organizza sistematicamente il consenso di massa. L'Opera Nazionale Balilla (poi GIL) inquadra ragazzi e ragazze fin dall'infanzia; l'Opera Nazionale Dopolavoro gestisce sport, gite e tempo libero dei lavoratori; la scuola adotta il libro unico di Stato e nel 1931 viene imposto il giuramento di fedeltà ai docenti universitari. Radio (EIAR), cinegiornali dell'Istituto Luce e Minculpop orchestrano il culto del Duce."
+      },
+      {
+        "titolo": "3. Economia dalla crisi del '29 all'IRI e all'autarchia",
+        "testo": "Per fronteggiare la Grande Depressione, il regime avvia grandi opere pubbliche (bonifica dell'Agro Pontino) e crea nel 1933 l'IRI (Istituto per la Ricostruzione Industriale), salvando banche e industrie in crisi e trasformando lo Stato nel maggior imprenditore italiano. Il corporativismo resta soprattutto una facciata che cancella i sindacati liberi. Dopo le sanzioni del 1935, Mussolini lancia l'autarchia (autosufficienza produttiva), che penalizza però i consumi."
+      },
+      {
+        "titolo": "4. La guerra d'Etiopia, l'Impero e l'alleanza con Hitler",
+        "testo": "Nell'ottobre 1935 l'Italia scatena la guerra d'Etiopia contro uno Stato sovrano della Società delle Nazioni, con uso massiccio di gas asfissianti (iprite) e dure rappresaglie. Nel maggio 1936 Mussolini proclama l'Impero, toccando l'apice della popolarità interna. Le sanzioni della SdN spingono però l'Italia fuori dall'intesa con Francia e Gran Bretagna: seguono l'intervento in Spagna, l'Asse Roma-Berlino (1936) e il Patto d'Acciaio (1939)."
+      },
+      {
+        "titolo": "5. Le leggi razziali del 1938 e la persecuzione antiebraica",
+        "testo": "Nell'autunno 1938, precedute dal «Manifesto degli scienziati razzisti», il regime promulga le leggi razziali: gli ebrei italiani vengono espulsi da scuole, università, impieghi pubblici ed esercito, privati di beni e colpiti dal divieto di matrimoni misti. Non fu una semplice imposizione di Hitler, ma una scelta autonoma del regime, preparata dal razzismo coloniale in Africa orientale, che aprì poi la strada alle deportazioni del 1943–1945."
+      },
+      {
+        "titolo": "6. Tensioni, antifascismo e limiti del totalitarismo",
+        "testo": "Sotto la superficie del consenso persistono bassi salari, controllo poliziesco (OVRA, Tribunale Speciale, confino) e un antifascismo clandestino o in esilio — da Giustizia e Libertà dei fratelli Rosselli ai comunisti di Gramsci e Togliatti, ai liberali attorno a Benedetto Croce. La scelta della guerra a fianco di Hitler e le leggi razziali iniziano a incrinare l'adesione dei ceti medi e dei cattolici, rivelando la fragilità bellica del paese."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni verso la catastrofe bellica",
+        "testo": "L'illusione della potenza militare imperiale e la subordinazione crescente alla Germania trascinano l'Italia, impreparata sul piano industriale e strategico, nella Seconda guerra mondiale (10 giugno 1940). Le sconfitte su tutti i fronti dissolveranno rapidamente il consenso costruito negli anni Trenta, conducendo al crollo del regime (25 luglio 1943), alla guerra civile e alla rifondazione democratica della Repubblica antifascista."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Il discorso di Mussolini per la proclamazione dell'Impero (9 maggio 1936) e i cinegiornali dell'Istituto Luce mostrano i meccanismi retorici della propaganda di massa. Il testo del Regio Decreto 17 novembre 1938 n. 1728 («Provvedimenti per la difesa della razza italiana») è essenziale per analizzare la persecuzione legale. Per il dissenso, preziosi gli scritti di Piero Gobetti, Carlo Rosselli e le Lettere dal carcere di Antonio Gramsci."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Un grande dibattito ha diviso gli storici attorno alla tesi di Renzo De Felice sugli «anni del consenso» (1929–1936) e sulla distinzione tra fascismo e nazismo. Emilio Gentile ha invece dimostrato la piena natura totalitaria del fascismo come «religione politica», mentre Michele Sarfatti e Enzo Collotti hanno documentato la genesi autonoma e la gravità sistematica dell'antisemitismo fascista rispetto alla tesi riduttiva della mera imitazione di Hitler."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Il fascismo degli anni Trenta si intreccia con l'architettura razionalista e monumentale (EUR, città di fondazione), il cinema di propaganda e la letteratura (Vittorini, Moravia, Bassani con Il giardino dei Finzi-Contini). La memoria delle leggi razziali e dei meccanismi di manipolazione del consenso rimane un presidio civile fondamentale per riconoscere le derive autoritarie e la negazione dei diritti nelle democrazie contemporanee."
+      }
+    ],
+    "linkInline": {
+      "fascismo": "fascismo",
+      "autarchia": "autarchia",
+      "guerra d'Etiopia": "guerra-etiopia",
+      "leggi razziali": "leggi-razziali",
+      "Renzo De Felice": "renzo-de-felice"
+    }
+  },
+  "filosofia-5-bergson-durata-slancio": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Il francese Henri Bergson (1859–1941), premio Nobel per la letteratura nel 1927, è il massimo esponente dello spiritualismo contemporaneo. Il problema filosofico da cui muove è la critica al positivismo e al determinismo scientifico di fine Ottocento, che pretendevano di ridurre la coscienza, la libertà e la vita a semplici meccanismi fisici misurabili. Bergson rivendica l'irriducibilità dello spirito e del tempo vissuto rispetto allo spazio."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: contro il meccanicismo positivista",
+        "testo": "Formatosi solidamente tanto nelle scienze matematiche quanto nella filosofia classica, Bergson non rifiuta la scienza, ma ne delimita con rigore l'ambito: l'intelligenza scientifica scompone la realtà in parti fisse per dominarla tecnicamente e agire sulla materia. Proprio per questo, però, essa si lascia sfuggire il fluire continuo della vita interiore. Occorre allora recuperare un accesso diretto ai «dati immediati della coscienza»."
+      },
+      {
+        "titolo": "3. Tempo della scienza e durata reale della coscienza",
+        "testo": "Nel Saggio sui dati immediati della coscienza (1889), Bergson distingue due concezioni del tempo. Il tempo della scienza è quantitativo, omogeneo, reversibile e spazializzato, simile a una collana di perle tutte uguali; il tempo della coscienza è invece durata reale (durée): qualitativo, eterogeneo, irreversibile, simile a una melodia o a un gomitolo che cresce su se stesso conservando il passato nel presente. In questa creatività incessante risiede la libertà."
+      },
+      {
+        "titolo": "4. Materia e memoria: spirito, cervello e ricordo",
+        "testo": "In Materia e memoria (1896), Bergson affronta il rapporto tra mente e corpo criticando il riduzionismo materialista. Distingue la memoria pura (l'intera coscienza che conserva integralmente il nostro passato), il ricordo-immagine (la materializzazione di un evento passato utile all'azione presente) e la percezione (che seleziona i dati esterni per scopi pratici). Il cervello non «produce» il pensiero, ma funge da filtro selettivo verso l'azione."
+      },
+      {
+        "titolo": "5. L'evoluzione creatrice e lo slancio vitale (élan vital)",
+        "testo": "Ne L'evoluzione creatrice (1907), Bergson estende la durata all'intero universo biologico, superando sia il meccanicismo darwiniano sia il finalismo rigido. La vita è mossa da uno slancio vitale (élan vital), una forza originaria libera e imprevedibile che si dirama come un fascio di steli in direzioni divergenti: torpore vegetale, istinto animale e intelligenza umana. La materia è il residuo inerte dello slancio che si arresta e ricade."
+      },
+      {
+        "titolo": "6. Intelligenza, istinto, intuizione e società aperta",
+        "testo": "Mentre l'intelligenza fabbrica strumenti rigidi e l'istinto aderisce inconsapevolmente alla vita, l'intuizione filosofica è «istinto divenuto disinteressato e consapevole», capace di cogliere dall'interno la durata e lo slancio vitale. Ne Le due fonti della morale e della religione (1932), Bergson contrappone la «società chiusa» (morale dell'obbligazione e religione statica) alla «società aperta» (morale assoluta, universale e religione dinamica dei mistici)."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni nella cultura del Novecento",
+        "testo": "Il bergsonismo esercita un'influenza straordinaria sulla cultura europea di inizio Novecento: ispira il modernismo cattolico, il sindacalismo rivoluzionario di Georges Sorel, la fenomenologia e il cinema come arte del movimento (ripreso poi da Gilles Deleuze). Nel 1922 il celebre dibattito pubblico tra Bergson e Albert Einstein sul tempo della relatività segna uno dei confronti più alti tra filosofia e fisica del XX secolo."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Per la didattica d'aula sono esemplari la metafora della collana di perle contrapposta al gomitolo e alla valanga (da L'evoluzione creatrice e dal Saggio sui dati immediati), così come l'esempio dello zucchero che si scioglie nell'acqua (bisogna «attendere» la durata reale). Molto efficace in classe anche l'Introduzione alla metafisica (1903), breve manifesto sulla differenza radicale tra analisi scientifica e intuizione filosofica."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "A lungo la critica neopositivista e marxista (Bertrand Russell, György Lukács) accusò Bergson di irrazionalismo e di svalutazione della scienza esatta. Negli ultimi decenni, a partire dalla fondamentale rivalutazione di Gilles Deleuze (Il bergsonismo, 1966), si è riscoperto invece il rigore concettuale della sua teoria della memoria e del tempo, oggi riletta in dialogo con la biologia complessa e la filosofia della mente."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La nozione bergsoniana di durata è inseparabile dalla grande narrativa del Novecento: Marcel Proust (Alla ricerca del tempo perduto e memoria involontaria), Italo Svevo (tempo misto ne La coscienza di Zeno), Virginia Woolf e James Joyce (flusso di coscienza), nonché il Futurismo e il Cubismo in arte. Il confronto tra tempo misurato dell'orologio e tempo vissuto resta centrale nella riflessione contemporanea sull'accelerazione digitale."
+      }
+    ],
+    "linkInline": {
+      "Henri Bergson": "bergson",
+      "spiritualismo": "spiritualismo",
+      "durata": "durata",
+      "slancio vitale": "slancio-vitale",
+      "intuizione": "intuizione"
+    }
+  },
+  "filosofia-3-aristotele-etica-politica-poetica": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Nel sistema di Aristotele (384–322 a.C.), l'etica e la politica appartengono alle «scienze pratiche» (che riguardano l'agire libero e contingente), mentre la poetica rientra nelle «scienze poietiche» (relative alla produzione artistica). A differenza delle scienze teoretiche, esse non cercano verità matematiche assolute, ma il bene realizzabile dall'uomo concreto nella città. Il problema centrale è definire in che cosa consista la vita buona e come renderla possibile."
+      },
+      {
+        "titolo": "2. Il fine dell'agire: eudaimonia e virtù etiche",
+        "testo": "Ogni azione umana tende a un fine; il fine supremo, desiderato per se stesso, è la felicità intesa come piena realizzazione della propria natura (eudaimonia). Poiché la funzione propria dell'uomo è la ragione, la felicità è «attività dell'anima secondo virtù». Le virtù etiche (coraggio, temperanza, liberalità, giustizia) nascono dall'abitudine e consistono nel «giusto mezzo» tra due vizi opposti, per eccesso e per difetto (es. il coraggio tra viltà e temerarietà)."
+      },
+      {
+        "titolo": "3. Virtù dianoetiche, phronesis, amicizia e vita contemplativa",
+        "testo": "Le virtù dianoetiche riguardano invece la parte razionale dell'anima: arte, scienza, intelletto, sapienza (sophia) e saggezza pratica (phronesis). La phronesis è la capacità concreta di deliberare bene sul giusto mezzo nelle situazioni particolari. Aristotele dedica due interi libri all'amicizia (philia), distinguendo quella fondata su utile, piacere e virtù (la più alta). Al vertice assoluto della felicità pone infine la vita contemplativa del filosofo."
+      },
+      {
+        "titolo": "4. La Politica: l'uomo come «animale politico» e le costituzioni",
+        "testo": "L'etica sfocia naturalmente nella politica, perché l'uomo è per natura un «animale politico» (zoon politikon) che realizza la propria umanità solo nella polis. Dalla famiglia al villaggio fino alla città, lo Stato ha per fine non la semplice sopravvivenza, ma la vita felice dei cittadini. Aristotele classifica tre costituzioni rette — monarchia, aristocrazia, politìa (governo di molti nel bene comune) — e le loro tre degenerazioni: tirannide, oligarchia e democrazia demagogica."
+      },
+      {
+        "titolo": "5. La politìa e i limiti storici della società aristotelica",
+        "testo": "Tra le forme storicamente realizzabili, Aristotele predilige la politìa, una costituzione mista fondata su un solido ceto medio capace di evitare gli estremi di ricchi e poveri. Tuttavia la sua analisi riflette fedelmente i limiti della società greca classica: egli giustifica la schiavitù «per natura», esclude donne, schiavi e lavoratori manuali dalla cittadinanza attiva e resta legato alla polis proprio mentre il suo allievo Alessandro Magno inaugura l'impero."
+      },
+      {
+        "titolo": "6. La Poetica: mimesis, verosimiglianza e catarsi tragica",
+        "testo": "Contro la condanna platonica dell'arte come copia di copia, nella Poetica Aristotele rivaluta la poesia come imitazione (mimesis) creativa che non racconta ciò che è accaduto (come la storia), ma ciò che può accadere secondo verosimiglianza e necessità: perciò è «più filosofica della storia». La tragedia, suscitando pietà e terrore, produce la catarsi, ossia la purificazione e il rasserenamento delle passioni nell'animo dello spettatore."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni nel pensiero occidentale",
+        "testo": "L'etica e la politica aristoteliche diventano un pilastro dell'Occidente: riprese da San Tommaso nel Medioevo cristiano, guidano l'umanesimo civile, la teoria del governo misto e l'estetica classicista dal Rinascimento al Settecento (le celebri «tre unità» tragiche). Nel secondo Novecento l'etica delle virtù di Aristotele conosce una straordinaria rinascita nel dibattito anglosassone (Alasdair MacIntyre, Martha Nussbaum) come alternativa a kantismo e utilitarismo."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "L'Etica Nicomachea (in particolare il Libro I sulla felicità, il Libro II sul giusto mezzo e i Libri VIII–IX sull'amicizia) è uno dei testi filosofici più accessibili e formativi per la scuola superiore. Della Politica è fondamentale il Libro I sulla naturalità della polis e il Libro III sulla classificazione delle costituzioni. Della Poetica si presta alla lettura diretta la definizione della tragedia (cap. VI) e il confronto tra poesia e storia (cap. IX)."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "Gli studiosi hanno discusso a lungo la tensione interna all'Etica Nicomachea tra l'ideale «inclusivo» della felicità (vita attiva nella polis, amicizia, virtù morali) e l'ideale «dominante» del Libro X (vita puramente contemplativa del filosofo). Sul versante estetico è tuttora vivace il dibattito sul significato esatto della catarsi tragica: purificazione morale, sfogo medico-psicologico oppure chiarificazione intellettuale delle emozioni."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Aristotele dialoga direttamente con la letteratura greca classica (Sofocle ed Euripide nella Poetica), con il diritto e l'educazione civica (giustizia distributiva e correttiva, costituzione mista) e con l'economia (distinzione tra economia familiare e crematistica illimitata). L'idea di educare il carattere attraverso l'esercizio delle virtù e la saggezza pratica resta oggi al centro della pedagogia, della bioetica e dell'etica pubblica contemporanea."
+      }
+    ],
+    "linkInline": {
+      "Aristotele": "aristotele",
+      "eudaimonia": "eudaimonia",
+      "phronesis": "phronesis",
+      "catarsi": "catarsi",
+      "Etica Nicomachea": "etica-nicomachea"
+    }
+  },
+  "filosofia-4-leibniz-monadi-teodicea": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Il tedesco Gottfried Wilhelm Leibniz (1646–1716) — filosofo, matematico, giurista, diplomatico e inventore del calcolo infinitesimale in parallelo con Newton — rappresenta il vertice sistematico del razionalismo seicentesco. Il problema teorico centrale di Leibniz è conciliare la nuova scienza meccanicistica con il finalismo e la libertà: contro il determinismo rigido di Spinoza, vuole mostrare che l'ordine del mondo nasce da una scelta libera e razionale di Dio."
+      },
+      {
+        "titolo": "2. Verità di ragione e verità di fatto",
+        "testo": "Leibniz distingue due classi di verità. Le verità di ragione (logica e matematica) sono necessarie, a priori e fondate sul principio di identità e di non contraddizione: il loro contrario è logicamente impossibile. Le verità di fatto (esperienza storica e naturale) sono invece contingenti: il loro contrario è sempre concepibile senza contraddizione (es. «Cesare passò il Rubicone»). In esse la necessità logica cede il passo alla libera scelta divina."
+      },
+      {
+        "titolo": "3. Il principio di ragion sufficiente e l'innatismo virtuale",
+        "testo": "Le verità di fatto sono rette dal principio di ragion sufficiente: nulla accade senza che vi sia una ragione determinante perché sia così e non altrimenti. Sul piano gnoseologico, nei Nuovi saggi sull'intelletto umano, Leibniz replica all'empirismo di Locke: «nulla è nell'intelletto che prima non sia stato nei sensi, tranne l'intelletto stesso». Le idee innate esistono come disposizioni virtuali, simili alle venature già presenti in un blocco di marmo."
+      },
+      {
+        "titolo": "4. La metafisica della forza e la teoria delle monadi",
+        "testo": "Superando la fisica cartesiana dell'estensione inerte, Leibniz sostiene che l'essenza profonda della realtà è la forza viva, centro dinamico e spirituale. Gli elementi ultimi dell'universo sono le monadi: atomi spirituali semplici, indivisibili, eterni e unici (principio dell'identità degli indiscernibili). Ogni monade è uno «specchio vivente dell'universo» dal proprio punto di vista, dotato di percezione e appetizione, ma «senza finestre» verso l'esterno."
+      },
+      {
+        "titolo": "5. Gerarchia delle monadi e armonia prestabilita",
+        "testo": "Le monadi formano una scala continua («la natura non fa salti»): dalle monadi oscure della materia inanimata alle anime animali dotate di memoria, fino agli spiriti umani capaci di autocoscienza (appercezione) e alla Monade suprema, Dio. Poiché le monadi non interagiscono fisicamente tra loro, l'accordo tra anima e corpo e tra tutti gli esseri è spiegato dall'armonia prestabilita: Dio ha sincronizzato fin dall'origine tutte le monadi come perfetti orologi."
+      },
+      {
+        "titolo": "6. La Teodicea e il «migliore dei mondi possibili»",
+        "testo": "Nei Saggi di Teodicea (1710) Leibniz affronta il problema del male: se Dio è onnipotente e buono, perché esiste il male (metafisico, fisico, morale)? Egli risponde che Dio, contemplando infiniti mondi possibili, ha scelto liberamente di creare il migliore tra quelli «compossibili», cioè quello con il massimo di bene e il minimo inevitabile di male. Il male non è voluto direttamente da Dio, ma permesso come condizione di un bene superiore e della libertà umana."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: logica simbolica, Kant e modernità",
+        "testo": "Il sogno leibniziano di una lingua universale simbolica (characteristica universalis) e di un calcolo logico (calculus ratiocinator) anticipa direttamente la logica matematica moderna e l'informatica (sistema binario). La distinzione tra verità di ragione e di fatto prepara la distinzione kantiana tra giudizi analitici e sintetici, mentre la critica illuministica al suo ottimismo trova espressione celebre nella satira del Candido di Voltaire (1759)."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "La Monadologia (1714), composta di 90 brevi paragrafi cristallini e sistematici, è il testo ideale per leggere direttamente in classe la teoria delle monadi, le verità di ragione/fatto e il principio di ragion sufficiente. Il Discorso di metafisica (1686) chiarisce la nozione di sostanza individuale e la libera scelta divina. Utile il confronto in aula tra una pagina della Teodicea e i celebri capitoli sul terremoto di Lisbona nel Candido di Voltaire."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "Bertrand Russell e Louis Couturat, all'inizio del Novecento, mostrarono che l'intera metafisica di Leibniz deriva rigorosamente dalla sua logica del predicato contenuto nel soggetto. Altri studiosi (Ernst Cassirer, Gilles Deleuze) hanno invece valorizzato la modernità della sua visione dinamica e prospettica della realtà, nonché il suo concetto pionieristico di «piccole percezioni» inconsce, anticipatore della psicologia del profondo."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Leibniz è un ponte vivente tra filosofia, matematica (calcolo infinitesimale e sistema binario alla base dei computer odierni), fisica (conservazione dell'energia cinetica) e letteratura europea (la celebre polemica di Voltaire). Il principio di ragion sufficiente e la teoria dei «mondi possibili» sono oggi strumenti centrali nella logica modale contemporanea, nella filosofia della scienza e nella riflessione attuale sull'intelligenza artificiale."
+      }
+    ],
+    "linkInline": {
+      "Leibniz": "leibniz",
+      "ragion sufficiente": "ragion-sufficiente",
+      "monade": "monade",
+      "armonia prestabilita": "armonia-prestabilita",
+      "Teodicea": "teodicea"
+    }
+  },
+  "filosofia-5-freud-inconscio-sogni": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Il medico viennese Sigmund Freud (1856–1939), fondatore della psicoanalisi, rivoluziona l'immagine dell'uomo occidentale spezzando l'equazione cartesiana tra psiche e coscienza. Il problema originario nasce nella clinica neurologica di fine Ottocento: come spiegare sintomi fisici reali (paralisi, amnesie, fobie) privi di qualsiasi lesione organica? La scoperta dell'inconscio rivela che la vita cosciente è solo la punta visibile di un iceberg psichico."
+      },
+      {
+        "titolo": "2. Genesi: dagli studi sull'isteria al metodo psicoanalitico",
+        "testo": "Formatosi con Jean-Martin Charcot a Parigi e collaborando a Vienna con Josef Breuer (Studi sull'isteria, 1895, celebre caso di Anna O.), Freud osserva che i sintomi dell'isteria spariscono quando il paziente rievoca e scarica emotivamente (abreazione) un evento traumatico dimenticato. Abbandonata presto l'ipnosi per i suoi limiti, Freud elabora il metodo delle «associazioni libere» e del transfert affettivo tra paziente e analista."
+      },
+      {
+        "titolo": "3. La prima topica e il meccanismo della rimozione",
+        "testo": "Ne L'interpretazione dei sogni (1899/1900), Freud descrive la psiche secondo la prima topica in tre sistemi: Conscio (ciò di cui siamo attualmente consapevoli), Preconscio (ricordi momentaneamente latenti ma richiamabili) e Inconscio (desideri, pulsioni e traumi respinti stabilmente). Il meccanismo che relega nell'inconscio i contenuti inaccettabili è la rimozione: ciò che è rimosso non sparisce, ma preme per tornare in forma mascherata come sintomo nevrotico."
+      },
+      {
+        "titolo": "4. La via regia all'inconscio: il sogno e gli atti mancati",
+        "testo": "Per Freud il sogno è la «via regia» per accedere all'inconscio: esso rappresenta l'appagamento camuffato di un desiderio rimosso. Occorre distinguere il contenuto manifesto (la scena ricordata) dal contenuto latente (il desiderio profondo), deformato dal lavoro onirico tramite condensazione e spostamento per aggirare la censura. Ne La psicopatologia della vita quotidiana (1901) Freud estende l'analisi a lapsus, dimenticanze e atti mancati."
+      },
+      {
+        "titolo": "5. Teoria della sessualità, libido e complesso di Edipo",
+        "testo": "Nei Tre saggi sulla teoria sessuale (1905), Freud scandalizza la società vittoriana ampliando il concetto di sessualità oltre la sola genitalità adulta: la libido è un'energia vitale presente fin dalla nascita. Il bambino è definito «essere perverso polimorfo» che attraversa le fasi orale, anale e fallica. Tra i tre e i cinque anni si snoda il complesso di Edipo (attaccamento al genitore di sesso opposto e rivalità con l'altro), decisivo per la maturazione."
+      },
+      {
+        "titolo": "6. Tensioni, resistenze e prime scissioni",
+        "testo": "Le tesi freudiane sulla sessualità infantile e sul determinismo psichico suscitano forti resistenze nella medicina positivista e nella morale borghese del tempo. Ben presto emergono divergenze anche all'interno del movimento psicoanalitico: Alfred Adler respinge il primato della libido a favore della «volontà di potenza» e del senso di inferiorità, mentre Carl Gustav Jung amplia il concetto di inconscio introducendo l'«inconscio collettivo» e gli archetipi."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: la rivoluzione del soggetto",
+        "testo": "La prima fase della psicoanalisi trasforma radicalmente la psicologia, la pedagogia e l'antropologia del Novecento: l'infanzia smette di essere vista come età puramente innocente e diventa il laboratorio decisivo della personalità adulta. Sul piano filosofico si consuma la crisi definitiva del soggetto trasparente a se stesso: l'Io non coincide più con la coscienza razionale, aprendo la strada alla revisione strutturale degli anni Venti (seconda topica)."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Le Cinque conferenze sulla psicoanalisi (1909), tenute da Freud negli Stati Uniti, costituiscono l'introduzione più chiara e sintetica al metodo catartico, alla rimozione e ai sogni. Da L'interpretazione dei sogni si può analizzare in classe la distinzione tra contenuto manifesto e latente, mentre La psicopatologia della vita quotidiana offre esempi immediati di lapsus e dimenticanze per mostrare il determinismo psichico nel quotidiano."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "La critica epistemologica (Karl Popper, Adolf Grünbaum) ha discusso a lungo lo statuto scientifico dell'interpretazione dei sogni e delle associazioni libere, giudicate difficilmente verificabili sperimentalmente. Sul versante filosofico, invece, pensatori come Paul Ricœur hanno valorizzato la psicoanalisi come grande ermeneutica del simbolo e del desiderio, capace di decifrare i significati nascosti dietro le apparenze della coscienza."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La scoperta dell'inconscio e del sogno feconda l'intera cultura del Novecento: la narrativa di Italo Svevo (La coscienza di Zeno), il Surrealismo in pittura e letteratura (André Breton, Salvador Dalí, René Magritte) e il cinema (Alfred Hitchcock). Anche oggi, pur rivedute dalle neuroscienze, le intuizioni freudiane sui meccanismi di difesa, sui lapsus e sul peso dei vissuti infantili restano parte integrante del linguaggio e della psicologia contemporanea."
+      }
+    ],
+    "linkInline": {
+      "inconscio": "inconscio",
+      "isteria": "isteria",
+      "rimozione": "rimozione",
+      "sogno": "interpretazione-sogni",
+      "complesso di Edipo": "complesso-edipo"
     }
   }
 });

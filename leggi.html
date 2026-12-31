@@ -708,7 +708,27 @@
       s.src = `testi/${year}.js`;
       s.onload = () => {
         const data = (window.DUEPAGINE_TESTI || {})[item.id];
-        if (data) renderLesson(item, data);
+        if (data) {
+          renderLesson(item, data);
+          if (params.get("ascolta") === "1") {
+            const bar = document.querySelector(".audio-bar");
+            if (bar) bar.scrollIntoView({ behavior: "smooth", block: "center" });
+            // Try automatic start (works on many desktop browsers); if blocked on mobile, keep button ready
+            let started = false;
+            try {
+              startReadingFrom(0);
+              setTimeout(() => {
+                if (!window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+                  stopTTS();
+                  const st = document.getElementById("audio-status");
+                  if (st) st.textContent = "Tocca ▶ Ascolta per avviare la voce";
+                }
+              }, 450);
+            } catch(e) {
+              stopTTS();
+            }
+          }
+        }
         else document.getElementById("reader-content").innerHTML = `<div class="lesson-hero"><h1>Testo in caricamento</h1><p>Puoi comunque aprire subito il PDF A4 della lezione.</p><a class="btn primary" href="index.html">← Torna all'archivio</a></div>`;
       };
       s.onerror = () => {

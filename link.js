@@ -1,4 +1,4 @@
-// RUBRICA LINK PONTE DUEPAGINE.IT — Aggiornata al 2027-01-01 (45 voci verificate su tutte le 9 lezioni)
+// RUBRICA LINK PONTE DUEPAGINE.IT — Aggiornata al 2027-01-08 (90 voci Treccani verificate)
 window.DUEPAGINE_LINK = {
   "colombo": {
     "etichetta": "Colombo",
@@ -224,5 +224,230 @@ window.DUEPAGINE_LINK = {
     "etichetta": "Hannah Arendt",
     "titolo": "Hannah Arendt — Dizionario di Filosofia Treccani",
     "url": "https://www.treccani.it/enciclopedia/hannah-arendt_(Dizionario-di-filosofia)/"
+  },
+  "guerre-italia": {
+    "etichetta": "Guerre d'Italia",
+    "titolo": "Guerre d'Italia — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/guerre-d-italia_(Dizionario-di-Storia)/"
+  },
+  "carlo-v": {
+    "etichetta": "Carlo V",
+    "titolo": "Carlo V d'Asburgo — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/carlo-v-d-asburgo_(Dizionario-di-Storia)/"
+  },
+  "sacco-di-roma": {
+    "etichetta": "Sacco di Roma",
+    "titolo": "Sacco di Roma — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/sacco-di-roma_(Dizionario-di-Storia)/"
+  },
+  "cateau-cambresis": {
+    "etichetta": "Cateau-Cambrésis",
+    "titolo": "Pace di Cateau-Cambrésis — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/pace-di-cateau-cambresis_(Dizionario-di-Storia)/"
+  },
+  "guicciardini": {
+    "etichetta": "Guicciardini",
+    "titolo": "Francesco Guicciardini — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+  },
+  "epicuro": {
+    "etichetta": "Epicuro",
+    "titolo": "Epicuro — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/epicuro_(Dizionario-di-filosofia)/"
+  },
+  "atomismo": {
+    "etichetta": "Atomismo",
+    "titolo": "Atomismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/atomismo_(Dizionario-di-filosofia)/"
+  },
+  "clinamen": {
+    "etichetta": "Clinamen",
+    "titolo": "Clinamen — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/clinamen_(Dizionario-di-filosofia)/"
+  },
+  "edonismo": {
+    "etichetta": "Edonismo",
+    "titolo": "Edonismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/edonismo_(Dizionario-di-filosofia)/"
+  },
+  "lucrezio": {
+    "etichetta": "Lucrezio",
+    "titolo": "Tito Lucrezio Caro — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/tito-lucrezio-caro/"
+  },
+  "liberalismo": {
+    "etichetta": "Liberalismo",
+    "titolo": "Liberalismo — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/liberalismo_(Dizionario-di-Storia)/"
+  },
+  "socialismo": {
+    "etichetta": "Socialismo",
+    "titolo": "Socialismo — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/socialismo_(Dizionario-di-Storia)/"
+  },
+  "tocqueville": {
+    "etichetta": "Tocqueville",
+    "titolo": "Alexis de Tocqueville — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/alexis-charles-henri-clerel-de-tocqueville_(Dizionario-di-Storia)/"
+  },
+  "karl-marx": {
+    "etichetta": "Karl Marx",
+    "titolo": "Karl Marx — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/karl-marx_(Dizionario-di-filosofia)/"
+  },
+  "john-stuart-mill": {
+    "etichetta": "J.S. Mill",
+    "titolo": "John Stuart Mill — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/john-stuart-mill_(Dizionario-di-filosofia)/"
+  },
+  "berkeley": {
+    "etichetta": "Berkeley",
+    "titolo": "George Berkeley — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/george-berkeley_(Dizionario-di-filosofia)/"
+  },
+  "immaterialismo": {
+    "etichetta": "Immaterialismo",
+    "titolo": "Immaterialismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/immaterialismo_(Dizionario-di-filosofia)/"
+  },
+  "legge-di-hume": {
+    "etichetta": "Legge di Hume",
+    "titolo": "Legge di Hume — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/legge-di-hume_(Dizionario-di-filosofia)/"
+  },
+  "simpatia": {
+    "etichetta": "Simpatia",
+    "titolo": "Simpatia — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/simpatia_(Dizionario-di-filosofia)/"
+  },
+  "deismo": {
+    "etichetta": "Deismo",
+    "titolo": "Deismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/deismo_(Dizionario-di-filosofia)/"
+  },
+  "fascismo": {
+    "etichetta": "Fascismo",
+    "titolo": "Fascismo — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/fascismo_(Dizionario-di-Storia)/"
+  },
+  "autarchia": {
+    "etichetta": "Autarchia",
+    "titolo": "Autarchia — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/autarchia_(Dizionario-di-Storia)/"
+  },
+  "guerra-etiopia": {
+    "etichetta": "Guerra d'Etiopia",
+    "titolo": "Guerra d'Etiopia — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/guerra-d-etiopia_(Dizionario-di-Storia)/"
+  },
+  "leggi-razziali": {
+    "etichetta": "Leggi razziali",
+    "titolo": "Leggi razziali — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/leggi-razziali_(Dizionario-di-Storia)/"
+  },
+  "renzo-de-felice": {
+    "etichetta": "De Felice",
+    "titolo": "Renzo De Felice — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/renzo-de-felice/"
+  },
+  "bergson": {
+    "etichetta": "Henri Bergson",
+    "titolo": "Henri-Louis Bergson — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/henri-louis-bergson_(Dizionario-di-filosofia)/"
+  },
+  "durata": {
+    "etichetta": "Durata",
+    "titolo": "Durata — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/durata_(Dizionario-di-filosofia)/"
+  },
+  "slancio-vitale": {
+    "etichetta": "Slancio vitale",
+    "titolo": "Élan vital (Slancio vitale) — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/elan-vital_(Dizionario-di-filosofia)/"
+  },
+  "intuizione": {
+    "etichetta": "Intuizione",
+    "titolo": "Intuizione — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/intuizione_(Dizionario-di-filosofia)/"
+  },
+  "spiritualismo": {
+    "etichetta": "Spiritualismo",
+    "titolo": "Spiritualismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/spiritualismo_(Dizionario-di-filosofia)/"
+  },
+  "aristotele": {
+    "etichetta": "Aristotele",
+    "titolo": "Aristotele — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/aristotele_(Dizionario-di-filosofia)/"
+  },
+  "eudaimonia": {
+    "etichetta": "Eudaimonia",
+    "titolo": "Eudaimonia — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/eudaimonia_(Dizionario-di-filosofia)/"
+  },
+  "phronesis": {
+    "etichetta": "Phronesis",
+    "titolo": "Phronesis — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/phronesis_(Dizionario-di-filosofia)/"
+  },
+  "catarsi": {
+    "etichetta": "Catarsi",
+    "titolo": "Catarsi — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/catarsi_(Dizionario-di-filosofia)/"
+  },
+  "etica-nicomachea": {
+    "etichetta": "Etica Nicomachea",
+    "titolo": "Etica Nicomachea — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/etica-nicomachea_(Dizionario-di-filosofia)/"
+  },
+  "leibniz": {
+    "etichetta": "Leibniz",
+    "titolo": "Gottfried Wilhelm Leibniz — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/gottfried-wilhelm-leibniz_(Dizionario-di-filosofia)/"
+  },
+  "monade": {
+    "etichetta": "Monade",
+    "titolo": "Monade — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/monade_(Dizionario-di-filosofia)/"
+  },
+  "teodicea": {
+    "etichetta": "Teodicea",
+    "titolo": "Teodicea — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/teodicea_(Dizionario-di-filosofia)/"
+  },
+  "armonia-prestabilita": {
+    "etichetta": "Armonia prestabilita",
+    "titolo": "Armonia prestabilita — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/armonia-prestabilita_(Dizionario-di-filosofia)/"
+  },
+  "ragion-sufficiente": {
+    "etichetta": "Ragion sufficiente",
+    "titolo": "Principio di ragion sufficiente — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/principio-di-ragion-sufficiente_(Dizionario-di-filosofia)/"
+  },
+  "inconscio": {
+    "etichetta": "Inconscio",
+    "titolo": "Inconscio — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/inconscio_(Dizionario-di-filosofia)/"
+  },
+  "rimozione": {
+    "etichetta": "Rimozione",
+    "titolo": "Rimozione — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/rimozione/"
+  },
+  "complesso-edipo": {
+    "etichetta": "Complesso di Edipo",
+    "titolo": "Complesso di Edipo — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/complesso-di-edipo/"
+  },
+  "isteria": {
+    "etichetta": "Isteria",
+    "titolo": "Isteria — Enciclopedia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/isteria/"
+  },
+  "interpretazione-sogni": {
+    "etichetta": "Sogno (Freud)",
+    "titolo": "Sogno — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/sogno_(Dizionario-di-filosofia)/"
   }
 };
