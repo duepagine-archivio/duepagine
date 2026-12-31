@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo DuePagine.it">
+  <path d="M11 16 H7 V50 H28 C30 50 31 52 32 52 C33 52 34 50 36 50 H57 V16 H53"
+        fill="none" stroke="#3E7A65" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 17 C26 12 18 11 11 12 V45 C18 44 26 45 32 50 Z"
+        fill="#FFFFFF" stroke="#3E7A65" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M32 17 C38 12 46 11 53 12 V45 C46 44 38 45 32 50 Z"
+        fill="#FFFFFF" stroke="#3E7A65" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M30 16 L32 18.5 L34 16 V52 H30 Z" fill="#1F2421"/>
+  <path d="M42 11.5 H48 V29 L45 26 L42 29 Z" fill="#E5B84B"/>
+</svg>
