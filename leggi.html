@@ -351,6 +351,42 @@
     let ttsSessionId = 0;
     let preferredVoice = null;
 
+    function applyPrefs() {
+      try {
+        if (localStorage.getItem("arch_dark") === "1") {
+          document.body.classList.add("dark-mode");
+          document.getElementById("btn-dark").setAttribute("aria-pressed", "true");
+        }
+        if (localStorage.getItem("arch_hc") === "1") {
+          document.body.classList.add("high-contrast");
+          document.getElementById("btn-contrast").setAttribute("aria-pressed", "true");
+        }
+        const savedSize = parseFloat(localStorage.getItem("arch_font_rem"));
+        if (!isNaN(savedSize) && savedSize >= 0.85 && savedSize <= 1.65) {
+          currentSize = savedSize;
+          document.documentElement.style.setProperty("--reader-size", currentSize + "rem");
+        }
+      } catch(e) {}
+    }
+
+    function changeFont(delta) {
+      currentSize = Math.max(0.88, Math.min(1.6, +(currentSize + delta).toFixed(2)));
+      document.documentElement.style.setProperty("--reader-size", currentSize + "rem");
+      try { localStorage.setItem("arch_font_rem", String(currentSize)); } catch(e) {}
+    }
+
+    function toggleDark() {
+      const on = document.body.classList.toggle("dark-mode");
+      document.getElementById("btn-dark").setAttribute("aria-pressed", on ? "true" : "false");
+      try { localStorage.setItem("arch_dark", on ? "1" : "0"); } catch(e) {}
+    }
+
+    function toggleContrast() {
+      const on = document.body.classList.toggle("high-contrast");
+      document.getElementById("btn-contrast").setAttribute("aria-pressed", on ? "true" : "false");
+      try { localStorage.setItem("arch_hc", on ? "1" : "0"); } catch(e) {}
+    }
+
     function loadItalianVoice() {
       if (!("speechSynthesis" in window)) return;
       const voices = window.speechSynthesis.getVoices() || [];
@@ -526,8 +562,8 @@
       if (btnBar) btnBar.textContent = "⏹ Ferma";
       updateAudioStatus();
 
-      // Small delay after cancel() avoids silent drop on Edge/Safari/Android
-      setTimeout(() => speakNextChunk(sessionId), 60);
+      // Start synchronously inside user tap gesture for Android/iOS/Edge compatibility
+      speakNextChunk(sessionId);
     }
 
     function toggleTTS() {
