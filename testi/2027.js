@@ -1,4 +1,4 @@
-// TESTI COMPLETI LEZIONI DUEPAGINE.IT — Anno 2027 (Settimane 1–2 • 18 lezioni interattive)
+// TESTI COMPLETI LEZIONI DUEPAGINE.IT — Anno 2027 (Settimane 1–3 • 27 lezioni interattive)
 window.DUEPAGINE_TESTI = Object.assign(window.DUEPAGINE_TESTI || {}, {
   "storia-3-scoperte-geografiche": {
     "capitoli": [
@@ -916,6 +916,465 @@ window.DUEPAGINE_TESTI = Object.assign(window.DUEPAGINE_TESTI || {}, {
       "rimozione": "rimozione",
       "sogno": "interpretazione-sogni",
       "complesso di Edipo": "complesso-edipo"
+    }
+  },
+  "storia-3-riforma-protestante": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Nel primo Cinquecento la Riforma protestante spezza definitivamente l'unità religiosa dell'Europa occidentale, dando origine a nuove confessioni cristiane (luterana, calvinista, anglicana). Il problema storico centrale è comprendere come una disputa teologica sulla salvezza dell'anima si sia trasformata in pochi anni in una rivoluzione politica, sociale e culturale che ha ridisegnato il rapporto tra Stato, Chiesa e coscienza individuale."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: crisi della Chiesa e 95 tesi",
+        "testo": "Da decenni la Chiesa romana era criticata per la mondanità della curia, il concubinato, l'assenteismo dei vescovi e la vendita delle indulgenze, rilanciata da Leone X per finanziare la basilica di San Pietro. Il 31 ottobre 1517 il monaco agostiniano tedesco Martin Lutero diffonde le 95 tesi di Wittenberg contro lo scandalo delle indulgenze: grazie alla stampa a caratteri mobili, il testo si propaga in tutta la Germania in poche settimane."
+      },
+      {
+        "titolo": "3. I pilastri teologici del luteranesimo",
+        "testo": "Lutero elabora una riforma radicale fondata su tre principi chiave: sola fide (l'uomo si salva unicamente per la fede e la grazia divina, non per le opere), sola Scriptura (la Bibbia è l'unica autorità religiosa, tradotta in tedesco e letta direttamente dai fedeli) e sacerdozio universale dei credenti. Vengono aboliti il celibato ecclesiastico, gli ordini monastici, il culto dei santi e cinque sacramenti, conservando solo battesimo ed eucaristia."
+      },
+      {
+        "titolo": "4. Dieta di Worms, principi tedeschi e guerra dei contadini",
+        "testo": "Scomunicato nel 1520 e messo al bando dall'imperatore Carlo V alla Dieta di Worms (1521), Lutero viene protetto dal principe Federico di Sassonia nel castello della Wartburg. Molti principi tedeschi aderiscono alla Riforma per incamerare i beni ecclesiastici e rendersi autonomi dall'Impero. Quando però nel 1524–1525 esplode la rivolta dei contadini guidata da Thomas Müntzer, Lutero invita i principi a reprimerla nel sangue."
+      },
+      {
+        "titolo": "5. Le altre riforme: Zwingli, Calvino e lo scisma anglicano",
+        "testo": "In Svizzera la Riforma assume caratteri più radicali con Ulrico Zwingli a Zurigo e soprattutto con il francese Giovanni Calvino a Ginevra. Calvino fonda la dottrina della predestinazione assoluta e organizza una severa comunità teocratica, in cui il successo nel lavoro onesto diventa segno indiretto della grazia. In Inghilterra, invece, Enrico VIII attua lo scisma anglicano (Atto di Supremazia, 1534) per ragioni dinastiche e politiche."
+      },
+      {
+        "titolo": "6. Tensioni, intolleranza e guerre di religione",
+        "testo": "La frattura confessionale non produce subito libertà di coscienza: cattolici, luterani e calvinisti perseguitano ugualmente i dissidenti radicali (come gli anabattisti o l'antitrinitario Michele Serveto, arso a Ginevra nel 1553). In Germania i principi protestanti si uniscono nella Lega di Smalcalda contro Carlo V, aprendo una drammatica stagione di conflitti religiosi che insanguinerà Francia, Paesi Bassi e Impero per oltre un secolo."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: la Pace di Augusta (1555)",
+        "testo": "Impossibilitato a piegare i principi tedeschi, Carlo V firma la Pace di Augusta (1555), che sancisce il principio cuius regio, eius religio: i sudditi devono seguire la religione (cattolica o luterana, escluso ancora il calvinismo) scelta dal proprio principe, oppure emigrare. L'Europa si divide stabilmente in un Nord prevalentemente protestante e un Sud cattolico, mentre l'obbligo di leggere la Bibbia accelera l'alfabetizzazione popolare."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Le 95 tesi (1517) e i tre grandi scritti riformatori di Lutero del 1520 — in particolare La libertà del cristiano e Alla nobiltà cristiana della nazione tedesca — chiariscono il passaggio dalla critica morale alla rottura dottrinale. La traduzione tedesca della Bibbia di Lutero fonda la lingua tedesca moderna. Per il calvinismo è centrale l'Istituzione della religione cristiana (1536), vero manifesto teologico e civile della Ginevra riformata."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Celeberrima resta la tesi sociologica di Max Weber (L'etica protestante e lo spirito del capitalismo, 1904–1905), secondo cui l'ascesi intramondana calvinista avrebbe favorito l'accumulazione capitalistica moderna. La storiografia successiva (Delio Cantimori, Lucien Febvre, Adriano Prosperi) ha ridimensionato il nesso diretto con il capitalismo, valorizzando invece il ruolo degli eretici italiani e il processo di «confessionalizzazione» degli Stati."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La Riforma dialoga con la filosofia (la polemica sul libero arbitrio tra Erasmo da Rotterdam e Lutero), con la musica sacra (il corale luterano fino a Johann Sebastian Bach), con la storia della stampa e con la nascita dello Stato moderno. Le radici del pluralismo religioso, della tolleranza civile e della responsabilità individuale nella cultura occidentale affondano direttamente nei conflitti e nelle risposte aperte dal Cinquecento."
+      }
+    ],
+    "linkInline": {
+      "Riforma protestante": "riforma-protestante",
+      "Martin Lutero": "martin-lutero",
+      "Giovanni Calvino": "giovanni-calvino",
+      "Pace di Augusta": "pace-di-augusta",
+      "Max Weber": "max-weber"
+    }
+  },
+  "filosofia-3-stoicismo": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Fondato ad Atene intorno al 300 a.C. da Zenone di Cizio presso il Portico dipinto (Stoà poikile) e sistematizzato da Cleante e Crisippo, lo stoicismo è la scuola ellenistica più longeva e influente. Il problema filosofico centrale è vivere in armonia con l'ordine razionale del cosmo per conquistare una felicità invulnerabile. A differenza degli epicurei, gli stoici integrano la serenità interiore con un forte senso del dovere civile e politico."
+      },
+      {
+        "titolo": "2. Logica, teoria della conoscenza e linguaggio",
+        "testo": "Gli stoici concepiscono la filosofia come un sistema unitario (paragonato a un frutteto: la logica è il recinto, la fisica gli alberi, l'etica i frutti). La conoscenza nasce dalla sensazione che imprime l'anima come un sigillo; quando la ragione dà il proprio «assenso» a una rappresentazione evidente (catalettica), nasce la scienza. In logica elaborano una pionieristica logica proposizionale (connettivi «se… allora», «o… o») distinta da quella aristotelica."
+      },
+      {
+        "titolo": "3. Fisica panteistica: Logos, destino e palingenesi",
+        "testo": "La fisica stoica è materialistica e panteistica: tutto ciò che agisce è corpo, e l'intero universo è permeato da un principio divino razionale e vivificante, il Logos (o soffio caldo, pneuma), che coincide con Dio, la Natura e la Provvidenza. Nulla accade per caso: tutto è legato da una catena necessaria (destino o fato). Periodicamente il cosmo si dissolve in una conflagrazione universale (ekpyrosis) per rinascere identico in un eterno ritorno."
+      },
+      {
+        "titolo": "4. Etica del dovere, virtù e apatia",
+        "testo": "Il fine supremo della vita è «vivere secondo natura», ossia secondo ragione. L'unico vero bene è la virtù, l'unico vero male il vizio; ricchezza, salute, prestigio e persino la vita sono «indifferenti» (anche se alcuni sono «preferibili»). Poiché le passioni (paura, ira, brama) sono errori di giudizio della ragione, il saggio persegue l'apatia, ovvero la libertà dalle passioni distruttive, accettando serenamente il destino e compiendo il proprio dovere."
+      },
+      {
+        "titolo": "5. Libertà interiore, suicidio razionale e cosmopolitismo",
+        "testo": "In un universo rigorosamente determinato, la libertà stoica consiste nell'assenso interiore al destino («il fato guida chi acconsente e trascina chi resiste», come un cane legato a un carro). Quando le circostanze impediscono di vivere con dignità, lo stoicismo ammette il suicidio razionale come «uscita ragionevole». Poiché tutti gli uomini partecipano del medesimo Logos, gli stoici superano la polis e fondano il cosmopolitismo e l'uguaglianza morale."
+      },
+      {
+        "titolo": "6. Tensioni, aporie e critiche antiche",
+        "testo": "Il nodo teorico più discusso dello stoicismo riguarda la compatibilità tra determinismo assoluto e responsabilità morale (il celebre «argomento pigro» criticato da Cicerone). Sul piano etico, l'ideale del saggio perfettamente impassibile e la netta opposizione tra virtuosi e stolti apparvero troppo rigidi: per questo lo stoicismo medio (Panezio e Posidonio) attenuò l'intransigenza originaria introducendo la teoria dei «doveri» (kathekonta) accessibili a tutti."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: lo stoicismo romano",
+        "testo": "A Roma lo stoicismo diventa la filosofia civile per eccellenza, plasmando la giurisprudenza (diritto naturale) e l'etica politica. In età imperiale conosce tre voci straordinarie: il filosofo e ministro Seneca (Lettere a Lucilio), lo schiavo liberato Epitteto (distinzione tra cose che dipendono da noi e cose che non dipendono da noi) e l'imperatore Marco Aurelio (Colloqui con se stesso). Molti suoi temi passano poi nel cristianesimo e nel neostoicismo moderno."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Dello stoicismo antico ci restano solo frammenti (raccolti negli Stoicorum Veterum Fragmenta di von Arnim) e l'Inno a Zeus di Cleante. Per il lavoro in classe sono straordinariamente efficaci le Lettere a Lucilio e il De brevitate vitae di Seneca, il Manuale di Epitteto (breve, limpido e subito applicabile alla vita quotidiana) e i Colloqui con se stesso di Marco Aurelio, autentico diario intimo di esercizi spirituali scritto da un imperatore filosofo."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "La critica moderna ha rivalutato profondamente la logica stoica (Jan Łukasiewicz vi riconobbe l'antenata della logica proposizionale contemporanea) e ha liberato l'etica stoica dallo stereotipo della freddezza disumana (Martha Nussbaum, Pierre Hadot). Gli studiosi sottolineano come lo stoicismo non elimini affatto gli affetti positivi (benevolenza, amicizia, amore per l'umanità), ma insegni a governare gli impulsi irrazionali."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Lo stoicismo dialoga con la letteratura latina (Seneca, Lucano, Persio), con il diritto (concetto di legge naturale e diritti umani), con Spinoza, Kant e Nietzsche (l'amor fati e l'eterno ritorno). Oggi l'etica stoica conosce una vasta rinascita nella psicologia cognitivo-comportamentale (Aaron Beck e Albert Ellis si ispirarono direttamente a Epitteto) e nella riflessione contemporanea sulla resilienza e la cittadinanza globale."
+      }
+    ],
+    "linkInline": {
+      "Zenone di Cizio": "zenone-di-cizio",
+      "Logos": "logos",
+      "apatia": "apatia",
+      "Seneca": "seneca",
+      "Marco Aurelio": "marco-aurelio"
+    }
+  },
+  "storia-4-rivoluzioni-1848": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Tra il gennaio 1848 e l'estate 1849 un'ondata rivoluzionaria simultanea travolge l'intera Europa continentale — da Palermo a Parigi, da Vienna a Berlino, da Milano a Budapest — meritando il nome di «Primavera dei popoli». Il problema storico centrale delle rivoluzioni del 1848 consiste nell'intreccio esplosivo tra crisi economica, richieste di Costituzioni liberali, rivendicazioni nazionali e comparsa sulla scena politica del proletariato urbano."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: crisi economica e frattura sociale",
+        "testo": "Alla vigilia del 1848 l'Europa è colpita da una grave carestia agricola (malattia della patata e cattivi raccolti del 1845–1847) che fa impennare i prezzi del pane e innesca una crisi industriale e finanziaria. La disoccupazione esaspera artigiani e operai delle città, mentre la borghesia liberale chiede l'allargamento del suffragio e la fine dell'assolutismo. L'ordine del Congresso di Vienna, ormai privo di legittimazione, crolla in poche settimane."
+      },
+      {
+        "titolo": "3. L'incendio europeo: Parigi, Vienna, Germania e Ungheria",
+        "testo": "A Parigi l'insurrezione del febbraio 1848 abbatte la monarchia di Luigi Filippo e proclama la Seconda Repubblica, con suffragio universale maschile e gli Ateliers Nationaux contro la disoccupazione; ma a giugno la borghesia reprime nel sangue la rivolta operaia, aprendo la strada a Luigi Napoleone Bonaparte. A Vienna cade Metternich e insorgono Ungheria (Kossuth) e Boemia; in Germania si riunisce il Parlamento di Francoforte per l'unificazione."
+      },
+      {
+        "titolo": "4. Il 1848 italiano: Statuti, Cinque giornate e Prima guerra d'indipendenza",
+        "testo": "In Italia la scintilla parte da Palermo (gennaio 1848), costringendo i sovrani di Napoli, Toscana, Stato Pontificio e Piemonte a concedere Costituzioni, tra cui lo Statuto albertino (4 marzo 1848). A marzo Venezia proclama la Repubblica (Daniele Manin) e Milano caccia gli austriaci nelle Cinque giornate. Il re di Sardegna Carlo Alberto dichiara guerra all'Austria, ma dopo i primi successi e il ritiro del papa viene sconfitto a Custoza e Novara (1849)."
+      },
+      {
+        "titolo": "5. La svolta democratica del 1849 e la Repubblica Romana",
+        "testo": "Sconfitta l'iniziativa moderata e monarchica, tra la fine del 1848 e il 1849 prendono la guida i democratici. A Roma, dopo la fuga di papa Pio IX a Gaeta, un'Assemblea eletta a suffragio universale maschile proclama la Repubblica Romana (febbraio 1849), guidata dal triumvirato Mazzini, Armellini e Saffi e difesa eroicamente da Giuseppe Garibaldi. Nonostante una Costituzione avanzatissima, la Repubblica cade nel luglio 1849 sotto le truppe francesi."
+      },
+      {
+        "titolo": "6. Tensioni, divisioni interne e sconfitta del Quarantotto",
+        "testo": "Nell'estate 1849 la reazione prevale quasi ovunque: l'Austria, aiutata dallo zar russo, schiaccia l'Ungheria e riconquista Venezia; in Germania il re di Prussia rifiuta la corona «offerta dal basso» dal Parlamento di Francoforte. Le rivoluzioni falliscono per la profonda spaccatura tra borghesia liberale (spaventata dallo spettro socialista dopo il giugno parigino) e forze democratiche, nonché per i conflitti tra le diverse nazionalità dell'Impero asburgico."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni di lungo periodo",
+        "testo": "Nonostante la sconfitta militare, il 1848 segna una svolta irreversibile: scompare definitivamente la servitù della gleba nell'Impero asburgico, si afferma il principio costituzionale e il movimento operaio prende coscienza della propria autonomia politica. In Italia solo il Regno di Sardegna conserva lo Statuto albertino e la bandiera tricolore, candidandosi così a diventare il perno politico e militare della futura unificazione nazionale."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "La Costituzione della Repubblica Romana (3 luglio 1849) — che abolisce la pena di morte e proclama la libertà religiosa e la sovranità popolare — è un documento straordinario da confrontare con lo Statuto albertino (1848), concesso dall'alto dal sovrano. Le pagine di Carlo Cattaneo su Dell'insurrezione di Milano nel 1848 offrono una lucida analisi federalista e democratica, mentre Tocqueville nei Ricordi descrive magistralmente il giugno parigino."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Lo storico britannico A.J.P. Taylor definì il 1848 «il punto di svolta in cui la storia mancò di svoltare», sottolineando il fallimento dell'unificazione democratica. La storiografia più recente (Christopher Clark, Jonathan Sperber, Simonetta Soldani) ha invece valorizzato il Quarantotto come laboratorio europeo della politica moderna, della stampa libera, della mobilitazione femminile e della trasformazione dello Stato amministrativo."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Il 1848 dialoga strettamente con la letteratura (L'educazione sentimentale di Flaubert, le poesie patriottiche di Goffredo Mameli e Giovanni Berchet), con la musica (le opere risorgimentali di Giuseppe Verdi) e con la filosofia politica (il Manifesto del Partito Comunista esce proprio nel febbraio 1848). I principi di sovranità popolare, libertà di stampa e autodeterminazione emersi nel Quarantotto costituiscono l'ossatura delle Costituzioni democratiche."
+      }
+    ],
+    "linkInline": {
+      "rivoluzioni del 1848": "rivoluzioni-1848",
+      "Statuto albertino": "statuto-albertino",
+      "Cinque giornate": "cinque-giornate",
+      "Repubblica Romana": "repubblica-romana",
+      "Carlo Cattaneo": "carlo-cattaneo"
+    }
+  },
+  "filosofia-4-illuminismo-enciclopedia": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Sviluppatosi nel Settecento a partire dall'Inghilterra e irradiatosi in tutta Europa con centro propulsore a Parigi, l'Illuminismo è un grande movimento filosofico, culturale e civile. Il problema centrale che lo anima è emancipare l'umanità dall'ignoranza, dalla superstizione e dal dispotismo attraverso l'uso pubblico e critico della ragione. Come sintetizzerà Kant nel 1784, Illuminismo è «l'uscita dell'uomo dallo stato di minorità»: sapere aude!"
+      },
+      {
+        "titolo": "2. Genesi e presupposti: Newton, Locke e la nuova ragione",
+        "testo": "La ragione illuminista non è la ragione metafisica e deduttiva del Seicento (Cartesio, Spinoza), ma la ragione empirica, limitata e operativa di John Locke e Isaac Newton. Essa rinuncia a costruire sistemi assoluti sull'essenza delle cose per concentrarsi sull'esperienza, sulla scienza utile e sulla riforma concreta della società. Salotti, caffè, accademie e gazzette creano per la prima volta una moderna «opinione pubblica» borghese."
+      },
+      {
+        "titolo": "3. Voltaire: tolleranza, deismo e lotta al fanatismo",
+        "testo": "Figura emblematica dei philosophes, Voltaire (1694–1778) trasforma la filosofia in arma militante contro l'intolleranza religiosa, la censura e gli errori giudiziari (come il celebre caso Calas). Sul piano religioso difende il deismo: un Dio «architetto» dell'universo conosciuto dalla ragione, senza dogmi né fanatismi confessionali. Nel Candido (1759) smonta con ironia feroce l'ottimismo metafisico di Leibniz, invitando a «coltivare il nostro giardino»."
+      },
+      {
+        "titolo": "4. Montesquieu: leggi, clima e separazione dei poteri",
+        "testo": "Ne Lo spirito delle leggi (1748), Charles-Louis de Montesquieu (1689–1755) fonda la scienza politica comparata: le leggi non sono arbitrarie, ma esprimono i rapporti necessari legati a storia, costumi, economia e clima di ciascun popolo. Distingue tre forme di governo (repubblica, monarchia, dispotismo) e formula la celebre teoria della separazione dei poteri — legislativo, esecutivo e giudiziario — affinché «il potere freni il potere» e garantisca la libertà."
+      },
+      {
+        "titolo": "5. L'Encyclopédie di Diderot e d'Alembert e il materialismo",
+        "testo": "L'impresa simbolo del secolo è l'Encyclopédie (1751–1772, 28 volumi), diretta da Denis Diderot e Jean-Baptiste d'Alembert: un dizionario ragionato che unisce scienze, filosofia e arti meccaniche, rivalutando la dignità del lavoro tecnico contro il sapere puramente libresco. Nell'ala più radicale dell'Illuminismo francese (La Mettrie, d'Holbach, Helvétius) l'empirismo sfocia nel materialismo ateo e in un'etica laica fondata sull'utilità sociale."
+      },
+      {
+        "titolo": "6. L'Illuminismo italiano ed europeo: diritti e riforma penale",
+        "testo": "In Italia l'Illuminismo assume un carattere fortemente giuridico, economico e riformatore, concentrandosi a Napoli (Antonio Genovesi, Gaetano Filangieri) e a Milano attorno alla rivista Il Caffè dei fratelli Pietro e Alessandro Verri. Proprio nel circolo milanese nasce il capolavoro di Cesare Beccaria, Dei delitti e delle pene (1764), che in tutta Europa e in America dimostra l'assurdità giuridica e l'inutilità sociale della tortura e della pena di morte."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: dispotismo illuminato e rivoluzioni",
+        "testo": "Le idee illuministe ispirano le riforme del «dispotismo illuminato» (Federico II di Prussia, Maria Teresa e Giuseppe II d'Austria, Pietro Leopoldo in Toscana, primo Stato al mondo ad abolire la pena di morte nel 1786). Ma la critica ai privilegi feudali e l'affermazione dei diritti naturali inalienabili preparano anche la Rivoluzione americana (1776) e la Rivoluzione francese (1789), trasformando i sudditi in cittadini titolari di diritti."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Il breve saggio di Immanuel Kant Che cos'è l'Illuminismo? (1784) offre la definizione più limpida e celebre dell'intero movimento europeo. Il Trattato sulla tolleranza di Voltaire (1763), i capitoli sulla Costituzione inglese ne Lo spirito delle leggi di Montesquieu (Libro XI, cap. 6) e il paragrafo XXVIII di Dei delitti e delle pene di Cesare Beccaria contro la pena di morte sono testi ideali per il dibattito argomentativo in classe."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "Dal Romanticismo in poi l'Illuminismo fu spesso accusato di astrattezza antistorica; nel Novecento la Scuola di Francoforte (Horkheimer e Adorno, Dialettica dell'Illuminismo, 1947) ne denunciò la deriva verso una «ragione strumentale» di dominio sulla natura e sull'uomo. Altri storici (Ernst Cassirer, Franco Venturi, Jonathan Israel) ne hanno invece difeso la ricchezza plurale e l'eredità emancipatrice di diritti umani e laicità."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "L'Illuminismo si intreccia con la letteratura (Parini, Goldoni, Alfieri, Swift, Defoe), con la nascita dell'economia politica moderna (fisiocrazia e Adam Smith), con il Neoclassicismo e con il diritto costituzionale contemporaneo. I principi della separazione dei poteri, della libertà di stampa, della laicità dello Stato e dell'abolizione della tortura restano oggi i pilastri giuridici e civili delle democrazie costituzionali."
+      }
+    ],
+    "linkInline": {
+      "Illuminismo": "illuminismo",
+      "Voltaire": "voltaire",
+      "Montesquieu": "montesquieu",
+      "Encyclopédie": "encyclopedie",
+      "Cesare Beccaria": "cesare-beccaria"
+    }
+  },
+  "storia-5-seconda-guerra-mondiale-1": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Scoppiata il 1° settembre 1939 con l'invasione tedesca della Polonia, la Seconda guerra mondiale è il conflitto più vasto e distruttivo della storia umana. Il problema storico decisivo della sua prima fase (1939–1943) consiste nel comprendere come una guerra inizialmente europea si sia trasformata in un conflitto totale, ideologico e planetario, in cui l'iniziale superiorità militare dell'Asse viene ribaltata dalla potenza industriale e umana della Grande Alleanza."
+      },
+      {
+        "titolo": "2. La guerra lampo (Blitzkrieg) e il crollo della Francia",
+        "testo": "Grazie al patto Molotov-Ribbentrop, Hitler travolge la Polonia in poche settimane usando la tattica della guerra lampo (integrazione di carri armati Panzer e aviazione Stuka), mentre l'URSS occupa le regioni orientali. Nella primavera 1940 la Germania conquista Danimarca e Norvegia, poi aggira la linea Maginot attraversando le Ardenne e costringe la Francia alla resa (giugno 1940): il Nord è occupato, al Sud nasce il regime collaborazionista di Vichy."
+      },
+      {
+        "titolo": "3. La battaglia d'Inghilterra e l'intervento dell'Italia",
+        "testo": "Rimasta sola in Europa, la Gran Bretagna guidata dal nuovo premier Winston Churchill rifiuta ogni compromesso e resiste alla feroce offensiva aerea tedesca (battaglia d'Inghilterra, estate-autunno 1940), grazie alla RAF e all'uso del radar. Convinto che la vittoria tedesca sia ormai imminente, il 10 giugno 1940 Mussolini dichiara guerra a Francia e Gran Bretagna: la «guerra parallela» italiana fallisce però rapidamente in Grecia e in Nord Africa."
+      },
+      {
+        "titolo": "4. L'egemonia dell'Asse e il «Nuovo Ordine» nazista",
+        "testo": "Nella primavera 1941 l'intervento tedesco salva gli italiani nei Balcani (invasione di Jugoslavia e Grecia) e in Libia (Afrika Korps di Rommel). Quasi l'intera Europa continentale cade sotto il «Nuovo Ordine» nazista, basato su sfruttamento economico spietato, lavoro forzato, governi collaborazionisti e gerarchia razziale. Fin dal 1941–1942 nei territori occupati a Est prende avvio lo sterminio sistematico degli ebrei europei (Shoah)."
+      },
+      {
+        "titolo": "5. La mondializzazione del 1941: Barbarossa e Pearl Harbor",
+        "testo": "Il 1941 segna la svolta planetaria del conflitto. Il 22 giugno Hitler rompe il patto con Stalin e lancia l'Operazione Barbarossa contro l'URSS: l'Armata Rossa subisce perdite spaventose, ma resiste davanti a Mosca nell'inverno 1941–1942. Il 7 dicembre 1941 il Giappone attacca a sorpresa la flotta americana a Pearl Harbor nelle Hawaii: gli Stati Uniti di Franklin D. Roosevelt entrano in guerra, saldando il fronte europeo con quello del Pacifico."
+      },
+      {
+        "titolo": "6. Tensioni: guerra totale, fronte interno e mobilitazione",
+        "testo": "A differenza della guerra lampo iniziale, il conflitto diventa una guerra di logoramento industriale e ideologica. Stati Uniti e URSS convertono l'intera economia alla produzione bellica (carri armati, aerei, navi Liberty) con un ruolo decisivo del lavoro femminile. I bombardamenti strategici sulle città, le rappresaglie e le deportazioni cancellano ogni distinzione tra soldati e civili, mentre in tutta l'Europa occupata nascono i primi movimenti di Resistenza."
+      },
+      {
+        "titolo": "7. La grande svolta del 1942–1943: Midway, El Alamein, Stalingrado",
+        "testo": "Tra l'estate 1942 e l'inizio del 1943 l'iniziativa passa definitivamente agli Alleati su tutti i teatri. Nel Pacifico gli americani fermano l'espansione giapponese alle isole Midway (giugno 1942); in Egitto le forze britanniche battono l'Asse a El Alamein (ottobre–novembre 1942); sul fronte orientale la terribile battaglia di Stalingrado (conclusa con la resa della VI armata tedesca nel febbraio 1943) infrange per sempre il mito dell'invincibilità nazista."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Il celebre discorso di Winston Churchill ai Comuni del 13 maggio 1940 («non ho nulla da offrire se non sangue, fatica, lacrime e sudore») e la Carta Atlantica firmata da Roosevelt e Churchill (agosto 1941) definiscono i valori democratici della coalizione antinazista. Per il fronte italiano e la tragedia della ritirata di Russia (1942–1943) sono insostituibili le pagine testimoniali di Nuto Revelli e di Mario Rigoni Stern (Il sergente nella neve)."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Gli storici (Richard Overy, Antony Beevor, Gerhard Weinberg) hanno chiarito che la sconfitta dell'Asse non fu dovuta solo agli errori strategici di Hitler, ma al divario incolmabile di risorse produttive e alla natura stessa della guerra di annientamento a Est, che mobilitò la resistenza patriottica sovietica. In Italia è stato ampiamente documentato il carattere velleitario della «guerra parallela» fascista rispetto all'impreparazione industriale del paese."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La prima fase della Seconda guerra mondiale dialoga con la scienza e la tecnologia (crittografia e decifrazione di Enigma con Alan Turing, nascita del radar e della cibernetica), con la grande letteratura europea (Vasilij Grossman in Vita e destino su Stalingrado, Curzio Malaparte) e con il cinema storico. La Carta Atlantica del 1941 getta le basi dirette dell'ONU e dell'architettura internazionale del secondo dopoguerra."
+      }
+    ],
+    "linkInline": {
+      "Seconda guerra mondiale": "seconda-guerra-mondiale",
+      "Winston Churchill": "winston-churchill",
+      "Operazione Barbarossa": "operazione-barbarossa",
+      "Pearl Harbor": "pearl-harbor",
+      "Stalingrado": "stalingrado"
+    }
+  },
+  "filosofia-5-husserl-fenomenologia": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Il filosofo e matematico tedesco Edmund Husserl (1859–1938) fonda all'inizio del Novecento la fenomenologia, una delle correnti più influenti del pensiero contemporaneo. Il problema filosofico da cui muove è rifondare la filosofia come «scienza rigorosa», superando tanto il positivismo scientista quanto il relativismo psicologistico. Il suo celebre motto «tornare alle cose stesse» (zu den Sachen selbst) invita a descrivere i fenomeni così come si danno alla coscienza."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: critica dello psicologismo",
+        "testo": "Allievo del filosofo Franz Brentano, Husserl critica nelle Ricerche logiche (1900–1901) lo «psicologismo», cioè la pretesa di ridurre le leggi universali della logica e della matematica a semplici fatti empirici della psicologia umana. Se la logica dipendesse dalla costituzione biologica del nostro cervello, ogni verità diventerebbe relativa. Esistono invece significati e strutture ideali oggettive che la coscienza può cogliere in modo rigoroso."
+      },
+      {
+        "titolo": "3. L'intenzionalità della coscienza e l'intuizione eidetica",
+        "testo": "Riprendendo e approfondendo Brentano, Husserl pone al centro l'intenzionalità: la coscienza non è una scatola chiusa contenente immagini mentali, ma è sempre «coscienza di qualcosa», costitutivamente aperta e diretta verso un oggetto (percepito, ricordato, immaginato o pensato). Distingue così la noesi (l'atto soggettivo del coscienziare) dal noema (l'oggetto in quanto inteso). Attraverso l'intuizione eidetica, la mente coglie le essenze invarianti dei fenomeni."
+      },
+      {
+        "titolo": "4. L'epoché e la riduzione trascendentale",
+        "testo": "Nella vita quotidiana siamo immersi nell'«atteggiamento naturale», che dà per scontata l'esistenza del mondo esterno come realtà separata da noi. Per accedere a una conoscenza filosofica fondata, Husserl propone l'epoché (sospensione del giudizio): mettere «tra parentesi» le credenze ingenue e le teorie precostituite sul mondo, senza negarle. Ciò che resiste a ogni messa tra parentesi è la coscienza pura (Io trascendentale) come polo donatore di senso."
+      },
+      {
+        "titolo": "5. Intersoggettività e tempo della coscienza",
+        "testo": "Per evitare il rischio del solipsismo (restare rinchiusi nel proprio Io isolato), Husserl dedica le Meditazioni cartesiane (1931) al problema dell'intersoggettività: nell'esperienza concreta del corpo proprio e dell'empatia riconosciamo gli altri come alter ego, soggetti coscienti che co-costituiscono con noi un mondo oggettivo comune. Altrettanto celebre è la sua analisi della coscienza interna del tempo (ritenzione del passato e protensione verso il futuro)."
+      },
+      {
+        "titolo": "6. La crisi delle scienze europee e il mondo della vita (Lebenswelt)",
+        "testo": "Nell'ultima grande opera, La crisi delle scienze europee e la fenomenologia trascendentale (1936), scritta mentre il nazismo lo emargina in quanto ebreo, Husserl denuncia la crisi di senso della civiltà occidentale. Da Galileo in poi la scienza ha ridotto la realtà a formule matematiche, dimenticando il mondo della vita (Lebenswelt): il terreno originario, concreto e precategoriale dell'esperienza quotidiana da cui nasce la scienza."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: una scuola fecondissima",
+        "testo": "La fenomenologia diventa la matrice di gran parte della filosofia del Novecento: ispira l'ontologia esistenziale di Martin Heidegger (suo assistente a Friburgo), l'esistenzialismo francese di Jean-Paul Sartre, la filosofia della percezione corporea di Maurice Merleau-Ponty, l'etica dell'alterità di Emmanuel Lévinas, nonché Edith Stein e Max Scheler. In Italia trova importanti interpreti originali in Enzo Paci e Sofia Vanni Rovighi."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Per introdurre il metodo fenomenologico in classe sono ideali i paragrafi iniziali delle Idee per una fenomenologia pura (1913) sull'atteggiamento naturale e sull'epoché, e la conferenza di Vienna del 1935 (inserita nella Crisi delle scienze europee), in cui Husserl legge la storia dell'Europa come compito infinito della ragione critica. Molto chiara anche l'introduzione delle Meditazioni cartesiane nel confronto diretto con il dubbio di Cartesio."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "Il dibattito critico ha spesso contrapposto il «primo Husserl» realista delle Ricerche logiche (caro agli allievi di Gottinga) al «secondo Husserl» idealista-trascendentale delle Idee, e infine alla svolta storica e concreta della Crisi. Autori come Jacques Derrida hanno sottoposto a decostruzione l'idea husserliana di una presenza pura e originaria della coscienza, mentre oggi le scienze cognitive riscoprono la fenomenologia nello studio della mente incarnata."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La fenomenologia dialoga strettamente con la psicologia della Gestalt, con la psichiatria fenomenologica (Ludwig Binswanger, Karl Jaspers, Franco Basaglia), con la sociologia (Alfred Schütz) e con l'architettura. La denuncia husserliana della perdita di senso dovuta alla pura tecnicizzazione del sapere resta di straordinaria attualità nel dibattito contemporaneo sull'intelligenza artificiale e sul rapporto tra scienza, etica ed esperienza umana."
+      }
+    ],
+    "linkInline": {
+      "Edmund Husserl": "husserl",
+      "fenomenologia": "fenomenologia",
+      "intenzionalità": "intenzionalita",
+      "epoché": "epoche",
+      "mondo della vita": "mondo-della-vita"
+    }
+  },
+  "storia-3-controriforma-trento": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Tra gli anni Quaranta e Sessanta del Cinquecento la Chiesa cattolica reagisce alla sfida protestante attraverso un vasto processo di rinnovamento interno e di rigida difesa dottrinale noto come Controriforma (o Riforma cattolica). Il problema storico centrale consiste nel cogliere la sua duplice natura: da un lato una profonda riforma morale e pastorale del clero, dall'altro la costruzione di un apparato disciplinare e censorio destinato a segnare l'Europa cattolica per secoli."
+      },
+      {
+        "titolo": "2. Genesi e presupposti: istanze di rinnovamento e fallimento del dialogo",
+        "testo": "Già prima di Lutero esistevano nel mondo cattolico fermenti di riforma spirituale (Oratorio del Divino Amore, nuovi ordini come teatini, cappuccini e orsoline). Per un ventennio figure moderate come i cardinali Gasparo Contarini e Reginald Pole tentarono un compromesso teologico con i protestanti (colloqui di Ratisbona, 1541). Il fallimento del dialogo rafforza l'ala intransigente, guidata da Gian Pietro Carafa (futuro papa Paolo IV)."
+      },
+      {
+        "titolo": "3. Il Concilio di Trento (1545–1563): decreti dottrinali",
+        "testo": "Convocato da papa Paolo III nel 1545 e svoltosi in tre fasi travagliate fino al 1563, il Concilio di Trento respinge nettamente le tesi protestanti e fissa l'ortodossia cattolica. Conferma che la salvezza richiede sia la fede sia le opere buone; ribadisce il valore della Tradizione accanto alla Bibbia (nell'unica versione latina della Vulgata); conferma i sette sacramenti, la transustanziazione eucaristica, il culto dei santi, delle reliquie e del Purgatorio."
+      },
+      {
+        "titolo": "4. La riforma disciplinare e pastorale del clero",
+        "testo": "Accanto alla chiusura dogmatica, Trento attua una profonda riforma disciplinare: impone ai vescovi l'obbligo di residenza nella propria diocesi e le visite pastorali; vieta il cumulo dei benefici; istituisce i seminari per la formazione culturale e morale dei sacerdoti; riafferma il celibato ecclesiastico; introduce i registri parrocchiali di battesimi, matrimoni e sepolture e pubblica il Catechismo romano per uniformare l'istruzione dei fedeli."
+      },
+      {
+        "titolo": "5. I nuovi ordini e la Compagnia di Gesù",
+        "testo": "Strumento decisivo della riconquista cattolica è la Compagnia di Gesù (Gesuiti), fondata dallo spagnolo Ignazio di Loyola e approvata nel 1540. Organizzati con disciplina quasi militare e legati da un quarto voto di obbedienza diretta al papa, i gesuiti si distinguono in tre campi: la formazione delle classi dirigenti europee (collegi retti dalla Ratio studiorum), il ruolo di confessori dei principi e l'attività missionaria in Asia (Matteo Ricci in Cina) e nelle Americhe."
+      },
+      {
+        "titolo": "6. Strumenti di controllo: Inquisizione romana e Indice dei libri proibiti",
+        "testo": "Per arginare la diffusione dell'eresia, nel 1542 Paolo III riorganizza il tribunale dell'Inquisizione romana (Sant'Uffizio), dotato di ampi poteri di indagine, censura e condanna. Nel 1559 Paolo IV promulga il primo Indice dei libri proibiti, elenco ufficiale di opere vietate ai cattolici che colpisce non solo gli scritti protestanti, ma anche Erasmo, Machiavelli, Boccaccio e, nel Seicento, la nuova astronomia copernicana e galileiana."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: l'Europa confessionale e la cultura italiana",
+        "testo": "La Controriforma riesce a fermare l'avanzata protestante in Italia, Spagna, Francia, Polonia e Austria, plasmando una «Chiesa militante» centralizzata sul papato. In Italia l'azione combinata di Inquisizione, Indice e parrocchie esercita un controllo capillare sulla stampa, sull'università e sui comportamenti quotidiani (il «disciplinamento sociale»), culminando nei processi emblematici contro Giordano Bruno (arso nel 1600) e Galileo Galilei (1633)."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "I Canoni e decreti del Concilio di Trento (in particolare il Decreto sulla giustificazione del 1547) consentono un confronto diretto e puntuale con le tesi di Lutero. Gli Esercizi spirituali di Ignazio di Loyola mostrano la nuova pedagogia della volontà e dell'interiorità cattolica. Le pagine della celebre Storia del Concilio tridentino di Paolo Sarpi (1619) offrono la prima grande lettura critica e politica dell'assemblea tridentina."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Lo storico tedesco Hubert Jedin propose la fortunata distinzione tra «Riforma cattolica» (slancio autonomo di rinnovamento interno) e «Controriforma» (reazione difensiva e repressiva al protestantesimo). La storiografia contemporanea (Paolo Prodi, Adriano Prosperi, Massimo Firpo) ha evidenziato piuttosto il nesso inscindibile tra i due aspetti, leggendo il Cinquecento cattolico nel quadro europeo del disciplinamento moderno delle coscienze."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "La Controriforma si lega profondamente alla letteratura (Torquato Tasso e l'autocensura della Gerusalemme liberata), alla storia dell'arte (la nascita del Barocco come arte monumentale e persuasiva voluta dalla Chiesa, da Caravaggio a Bernini) e alla storia della scienza (il conflitto tra autorità scritturale e metodo sperimentale). L'assetto liturgico e istituzionale fissato a Trento ha guidato la Chiesa cattolica per quattro secoli, fino al Concilio Vaticano II."
+      }
+    ],
+    "linkInline": {
+      "Controriforma": "controriforma",
+      "Concilio di Trento": "concilio-di-trento",
+      "Compagnia di Gesù": "gesuiti",
+      "Inquisizione": "inquisizione",
+      "Indice dei libri proibiti": "indice-libri-proibiti"
+    }
+  },
+  "filosofia-3-scetticismo-neoplatonismo-plotino": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Tra la fine dell'età ellenistica e l'età imperiale romana, il pensiero greco percorre due vie opposte per rispondere alla crisi delle certezze: lo scetticismo, che rinuncia a ogni verità dogmatica per trovare pace nel dubbio, e il neoplatonismo, che trasforma la filosofia in ascesa mistica verso il principio divino. Il problema comune è il destino dell'anima umana in un mondo percepito come instabile e lontano dalla perfezione."
+      },
+      {
+        "titolo": "2. Lo scetticismo antico: Pirrone, l'Accademia e Sesto Empirico",
+        "testo": "Inaugurato da Pirrone di Elide (IV–III sec. a.C., al seguito di Alessandro Magno fino in India), lo scetticismo (da skepsis, ricerca) sostiene che nessuna dottrina può dimostrare la vera natura delle cose, poiché a ogni argomento se ne può opporre uno di pari forza (isostenia). Ne segue l'epoché (sospensione del giudizio), da cui nasce l'atarassia. Ripreso dall'Accademia (Arcesilao, Carneade), viene sistematizzato nel II sec. d.C. da Sesto Empirico."
+      },
+      {
+        "titolo": "3. La svolta religiosa dell'età imperiale e la nascita del neoplatonismo",
+        "testo": "Nel III secolo d.C., durante la grave crisi politica ed economica dell'Impero romano, cresce il bisogno di salvezza spirituale e di raccordo tra filosofia greca e religiosità orientale. Ad Alessandria d'Egitto, attorno al maestro Ammonio Sacca, nasce il neoplatonismo, che riprende l'eredità di Platone integrandola con elementi aristotelici e stoici in una grandiosa architettura metafisica centrata sulla trascendenza assoluta del divino."
+      },
+      {
+        "titolo": "4. Plotino: l'Uno ineffabile e la processione (emanazione)",
+        "testo": "Massimo esponente del neoplatonismo è Plotino (205–270 d.C.), che insegna a Roma e i cui scritti sono ordinati dal discepolo Porfirio nelle Enneadi. Al vertice del reale sta l'Uno (o Bene), principio assolutamente semplice, infinito e trascendente, al di là dell'essere e del pensiero stesso (conoscibile solo per «teologia negativa», dicendo ciò che non è). Dall'Uno ogni realtà scaturisce per sovrabbondanza necessaria (emanazione), come la luce dal sole."
+      },
+      {
+        "titolo": "5. Le tre ipostasi e la natura della materia",
+        "testo": "La processione dall'Uno dà origine a tre realtà fondamentali o ipostasi: (1) l'Uno stesso; (2) l'Intelletto (Nous), che contemplando l'Uno genera in sé il mondo delle Idee intelligibili; (3) l'Anima (Psyche), che funge da ponte tra mondo intelligibile e sensibile, plasmando la materia. La materia, situata all'estremo opposto dell'Uno, non è un principio malvagio autonomo, ma semplice privazione di luce e di essere (oscurità e non-essere)."
+      },
+      {
+        "titolo": "6. Il ritorno all'Uno: virtù, arte, filosofia ed estasi",
+        "testo": "Al movimento discendente (emanazione) corrisponde il cammino ascendente di ritorno dell'anima all'Uno (epistrophé). L'uomo, caduto nel corpo, deve liberarsi dal sensibile attraverso tre tappe progressive: la contemplazione della bellezza nell'arte (che riflette l'armonia intelligibile), l'amore (eros) e la filosofia razionale. Al culmine supremo, superando il pensiero stesso, l'anima raggiunge l'estasi: l'unione mistica e immediata con l'Uno."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni: ponte verso il cristianesimo e il Rinascimento",
+        "testo": "Il neoplatonismo — proseguito da Porfirio, Giamblico e Proclo fino alla chiusura della scuola di Atene (529 d.C.) — esercita un'influenza decisiva sulla teologia cristiana (Sant'Agostino, Pseudo-Dionigi l'Areopagita), ebraica e islamica. Nel Quattrocento viene riscoperto con entusiasmo dall'Accademia Platonica di Firenze (Marsilio Ficino, Pico della Mirandola), plasmando l'estetica rinascimentale e, in seguito, l'idealismo tedesco."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Per lo scetticismo sono esemplari gli Schizzi pirroniani di Sesto Empirico, che espongono con chiarezza i dieci «tropi» (argomenti) della relatività delle percezioni e il paragone del pittore Apelle che trova l'atarassia per caso. Di Plotino si prestano alla lettura in classe il trattato Sul bello (Enneadi, I, 6), celeberrimo testo sull'estetica come ascesa spirituale, e le pagine finali sull'Uno e sull'estasi (Enneadi, VI, 9)."
+      },
+      {
+        "titolo": "9. Dibattito critico",
+        "testo": "La storiografia filosofica ha superato l'etichetta riduttiva di «decadenza mistica» attribuita al tardo antico, riconoscendo in Plotino uno dei più grandi metafisici della storia (Pierre Hadot, Giovanni Reale). È tuttora vivo il confronto tra il concetto plotiniano di emanazione necessaria (senza volontà creativa) e il concetto biblico-cristiano di creazione libera dal nulla, così come la rivalutazione dello scetticismo come critica antidogmatica."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Lo scetticismo antico risorge potentemente nella modernità con Michel de Montaigne, il dubbio metodico di Cartesio e David Hume. Il neoplatonismo di Plotino feconda invece la storia dell'arte (la luce e la bellezza ideale nel Rinascimento, Botticelli, Michelangelo), la letteratura (Dante e Petrarca) e la mistica europea, lasciando un'impronta profonda e duratura sul modo occidentale di pensare l'infinito, la luce e l'interiorità."
+      }
+    ],
+    "linkInline": {
+      "scetticismo": "scetticismo",
+      "neoplatonismo": "neoplatonismo",
+      "Pirrone": "pirrone",
+      "Plotino": "plotino",
+      "ipostasi": "ipostasi"
+    }
+  },
+  "storia-4-risorgimento-unita-italia": {
+    "capitoli": [
+      {
+        "titolo": "1. Coordinate e problema",
+        "testo": "Tra il 1852 e il 1861 l'Italia passa da semplice «espressione geografica» divisa in sette Stati a Stato nazionale unitario e costituzionale. Il problema storico centrale del Risorgimento maturo consiste nel comprendere come l'unificazione sia nata dall'incontro — teso ma decisivo — tra due strategie opposte: la diplomazia realistica e monarchica del Piemonte liberale e l'iniziativa popolare e rivoluzionaria del movimento democratico e garibaldino."
+      },
+      {
+        "titolo": "2. Il «decennio di preparazione» e la politica di Cavour",
+        "testo": "Diventato presidente del Consiglio del Regno di Sardegna nel 1852, Camillo Benso di Cavour trasforma il Piemonte in uno Stato moderno e liberale: avvia ferrovie, canali, riforme liberoscambiste, afferma la laicità dello Stato e consolida il regime parlamentare grazie all'accordo del «connubio». Capendo che l'Italia non può «far da sé» contro l'Austria, inserisce la questione italiana nella diplomazia europea partecipando alla guerra di Crimea (1855)."
+      },
+      {
+        "titolo": "3. Plombières e la Seconda guerra d'indipendenza (1859)",
+        "testo": "Nel luglio 1858 Cavour stringe con Napoleone III gli accordi segreti di Plombières: la Francia interverrà in caso di attacco austriaco. Provocata da Cavour, l'Austria dichiara guerra nell'aprile 1859; le truppe franco-piemontesi vincono a Magenta, Solferino e San Martino. Temendo però l'intervento prussiano e le insurrezioni nell'Italia centrale, Napoleone III firma l'armistizio di Villafranca: il Piemonte ottiene la Lombardia e, tramite plebisciti, Emilia e Toscana."
+      },
+      {
+        "titolo": "4. La Spedizione dei Mille e l'incontro di Teano (1860)",
+        "testo": "Mentre Cavour teme di irritare le potenze europee, l'iniziativa passa ai democratici. Nella notte tra il 5 e il 6 maggio 1860 Giuseppe Garibaldi salpa da Quarto con poco più di mille volontari nella leggendaria Spedizione dei Mille. Sbarcato a Marsala, vince a Calatafimi, libera Palermo, attraversa lo Stretto ed entra trionfalmente a Napoli (settembre 1860), travolgendo il Regno borbonico. Per evitare una repubblica al Sud, Cavour invia l'esercito sabaudo verso Napoli."
+      },
+      {
+        "titolo": "5. La proclamazione del Regno d'Italia (17 marzo 1861)",
+        "testo": "Dopo la vittoria garibaldina del Volturno e i plebisciti di annessione del Mezzogiorno, delle Marche e dell'Umbria, il 26 ottobre 1860 Garibaldi incontra Vittorio Emanuele II a Teano e gli consegna le regioni liberate in nome dell'unità. Il 17 marzo 1861 il primo Parlamento nazionale riunito a Torino proclama la nascita del Regno d'Italia, retto dallo Statuto albertino, con Vittorio Emanuele II re (che mantiene il numero «secondo» della dinastia sabauda)."
+      },
+      {
+        "titolo": "6. Tensioni, questioni aperte e «piemontesizzazione»",
+        "testo": "Il nuovo Stato nasce però incompleto — mancano ancora il Veneto (austriaco, annesso nel 1866) e Roma (papale, presa nel 1870) — e segnato da profonde fratture. L'estensione rigida delle leggi, delle tasse e della leva militare piemontese al Mezzogiorno alimenta la «questione meridionale» e il brigantaggio postunitario. Inoltre il suffragio censitario ristrettissimo (meno del 2% della popolazione) e l'opposizione della Chiesa creano un forte distacco tra «paese legale» e «paese reale»."
+      },
+      {
+        "titolo": "7. Esiti e trasformazioni nell'equilibrio europeo",
+        "testo": "L'unificazione italiana ridisegna la carta geopolitica dell'Europa, indebolendo l'Impero asburgico e offrendo un modello (pur diverso) alla successiva unificazione tedesca di Bismarck. Sul piano interno, la classe dirigente della Destra storica eredita da Cavour (morto prematuramente nel giugno 1861) il compito arduo di costruire l'infrastruttura amministrativa, ferroviaria, scolastica e fiscale di un paese ancora profondamente frammentato."
+      },
+      {
+        "titolo": "8. Fonti e testi per il lavoro d'aula",
+        "testo": "Il discorso di Cavour alla Camera del 25 marzo 1861 su «Roma capitale» e sul principio «libera Chiesa in libero Stato» sintetizza la visione liberale dello Stato unitario. Le memorie di Giuseppe Cesare Abba (Da Quarto al Volturno) restituiscono con freschezza narrativa l'entusiasmo dei Mille, mentre le lettere di Mazzini e Garibaldi documentano il drammatico equilibrio tra fedeltà all'ideale repubblicano e priorità dell'unità nazionale."
+      },
+      {
+        "titolo": "9. Dibattito storiografico",
+        "testo": "Il Risorgimento è uno dei temi più dibattuti della storiografia italiana: alla lettura celebrativa liberale (Benedetto Croce) si oppose l'analisi critica di Antonio Gramsci (il Risorgimento come «rivoluzione passiva» priva di riforma agraria). In tempi recenti Alberto Mario Banti ha studiato il «canone risorgimentale» (simboli, romanzi, melodramma) che rese la nazione un'idea capace di mobilitare migliaia di giovani volontari."
+      },
+      {
+        "titolo": "10. Ponti interdisciplinari e persistenza",
+        "testo": "Il Risorgimento dialoga intensamente con la letteratura (Ippolito Nievo, Giuseppe Tomasi di Lampedusa ne Il Gattopardo, Giovanni Verga nella novella Libertà sui fatti di Bronte), con la pittura dei Macchiaioli (Giovanni Fattori) e con il cinema (Il Gattopardo di Visconti). La riflessione sull'identità nazionale, sul divario Nord-Sud e sulla tenuta delle istituzioni unitarie accompagna l'intera storia della Repubblica fino a oggi."
+      }
+    ],
+    "linkInline": {
+      "Risorgimento": "risorgimento",
+      "Camillo Benso di Cavour": "cavour",
+      "Giuseppe Garibaldi": "garibaldi",
+      "Spedizione dei Mille": "spedizione-dei-mille",
+      "Regno d'Italia": "regno-d-italia"
     }
   }
 });

@@ -1,4 +1,4 @@
-// SCHEDARIO CENTRALE DUEPAGINE.IT — Aggiornato al 2026-12-31 (Riequilibrio rapido Storia/Filosofia 1–8 gen 2027)
+// SCHEDARIO CENTRALE DUEPAGINE.IT — Aggiornato al 2027-01-15 (Settimane 1–3 • 27 lezioni: 14 Storia + 13 Filosofia)
 window.ARCHIVIO_CATALOGO = [
   {
     "id": "storia-3-scoperte-geografiche",
@@ -603,6 +603,312 @@ window.ARCHIVIO_CATALOGO = [
       "rimozione",
       "complesso-edipo",
       "interpretazione-sogni"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "storia-3-riforma-protestante",
+    "titolo": "La Riforma protestante: Lutero, Zwingli e Calvino",
+    "sottotitolo": "Rottura dell'unità cristiana, teologia della grazia, guerre di religione e Pace di Augusta",
+    "tipo": "Lezione base",
+    "file": "2027/storia-3-riforma-protestante.pdf",
+    "dataPubblicazione": "2027-01-09",
+    "tag": [
+      "Riforma protestante",
+      "Martin Lutero",
+      "Calvino",
+      "Pace di Augusta",
+      "Indulgenze",
+      "Max Weber",
+      "Cinquecento"
+    ],
+    "percorsi": [
+      {
+        "area": "Scienze Storiche",
+        "materia": "Storia",
+        "sottocategoria": "3° Anno • Età Moderna • Espansione europea e Cinquecento",
+        "ordine": 1517,
+        "etichettaOrdine": "1517–1555"
+      }
+    ],
+    "approfondimenti": [
+      "riforma-protestante",
+      "martin-lutero",
+      "giovanni-calvino",
+      "pace-di-augusta",
+      "max-weber"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "filosofia-3-stoicismo",
+    "titolo": "Stoicismo: logica, fisica, etica e dovere",
+    "sottotitolo": "Logos universale, provvidenza, apatia, cosmopolitismo e stoicismo romano",
+    "tipo": "Lezione base",
+    "file": "2027/filosofia-3-stoicismo.pdf",
+    "dataPubblicazione": "2027-01-09",
+    "tag": [
+      "Stoicismo",
+      "Zenone di Cizio",
+      "Logos",
+      "Apatia",
+      "Seneca",
+      "Marco Aurelio",
+      "Ellenismo"
+    ],
+    "percorsi": [
+      {
+        "area": "Filosofia e Pensiero",
+        "materia": "Filosofia",
+        "sottocategoria": "3° Anno • Età Ellenistica • Le grandi scuole",
+        "ordine": 300,
+        "etichettaOrdine": "300 a.C.–II sec. d.C."
+      }
+    ],
+    "approfondimenti": [
+      "zenone-di-cizio",
+      "logos",
+      "apatia",
+      "seneca",
+      "marco-aurelio"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "storia-4-rivoluzioni-1848",
+    "titolo": "Le rivoluzioni del 1848 in Europa e in Italia",
+    "sottotitolo": "Primavera dei popoli, Costituzioni, Prima guerra d'indipendenza e Repubblica Romana",
+    "tipo": "Lezione base",
+    "file": "2027/storia-4-rivoluzioni-1848.pdf",
+    "dataPubblicazione": "2027-01-10",
+    "tag": [
+      "Rivoluzioni del 1848",
+      "Statuto albertino",
+      "Cinque giornate",
+      "Repubblica Romana",
+      "Carlo Cattaneo",
+      "Risorgimento",
+      "Ottocento"
+    ],
+    "percorsi": [
+      {
+        "area": "Scienze Storiche",
+        "materia": "Storia",
+        "sottocategoria": "4° Anno • Ottocento • Restaurazione e Risorgimento",
+        "ordine": 1848,
+        "etichettaOrdine": "1848–1849"
+      }
+    ],
+    "approfondimenti": [
+      "rivoluzioni-1848",
+      "statuto-albertino",
+      "cinque-giornate",
+      "repubblica-romana",
+      "carlo-cattaneo"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "filosofia-4-illuminismo-enciclopedia",
+    "titolo": "L'Illuminismo europeo: ragione, progresso e Enciclopedia",
+    "sottotitolo": "Critica del dogma, Voltaire, Montesquieu, Diderot e l'Illuminismo italiano",
+    "tipo": "Lezione base",
+    "file": "2027/filosofia-4-illuminismo-enciclopedia.pdf",
+    "dataPubblicazione": "2027-01-10",
+    "tag": [
+      "Illuminismo",
+      "Voltaire",
+      "Montesquieu",
+      "Encyclopédie",
+      "Beccaria",
+      "Tolleranza",
+      "Settecento"
+    ],
+    "percorsi": [
+      {
+        "area": "Filosofia e Pensiero",
+        "materia": "Filosofia",
+        "sottocategoria": "4° Anno • Età Moderna • Empirismo e Illuminismo",
+        "ordine": 1751,
+        "etichettaOrdine": "1715–1789"
+      }
+    ],
+    "approfondimenti": [
+      "illuminismo",
+      "voltaire",
+      "montesquieu",
+      "encyclopedie",
+      "cesare-beccaria"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "storia-5-seconda-guerra-mondiale-1",
+    "titolo": "La Seconda guerra mondiale I: 1939–1943",
+    "sottotitolo": "Guerra lampo, caduta della Francia, Operazione Barbarossa, Pearl Harbor e svolta di Stalingrado",
+    "tipo": "Lezione base",
+    "file": "2027/storia-5-seconda-guerra-mondiale-1.pdf",
+    "dataPubblicazione": "2027-01-11",
+    "tag": [
+      "Seconda guerra mondiale",
+      "Operazione Barbarossa",
+      "Pearl Harbor",
+      "Stalingrado",
+      "Churchill",
+      "Guerra lampo",
+      "Novecento"
+    ],
+    "percorsi": [
+      {
+        "area": "Scienze Storiche",
+        "materia": "Storia",
+        "sottocategoria": "5° Anno • Novecento • Seconda guerra mondiale",
+        "ordine": 1939,
+        "etichettaOrdine": "1939–1943"
+      }
+    ],
+    "approfondimenti": [
+      "seconda-guerra-mondiale",
+      "operazione-barbarossa",
+      "pearl-harbor",
+      "stalingrado",
+      "winston-churchill"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "filosofia-5-husserl-fenomenologia",
+    "titolo": "Fenomenologia e Husserl: intenzionalità ed epoché",
+    "sottotitolo": "Ritorno alle cose stesse, riduzione fenomenologica e crisi delle scienze europee",
+    "tipo": "Lezione base",
+    "file": "2027/filosofia-5-husserl-fenomenologia.pdf",
+    "dataPubblicazione": "2027-01-12",
+    "tag": [
+      "Edmund Husserl",
+      "Fenomenologia",
+      "Intenzionalità",
+      "Epoché",
+      "Mondo della vita",
+      "Coscienza",
+      "Novecento"
+    ],
+    "percorsi": [
+      {
+        "area": "Filosofia e Pensiero",
+        "materia": "Filosofia",
+        "sottocategoria": "5° Anno • Novecento • Fenomenologia ed esistenzialismo",
+        "ordine": 1900,
+        "etichettaOrdine": "1900–1936"
+      }
+    ],
+    "approfondimenti": [
+      "husserl",
+      "fenomenologia",
+      "intenzionalita",
+      "epoche",
+      "mondo-della-vita"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "storia-3-controriforma-trento",
+    "titolo": "La Controriforma e il Concilio di Trento",
+    "sottotitolo": "Riforma cattolica, decreti tridentini, Compagnia di Gesù, Inquisizione e Indice",
+    "tipo": "Lezione base",
+    "file": "2027/storia-3-controriforma-trento.pdf",
+    "dataPubblicazione": "2027-01-13",
+    "tag": [
+      "Controriforma",
+      "Concilio di Trento",
+      "Gesuiti",
+      "Inquisizione",
+      "Indice dei libri proibiti",
+      "Barocco",
+      "Cinquecento"
+    ],
+    "percorsi": [
+      {
+        "area": "Scienze Storiche",
+        "materia": "Storia",
+        "sottocategoria": "3° Anno • Età Moderna • Espansione europea e Cinquecento",
+        "ordine": 1545,
+        "etichettaOrdine": "1545–1563"
+      }
+    ],
+    "approfondimenti": [
+      "controriforma",
+      "concilio-di-trento",
+      "gesuiti",
+      "inquisizione",
+      "indice-libri-proibiti"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "filosofia-3-scetticismo-neoplatonismo-plotino",
+    "titolo": "Scetticismo antico, Neoplatonismo e Plotino",
+    "sottotitolo": "Sospensione del giudizio di Pirrone, Uno ineffabile, emanazione e ritorno all'Uno",
+    "tipo": "Lezione base",
+    "file": "2027/filosofia-3-scetticismo-neoplatonismo-plotino.pdf",
+    "dataPubblicazione": "2027-01-14",
+    "tag": [
+      "Scetticismo",
+      "Pirrone",
+      "Neoplatonismo",
+      "Plotino",
+      "Ipostasi",
+      "Uno",
+      "Filosofia antica"
+    ],
+    "percorsi": [
+      {
+        "area": "Filosofia e Pensiero",
+        "materia": "Filosofia",
+        "sottocategoria": "3° Anno • Età Ellenistica e Tardo Antica • Scetticismo e Neoplatonismo",
+        "ordine": 250,
+        "etichettaOrdine": "III sec. a.C.–III sec. d.C."
+      }
+    ],
+    "approfondimenti": [
+      "scetticismo",
+      "pirrone",
+      "neoplatonismo",
+      "plotino",
+      "ipostasi"
+    ],
+    "annoTesti": "2027"
+  },
+  {
+    "id": "storia-4-risorgimento-unita-italia",
+    "titolo": "Il Risorgimento italiano: Cavour, Garibaldi e l'Unità",
+    "sottotitolo": "Decennio di preparazione, Seconda guerra d'indipendenza, Mille e Regno d'Italia",
+    "tipo": "Lezione base",
+    "file": "2027/storia-4-risorgimento-unita-italia.pdf",
+    "dataPubblicazione": "2027-01-15",
+    "tag": [
+      "Risorgimento",
+      "Cavour",
+      "Garibaldi",
+      "Spedizione dei Mille",
+      "Regno d'Italia",
+      "Unità d'Italia",
+      "Ottocento"
+    ],
+    "percorsi": [
+      {
+        "area": "Scienze Storiche",
+        "materia": "Storia",
+        "sottocategoria": "4° Anno • Ottocento • Restaurazione e Risorgimento",
+        "ordine": 1861,
+        "etichettaOrdine": "1852–1861"
+      }
+    ],
+    "approfondimenti": [
+      "risorgimento",
+      "cavour",
+      "garibaldi",
+      "spedizione-dei-mille",
+      "regno-d-italia"
     ],
     "annoTesti": "2027"
   }

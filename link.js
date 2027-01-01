@@ -1,4 +1,4 @@
-// RUBRICA LINK PONTE DUEPAGINE.IT — Aggiornata al 2027-01-08 (90 voci Treccani verificate)
+// RUBRICA LINK PONTE DUEPAGINE.IT — Aggiornata al 2027-01-15 (135 voci Treccani verificate)
 window.DUEPAGINE_LINK = {
   "colombo": {
     "etichetta": "Colombo",
@@ -449,5 +449,230 @@ window.DUEPAGINE_LINK = {
     "etichetta": "Sogno (Freud)",
     "titolo": "Sogno — Dizionario di Filosofia Treccani",
     "url": "https://www.treccani.it/enciclopedia/sogno_(Dizionario-di-filosofia)/"
+  },
+  "riforma-protestante": {
+    "etichetta": "Riforma protestante",
+    "titolo": "Riforma protestante — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/riforma-protestante_(Dizionario-di-Storia)/"
+  },
+  "martin-lutero": {
+    "etichetta": "Martin Lutero",
+    "titolo": "Martin Lutero — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/martin-lutero_(Dizionario-di-Storia)/"
+  },
+  "giovanni-calvino": {
+    "etichetta": "Calvino",
+    "titolo": "Giovanni Calvino — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/giovanni-calvino_(Dizionario-di-Storia)/"
+  },
+  "pace-di-augusta": {
+    "etichetta": "Pace di Augusta",
+    "titolo": "Pace di Augusta — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/pace-di-augusta_(Dizionario-di-Storia)/"
+  },
+  "max-weber": {
+    "etichetta": "Max Weber",
+    "titolo": "Max Weber — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/max-weber_(Dizionario-di-filosofia)/"
+  },
+  "zenone-di-cizio": {
+    "etichetta": "Zenone di Cizio",
+    "titolo": "Zenone di Cizio — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/zenone-di-cizio_(Dizionario-di-filosofia)/"
+  },
+  "logos": {
+    "etichetta": "Logos",
+    "titolo": "Logos — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/logos_(Dizionario-di-filosofia)/"
+  },
+  "apatia": {
+    "etichetta": "Apatia",
+    "titolo": "Apatia — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/apatia_(Dizionario-di-filosofia)/"
+  },
+  "seneca": {
+    "etichetta": "Seneca",
+    "titolo": "Lucio Anneo Seneca — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/lucio-anneo-seneca_(Dizionario-di-filosofia)/"
+  },
+  "marco-aurelio": {
+    "etichetta": "Marco Aurelio",
+    "titolo": "Marco Aurelio — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/marco-aurelio_(Dizionario-di-filosofia)/"
+  },
+  "rivoluzioni-1848": {
+    "etichetta": "Rivoluzioni del 1848",
+    "titolo": "Quarantotto — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/quarantotto_(Dizionario-di-Storia)/"
+  },
+  "statuto-albertino": {
+    "etichetta": "Statuto albertino",
+    "titolo": "Statuto albertino — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/statuto-albertino_(Dizionario-di-Storia)/"
+  },
+  "cinque-giornate": {
+    "etichetta": "Cinque giornate",
+    "titolo": "Cinque giornate di Milano — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/cinque-giornate-di-milano_(Dizionario-di-Storia)/"
+  },
+  "repubblica-romana": {
+    "etichetta": "Repubblica Romana",
+    "titolo": "Repubblica Romana (1849) — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-romana_(Dizionario-di-Storia)/"
+  },
+  "carlo-cattaneo": {
+    "etichetta": "Carlo Cattaneo",
+    "titolo": "Carlo Cattaneo — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/carlo-cattaneo_(Dizionario-di-Storia)/"
+  },
+  "illuminismo": {
+    "etichetta": "Illuminismo",
+    "titolo": "Illuminismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/illuminismo_(Dizionario-di-filosofia)/"
+  },
+  "voltaire": {
+    "etichetta": "Voltaire",
+    "titolo": "Voltaire — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/voltaire_(Dizionario-di-filosofia)/"
+  },
+  "montesquieu": {
+    "etichetta": "Montesquieu",
+    "titolo": "Montesquieu — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/montesquieu_(Dizionario-di-filosofia)/"
+  },
+  "encyclopedie": {
+    "etichetta": "Encyclopédie",
+    "titolo": "Encyclopédie — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/encyclopedie_(Dizionario-di-filosofia)/"
+  },
+  "cesare-beccaria": {
+    "etichetta": "Beccaria",
+    "titolo": "Cesare Beccaria — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/cesare-beccaria_(Dizionario-di-filosofia)/"
+  },
+  "seconda-guerra-mondiale": {
+    "etichetta": "Seconda guerra mondiale",
+    "titolo": "Seconda guerra mondiale — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/seconda-guerra-mondiale_(Dizionario-di-Storia)/"
+  },
+  "operazione-barbarossa": {
+    "etichetta": "Operazione Barbarossa",
+    "titolo": "Operazione Barbarossa — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/operazione-barbarossa_(Dizionario-di-Storia)/"
+  },
+  "pearl-harbor": {
+    "etichetta": "Pearl Harbor",
+    "titolo": "Pearl Harbor — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/pearl-harbor_(Dizionario-di-Storia)/"
+  },
+  "stalingrado": {
+    "etichetta": "Stalingrado",
+    "titolo": "Battaglia di Stalingrado — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/battaglia-di-stalingrado_(Dizionario-di-Storia)/"
+  },
+  "winston-churchill": {
+    "etichetta": "Churchill",
+    "titolo": "Winston Churchill — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/winston-leonard-spencer-churchill_(Dizionario-di-Storia)/"
+  },
+  "husserl": {
+    "etichetta": "Edmund Husserl",
+    "titolo": "Edmund Husserl — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/edmund-husserl_(Dizionario-di-filosofia)/"
+  },
+  "fenomenologia": {
+    "etichetta": "Fenomenologia",
+    "titolo": "Fenomenologia — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/fenomenologia_(Dizionario-di-filosofia)/"
+  },
+  "intenzionalita": {
+    "etichetta": "Intenzionalità",
+    "titolo": "Intenzionalità — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/intenzionalita_(Dizionario-di-filosofia)/"
+  },
+  "epoche": {
+    "etichetta": "Epoché",
+    "titolo": "Epoché — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/epoche_(Dizionario-di-filosofia)/"
+  },
+  "mondo-della-vita": {
+    "etichetta": "Mondo della vita",
+    "titolo": "Lebenswelt (Mondo della vita) — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/lebenswelt_(Dizionario-di-filosofia)/"
+  },
+  "controriforma": {
+    "etichetta": "Controriforma",
+    "titolo": "Controriforma — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/controriforma_(Dizionario-di-Storia)/"
+  },
+  "concilio-di-trento": {
+    "etichetta": "Concilio di Trento",
+    "titolo": "Concilio di Trento — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/concilio-di-trento_(Dizionario-di-Storia)/"
+  },
+  "gesuiti": {
+    "etichetta": "Gesuiti",
+    "titolo": "Compagnia di Gesù — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/compagnia-di-gesu_(Dizionario-di-Storia)/"
+  },
+  "inquisizione": {
+    "etichetta": "Inquisizione",
+    "titolo": "Inquisizione — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/inquisizione_(Dizionario-di-Storia)/"
+  },
+  "indice-libri-proibiti": {
+    "etichetta": "Indice dei libri proibiti",
+    "titolo": "Indice dei libri proibiti — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/indice-dei-libri-proibiti_(Dizionario-di-Storia)/"
+  },
+  "scetticismo": {
+    "etichetta": "Scetticismo",
+    "titolo": "Scetticismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/scetticismo_(Dizionario-di-filosofia)/"
+  },
+  "pirrone": {
+    "etichetta": "Pirrone",
+    "titolo": "Pirrone di Elide — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/pirrone-di-elide_(Dizionario-di-filosofia)/"
+  },
+  "neoplatonismo": {
+    "etichetta": "Neoplatonismo",
+    "titolo": "Neoplatonismo — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/neoplatonismo_(Dizionario-di-filosofia)/"
+  },
+  "plotino": {
+    "etichetta": "Plotino",
+    "titolo": "Plotino — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/plotino_(Dizionario-di-filosofia)/"
+  },
+  "ipostasi": {
+    "etichetta": "Ipostasi",
+    "titolo": "Ipostasi — Dizionario di Filosofia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/ipostasi_(Dizionario-di-filosofia)/"
+  },
+  "risorgimento": {
+    "etichetta": "Risorgimento",
+    "titolo": "Risorgimento — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/risorgimento_(Dizionario-di-Storia)/"
+  },
+  "cavour": {
+    "etichetta": "Cavour",
+    "titolo": "Camillo Benso conte di Cavour — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/cavour-camillo-benso-conte-di_(Dizionario-di-Storia)/"
+  },
+  "garibaldi": {
+    "etichetta": "Garibaldi",
+    "titolo": "Giuseppe Garibaldi — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/giuseppe-garibaldi_(Dizionario-di-Storia)/"
+  },
+  "spedizione-dei-mille": {
+    "etichetta": "Spedizione dei Mille",
+    "titolo": "Spedizione dei Mille — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/spedizione-dei-mille_(Dizionario-di-Storia)/"
+  },
+  "regno-d-italia": {
+    "etichetta": "Regno d'Italia",
+    "titolo": "Regno d'Italia — Dizionario di Storia Treccani",
+    "url": "https://www.treccani.it/enciclopedia/regno-d-italia_(Dizionario-di-Storia)/"
   }
 };
